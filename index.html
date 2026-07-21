@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akruti Developer</title>
+
+  <link rel="icon" href="image/akruti-final-logo.png" type="image/png">
+  <link rel="apple-touch-icon" sizes="180x180" href="image\akruti-final-logo.png">
+
+  <link rel="shortcut icon" href="image/Akruti Final Log-8.png" type="image/png" />
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+    integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous" />
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+    crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+    integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
+
+  <link rel="preload" as="image" href="intro-page.svg">
+
+</head>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body,
+  html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: "Montserrat", sans-serif;
+  }
+
+  /* BACKGROUND IMAGE (HTML BASED) */
+  .bg-image {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+  }
+
+  .bg-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right top;
+  }
+
+  /* LOGO ------------------------- */
+  .logo-container {
+    position: absolute;
+    top: 50%;
+    left: 30%;
+    transform: translate(-50%, -50%) scale(0.6);
+    opacity: 0;
+    z-index: 10;
+    transition: all 1.2s ease-out 0.7s;
+    text-align: center;
+  }
+
+  .logo-container img {
+    width: 320px;
+    max-width: 85vw;
+    max-height: 50vh;
+    object-fit: contain;
+  }
+
+  /* ANIMATION STATE --------------- */
+
+  .animate .logo-container {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  /* FADE OUT BEFORE REDIRECT ------ */
+  .fade-out {
+    opacity: 0;
+  }
+
+  /* RESPONSIVE -------------------- */
+
+  /* Laptop 1025px-1536px: Show right-side design */
+  @media (min-width: 1025px) and (max-width: 1536px) {
+
+    .bg-image img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      object-position: right top !important;
+    }
+
+    .logo-container {
+      left: 40% !important;
+      right: auto !important;
+    }
+
+    .logo-container img {
+      width: 100% !important;
+      max-width: 280px !important;
+      max-height: auto !important;
+    }
+  }
+
+  /* Tablet 768px-1024px: Show right-side design */
+  @media (min-width: 768px) and (max-width: 1024px) {
+
+    .bg-image img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      object-position: right top !important;
+    }
+
+    .logo-container {
+      left: 40% !important;
+      right: auto !important;
+    }
+
+    .logo-container img {
+      width: 100% !important;
+      max-width: 250px !important;
+      max-height: auto !important;
+    }
+  }
+
+  /* Mobile 300px-767px: Show right-side design */
+  @media (min-width: 300px) and (max-width: 767px) {
+
+    .bg-image img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      object-position: 90% top !important;
+    }
+
+    .logo-container {
+      left: 35% !important;
+      right: auto !important;
+    }
+
+    .logo-container img {
+      width: 100% !important;
+      max-width: 200px !important;
+      max-height: auto !important;
+    }
+  }
+</style>
+
+<body>
+  <!-- BACKGROUND IMAGE -->
+  <div class="bg-image">
+    <img src="intro-bg-black.png" alt="Intro background" fetchpriority="high">
+  </div>
+
+
+  <!-- LOGO -->
+  <div class="logo-container">
+    <img src="image/Akruti White Background Logo.svg" alt="Akruti Developer Logo" />
+  </div>
+
+  <script>
+    // Start animation
+    setTimeout(() => {
+      document.body.classList.add("animate");
+    }, 100);
+
+    // Fade + redirect
+    setTimeout(() => {
+      document.body.classList.add("fade-out");
+    }, 3500);
+
+    setTimeout(() => {
+      window.location.href = "home.html";
+    }, 4300);
+  </script>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

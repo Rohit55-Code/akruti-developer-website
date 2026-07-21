@@ -1,0 +1,632 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="icon" href="image/akruti-final-logo.png" type="image/png">
+  <link rel="apple-touch-icon" sizes="180x180" href="image\akruti-final-logo.png">
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+    integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+    integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+    crossorigin="anonymous"></script>
+  <title>Antaaya | Akruti Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <nav style="height: 65px;">
+      <div class="navbar">
+        <a href="home.html" class="navbar-logo"><img src="image/Akruti White Background Logo.svg" style="width: 200px;"
+            alt=""></a>
+        <!-- Hamburger Icon -->
+        <div class="menu-toggle navbar-menu-toggle" id="menuToggle" aria-label="open menu">
+          <span style="background: white;"></span>
+          <span style="background: #0071bb;"></span>
+          <span style="background: white;"></span>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav class="mobile-menu" id="mobileMenu">
+        <ul>
+          <li><a href="home.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="dropdown">
+            <a href="project.html">Our Projects </a>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="our-services.html">Our Services</a></li>
+          <li><a href="redevelopment.html">Redevelopment</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="channel-partner.html">Channel Partner</a></li>
+          <li><a href="nri-corner.html">NRI Corner</a></li>
+        </ul>
+      </nav>
+  </header>
+
+  <!-- STICKY NAVBAR (shows on scroll) -->
+  <header class="sticky-navbar">
+    <nav style="height: 65px;">
+      <div class="navbar">
+        <a href="home.html"><img src="image/Final Logo AKRUTI.svg" style="width: 200px;" alt=""></a>
+        <!-- Hamburger Icon -->
+        <div class="menu-toggle" id="menuTogglesticky" aria-label="open menu">
+          <span style="background: black;"></span>
+          <span style="background: #0071bb;"></span>
+          <span style="background: black;"></span>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav class="mobile-menu" id="mobileMenusticky">
+        <ul>
+          <li><a href="home.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="dropdown">
+            <a href="project.html">Our Projects </a>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="our-services.html">Our Services</a></li>
+          <li><a href="redevelopment.html">Redevelopment</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="channel-partner.html">Channel Partner</a></li>
+          <li><a href="nri-corner.html">NRI Corner</a></li>
+        </ul>
+      </nav>
+
+  </header>
+
+  <!-- popup Form for Download -->
+  <style>
+    /* Overlay */
+    .popup-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.65);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 99999;
+      backdrop-filter: blur(6px);
+      animation: fadeIn .3s ease;
+    }
+
+    /* Popup Box */
+    .popup-box {
+      background: #ffffff;
+      width: 100%;
+      max-width: 600px;
+      padding: 40px 35px;
+      border-radius: 16px;
+      box-shadow: 0px 12px 40px rgba(0, 0, 0, 0.25);
+      animation: popIn .35s ease;
+      border: 1px solid #e5e5e5;
+    }
+
+    /* Close Button */
+    .popup-close {
+      position: absolute;
+      right: 18px;
+      top: 14px;
+      background: none;
+      border: none;
+      font-size: 28px;
+      cursor: pointer;
+      color: white;
+      opacity: .7;
+      transition: .2s;
+    }
+
+    .popup-close:hover {
+      opacity: 1;
+    }
+
+    /* Form */
+    .popup-form label {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .popup-form input,
+    .popup-form select {
+      width: 100%;
+      border: 1px solid #ddd;
+      padding: 12px 10px;
+      margin-bottom: 18px;
+      border-radius: 6px;
+      font-size: 15px;
+      background: #fafafa;
+      transition: 0.25s;
+    }
+
+    .popup-form input:focus,
+    .popup-form select:focus {
+      background: #fff;
+      border-color: #0071bb;
+    }
+
+    /* Submit Button */
+    .popup-submit {
+      background: #0071bb;
+      padding: 14px;
+      width: 100%;
+      border: none;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 17px;
+      transition: 0.25s;
+    }
+
+    .popup-submit:hover {
+      background: #005fa3;
+    }
+  </style>
+
+  <!-- form section -->
+  <div id="brochurePopup" class="popup-overlay">
+    <div class="popup-box">
+
+      <button class="popup-close" id="popupClose">✕</button>
+      <form id="popupForm" class="popup-form" action="sendmail.php" method="POST">
+        <input type="hidden" name="form_type" value="brochure_form">
+
+        <p class="mandatory">*All fields are mandatory</p>
+
+        <label>Title</label>
+        <select name="title" required>
+          <option>Mr.</option>
+          <option>Ms.</option>
+          <option>Mrs.</option>
+          <option>Dr.</option>
+        </select>
+
+        <label>First Name</label>
+        <input name="first_name" type="text" required>
+
+        <label>Last Name</label>
+        <input name="last_name" type="text" required>
+
+        <label>Email</label>
+        <input name="email" type="email" required>
+
+        <label>Select Country</label>
+        <select name="country" required>
+          <option>India</option>
+          <option>USA</option>
+          <option>UK</option>
+          <option>Others</option>
+        </select>
+
+        <label>Phone</label>
+        <input name="phone" type="text" required>
+
+        <button type="submit" class="popup-submit">Download Brochure</button>
+      </form>
+    </div>
+  </div>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+      // elements
+      const popup = document.getElementById("brochurePopup");
+      const closePopup = document.getElementById("popupClose");
+      const openBtn = document.getElementById("openPopupBrochure");
+      const form = document.getElementById("popupForm");
+
+      // safety checks
+      if (!popup) {
+        console.error("Popup element #brochurePopup not found.");
+        return;
+      }
+      if (!closePopup) console.warn("#popupClose not found — close button won't work.");
+      if (!openBtn) console.error("#openPopupBrochure not found — download button won't open popup.");
+      if (!form) console.error("#popupForm not found — AJAX submit won't work.");
+
+      // OPEN popup when Download Brochure clicked
+      if (openBtn) {
+        openBtn.addEventListener("click", function (e) {
+          e.preventDefault();
+          // ensure visible
+          popup.style.display = "flex";
+          // Optional: focus first input
+          const firstInput = popup.querySelector('input, select, textarea');
+          if (firstInput) firstInput.focus();
+          console.log("Popup opened");
+        });
+      }
+
+      // CLOSE button
+      if (closePopup) {
+        closePopup.addEventListener("click", function () {
+          popup.style.display = "none";
+          console.log("Popup closed (close button)");
+        });
+      }
+
+      // Click outside to close
+      popup.addEventListener("click", function (e) {
+        if (e.target === popup) {
+          popup.style.display = "none";
+          console.log("Popup closed (outside click)");
+        }
+      });
+
+      // AJAX submit: send to sendmail.php then download PDF on success
+      if (form) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // small UI lock (disable submit)
+          const submitBtn = form.querySelector('button[type="submit"]');
+          if (submitBtn) submitBtn.disabled = true;
+
+          const formData = new FormData(form);
+
+          // Add brochure name dynamically to FormData
+          let brochureName = " Antaaya "; // fallback
+          if (openBtn && openBtn.dataset && openBtn.dataset.brochure) {
+            brochureName = openBtn.dataset.brochure; // e.g., "Antaaya Villas"
+          }
+          formData.append("brochure_name", brochureName); // send to PHP
+
+          fetch("sendmail.php", {
+            method: "POST",
+            body: formData
+          })
+            .then(response => response.text().then(text => ({ ok: response.ok, text })))
+            .then(({ ok, text }) => {
+              const result = text.trim();
+              console.log("sendmail.php returned:", result);
+
+              if (result === "success") {
+                // close popup
+                popup.style.display = "none";
+
+                // determine brochure filename from button data attribute (fallback to default)
+                let brochureFile = "Antaaya Comming Soon.pdf"; // fallback
+                const btn = document.getElementById("openPopupBrochure");
+                if (btn && btn.dataset && btn.dataset.brochure) {
+                  brochureFile = btn.dataset.brochure;
+                }
+
+                // start auto-download
+                const link = document.createElement("a");
+                link.href = brochureFile;
+                link.download = brochureFile.split('/').pop(); // filename only
+                document.body.appendChild(link);
+                link.click();
+                link.remove();
+
+                // optional success UI
+                alert("Thank you! Your brochure is downloading.");
+              } else {
+                // server returned something else — show raw text for debugging
+                alert("Server response: " + result);
+              }
+            })
+            .catch(err => {
+              console.error("Error sending form:", err);
+              alert("Error sending data. Check console for details.");
+            })
+            .finally(() => {
+              if (submitBtn) submitBtn.disabled = false;
+            });
+        });
+      }
+    });
+  </script>
+
+  <!-- Project -->
+
+  <!-- HERO (Parallax + Glass Panel) -->
+  <section class="detail-hero" data-parallax-speed="0.4" style="background-image: url('image/Project/Antaaya 1.jpeg')">
+    <div class="hero-filter"></div>
+
+    <div class="hero-glass">
+      <div class="hero-top">
+        <div class="hero-logos">
+          <span class="launched-tag">Launched</span>
+          <img src="image/Akruti Black Logo (Fetured Project).svg" alt="Akruti" class="small-logo">
+          <span class="sep">|</span>
+          <img src="image/Antaaya SVG (fetured project).svg" alt="Antaaya" class="small-logo">
+        </div>
+        <h1 class="project-title" style="color: black;">Antaaya | Modern And Luxury Offices</h1>
+        <p class="project-sub">Balewadi, Pune • Ultra-Luxurious Offices • 80,000 sqft</p>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn-primary" href="mailto:contactakrutii@gmail.com?subject=Enquiry%20Antaaya">Enquire Now</a>
+        <a class="btn-ghost" id="openPopupBrochure">Download Brochure</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW + HIGHLIGHTS -->
+
+
+  <main class="detail-main">
+    <section class="detail-overview">
+      <div class="hero-logos" style="margin-left: 90px;">
+        <img src="image/Akruti Black Logo (Fetured Project).svg" alt="Akruti" class="small-logo">
+        <span class="sep">|</span>
+        <img src="image/Antaaya SVG (fetured project).svg" alt="Antaaya" class="small-logo">
+      </div>
+      </br>
+
+      <div class="overview-grid">
+        <div class="overview-text">
+          <h2>Project Overview</h2>
+          <p>Designed for <strong> modern</strong> offices and <strong> luxurious</strong> workplaces, <strong> Antaaya
+            </strong> Commercial is an ultra-premium
+            commercial hub located in <strong> Balewadi, Pune</strong>. It provides an exciting atmosphere for
+            forward-thinking
+            businesses with its unique <strong> layouts, premium design, and modern architecture.</strong>
+            Antaaya Commercial is the perfect location for businesses looking for prestige, productivity,
+            and long-term value because of its smart infrastructure, easy access, and carefully chosen facilities.</p>
+          <ul class="project-meta">
+            <li><strong>Area:</strong> 80,000 sqft</li>
+            <li><strong>Type:</strong> Modern And Luxury Offices</li>
+            <li><strong>Status:</strong> Launched</li>
+          </ul>
+        </div>
+
+        <aside class="overview-features magnetic" data-force="0.06">
+          <div class="amenity-box">
+            <img src="image/IGBC Img Canva.png" alt="igbt Logo" class="amenity-img">
+          </div>
+
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Intersection Observer for fade-in effect
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const section = document.querySelector(".overview-grid");
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.3
+      });
+
+      if (section) {
+        observer.observe(section);
+      }
+
+    });
+
+    // Gallery animation
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const section = document.querySelector(".container");
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target); // run once
+          }
+        });
+      }, {
+        threshold: 0.25
+      });
+
+      if (section) {
+        observer.observe(section);
+      }
+
+    });
+  </script>
+
+  <!-- Gallery -->
+  <section>
+    <div class="container">
+      <h2> <strong> Gallery </strong> </h2>
+
+      <div class="grid" id="gallery">
+
+        <!-- ⭐ Replace these 4 images ⭐ -->
+
+        <div class="card" data-index="0">
+          <img src="image/Project/Antaaya 2.jpeg" alt="">
+        </div>
+
+        <div class="card" data-index="1">
+          <img src="image/Project/Antaaya/Antaaya Gym.jpg" alt="">
+        </div>
+
+        <div class="card" data-index="2">
+          <img src="image/Project/Antaaya 3.jpeg" alt="">
+        </div>
+
+        <div class="card" data-index="3">
+          <img src="image/Project/Antaaya/Anttaya in 1.jpg" alt="">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+      <div class="panel">
+        <button class="close-btn" id="closeBtn">✕</button>
+        <button class="nav-btn left" id="prevBtn">‹</button>
+        <button class="nav-btn right" id="nextBtn">›</button>
+        <img id="lightboxImg" src="">
+      </div>
+    </div>
+    <script>
+      const cards = [...document.querySelectorAll('.card')];
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const closeBtn = document.getElementById('closeBtn');
+      const prevBtn = document.getElementById('prevBtn');
+      const nextBtn = document.getElementById('nextBtn');
+
+      let current = 0;
+
+      function openLB(i) {
+        current = i;
+        lightboxImg.src = cards[i].querySelector('img').src;
+        lightbox.classList.add('open');
+      }
+      function closeLB() {
+        lightbox.classList.remove('open');
+      }
+      function next(dir) {
+        current = (current + dir + cards.length) % cards.length;
+        lightboxImg.src = cards[current].querySelector('img').src;
+      }
+
+      cards.forEach((card, i) => card.onclick = () => openLB(i));
+      closeBtn.onclick = closeLB;
+      prevBtn.onclick = () => next(-1);
+      nextBtn.onclick = () => next(1);
+      lightbox.onclick = e => { if (e.target === lightbox) closeLB(); };
+    </script>
+
+  </section>
+
+
+
+  <!--project counts-->
+  <section class="stats-section">
+    <div class="stat-box">
+      <h2 class="count" data-target="1046">0</h2>
+      <p>Happy Family</p>
+    </div>
+    <div class="stat-box">
+      <h2 class="count" data-target="18">0</h2>
+      <p>Lakh Sqft Delivered</p>
+    </div>
+    <div class="stat-box">
+      <h2 class="count" data-target="10">0</h2>
+      <p>Upcoming Lakh Sqft </p>
+    </div>
+    <div class="stat-box">
+      <h2 class="count" data-target="21">0</h2>
+      <p>Years of consistency</p>
+    </div>
+  </section>
+
+  <!--footer-->
+  <!-- ======= Footer Section ======= -->
+  <footer class="footer">
+
+
+
+    <div class="footer-content">
+      <!-- Logo -->
+      <div class="footer-logo">
+        <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo" />
+      </div>
+
+
+
+      <!-- Footer Columns -->
+      <div class="footer-columns">
+        <div class="footer-map-container">
+          <img src="image/World_map_(blue_dots).svg" alt="World Map" class="footer-map" />
+        </div>
+        <!-- Social Links -->
+        <div class="footer-col">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a
+              href="https://www.google.com/search?q=akruti+developer&sca_esv=8589ff96c128bd89&sxsrf=AE3TifMQm4MMKCf6JSjWer340YbYAeOKhQ%3A1764587489988&ei=4XctafONPICC4-EPucqxiQY&ved=0ahUKEwizgpDUoJyRAxUAwTgGHTllLGEQ4dUDCBE&uact=5&oq=akruti+developer&gs_lp=Egxnd3Mtd2l6LXNlcnAiEGFrcnV0aSBkZXZlbG9wZXIyChAjGIAEGCcYigUyBBAjGCcyBRAAGIAEMgoQABiABBgUGIcCMgUQABiABDIFEAAYgAQyBxAAGIAEGAoyCxAuGIAEGMcBGK8BMgYQABgWGB4yBhAAGBYYHkjfClDABVjABXABeAGQAQCYAZIBoAGSAaoBAzAuMbgBA8gBAPgBAZgCAqACngHCAgcQIxiwAxgnwgIKEAAYsAMY1gQYR8ICExAuGIAEGLADGEMYxwEYigUYrwGYAwCIBgGQBgqSBwMxLjGgB5QLsgcDMC4xuAeXAcIHAzItMsgHCg&sclient=gws-wiz-serp"><img
+                src="image/google-svgrepo-com.svg" alt="Facebook" /></a>
+            <a href="https://www.linkedin.com/company/akrutideveloper/"><img
+                src="image/linkedin-rounded-svgrepo-com.svg" alt="LinkedIn" /></a>
+            <a href="https://www.instagram.com/akrutideveloper?igsh=MXBmY3djbDQ1dm0yOA%3D%3D&utm_source=qr"><img
+                src="image/instagram-167-svgrepo-com.svg" alt="Instagram" /></a>
+          </div>
+        </div>
+
+        <!-- Address -->
+        <div class="footer-col">
+          <h3>Find Us</h3>
+          <p>403, Level 4, Stellar Enclave,<br>
+            Aundh, Pune, Maharashtra, India.<br>
+            Pincode: 411007</p>
+          <p> Email: contactakrutii@gmail.com <br>
+              Phone: +91 8007-44-9944</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="home.html">› Home</a></li>
+            <li><a href="about.html">› About Us</a></li>
+            <li><a href="contact.html">› Contact Us</a></li>
+            <li><a href="career.html">› Career</a></li>
+            <li><a href="channel-partner.html">› Channel Partner</a></li>
+            <li><a href="nri-corner.html">› NRI Corner</a></li>
+            <li><a href="our-services.html">› Our Services</a></li>
+            <li><a href="project.html">› Completed Projects</a></li>
+            <li><a href="public-advisory.html">› Public Advisory</a></li>
+            <li><a href="terms.html">› Terms & conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Our Project -->
+        <div class="footer-col">
+          <h3>Our Projects</h3>
+          <ul>
+            <li><a href="antaaya.html">Antaaya</a></li>
+            <li><a href="abt.html">ABT | Pune</a></li>
+            <li><a href="antaaya-villas.html">Antaaya Villas</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>Copyright ©2026 | All Rights Reserved | Akruti Developer | <a href="#" id="privacyPolicyLink">Privacy
+          Policy</a></p>
+    </div>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+      <a href="tel:+91 8007-44-9944" class="float-btn call">
+        <img src="image/phone-call-svgrepo-com (1).svg" alt="Call" />
+      </a>
+      <a href="https://wa.me/918007449944" target="_blank" class="float-btn whatsapp">
+        <img src="image/whatsapp-svgrepo-com.svg" alt="WhatsApp" />
+      </a>
+    </div>
+  </footer>
+
+
+
+  <script src="script.js"></script>
+</body>
+
+</html
+

@@ -1,0 +1,584 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" href="image/akruti-final-logo.png" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="image\akruti-final-logo.png">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+        integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+        integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+        crossorigin="anonymous"></script>
+    <title>Terms and conditions | Akruti Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <nav style="height: 65px;">
+            <div class="navbar">
+                <a href="home.html" class="navbar-logo"><img src="image/Final Logo AKRUTI.svg" style="width: 200px;"
+                        alt=""></a>
+                <!-- Hamburger Icon -->
+                <div class="menu-toggle navbar-menu-toggle" id="menuToggle" aria-label="open menu">
+                    <span style="background: black;"></span>
+                    <span style="background: #0071bb;"></span>
+                    <span style="background: black;"></span>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <nav class="mobile-menu" id="mobileMenu">
+                <ul>
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li class="dropdown">
+                        <a href="project.html">Our Projects </a>
+                    </li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="our-services.html">Our Services</a></li>
+                    <li><a href="career.html">Career</a></li>
+                    <li><a href="channel-partner.html">Channel Partner</a></li>
+                    <li><a href="nri-corner.html">NRI Corner</a></li>
+                </ul>
+            </nav>
+    </header>
+
+    <!-- STICKY NAVBAR (shows on scroll) -->
+    <header class="sticky-navbar">
+        <nav style="height: 65px;">
+            <div class="navbar">
+                <a href="home.html"><img src="image/Final Logo AKRUTI.svg" style="width: 200px;" alt=""></a>
+                <!-- Hamburger Icon -->
+                <div class="menu-toggle" id="menuTogglesticky" aria-label="open menu">
+                    <span style="background: black;"></span>
+                    <span style="background: #0071bb;"></span>
+                    <span style="background: black;"></span>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <nav class="mobile-menu" id="mobileMenusticky">
+                <ul>
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li class="dropdown">
+                        <a href="project.html">Our Projects </a>
+                    </li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="our-services.html">Our Services</a></li>
+                    <li><a href="career.html">Career</a></li>
+                    <li><a href="channel-partner.html">Channel Partner</a></li>
+                    <li><a href="nri-corner.html">NRI Corner</a></li>
+                </ul>
+            </nav>
+
+
+    </header>
+
+
+
+    <style>
+        .public {
+            width: 100%;
+            margin-top: 100px;
+            padding: 60px 0;
+            /* background: url('contact-temp-bg.jpeg') center/cover no-repeat; */
+            background: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            position: relative;
+
+            opacity: 0;
+            transform: translateY(-60px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        /* When visible */
+        .public.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .heading {
+            width: 60%;
+        }
+
+        .heading h2 {
+            color: black;
+            font-size: 35px;
+            font-weight: bold;
+            margin-bottom: 10px;
+
+
+        }
+
+        .heading h3 {
+            color: black;
+            font-size: 20px;
+            font-weight: bold;
+            text-align: left;
+        }
+
+        .heading p {
+            color: black;
+            font-size: 14px;
+            text-align: justify;
+
+        }
+
+        .heading .underline {
+            width: 180px;
+            height: 2.8px;
+            background: #0071bb;
+
+            border-radius: 10px;
+            margin: auto;
+            margin-bottom: 30px;
+
+        }
+
+        /* ===== PUBLIC SECTION FADE FROM TOP ===== */
+
+        /* Children stagger animation */
+        .public .heading h2,
+        .public .heading .underline,
+        .public .heading h3,
+        .public .heading p {
+            opacity: 0;
+            transform: translateY(-30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .public.show .heading h2 {
+            opacity: 1;
+            transform: translateY(0);
+            transition-delay: 0.2s;
+        }
+
+        .public.show .heading .underline {
+            opacity: 1;
+            transform: translateY(0);
+            transition-delay: 0.4s;
+        }
+
+        .public.show .heading h3 {
+            opacity: 1;
+            transform: translateY(0);
+            transition-delay: 0.6s;
+        }
+
+        .public.show .heading p {
+            opacity: 1;
+            transform: translateY(0);
+            transition-delay: 0.65s;
+        }
+    </style>
+
+    <!-- Animation -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const sections = document.querySelectorAll(".public");
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("show");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0
+            });
+
+            sections.forEach(section => {
+                observer.observe(section);
+                // Check if already in view on load
+                const rect = section.getBoundingClientRect();
+                if (rect.top < window.innerHeight && rect.bottom > 0) {
+                    section.classList.add("show");
+                    observer.unobserve(section);
+                }
+            });
+
+        });
+    </script>
+
+
+    <section class="public">
+        <div class="heading">
+            <h2> <strong> Terms and conditions</strong></h2>
+            <div class="underline"></div>
+            <p>WEBSITE TERMS AND CONDITIONS OF USE WITH AKRUTI DEVELOPERS WEBSITES.
+                PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY BEFORE USING THIS SITE.
+
+            </p>
+            <h3>ABOUT US</h3>
+            <p>
+                www.akrutideveloper.com is a site operated by Akruti Developers and its group companies (that is,
+                its affiliates,
+                subsidiaries, ultimate holding company and its subsidiaries) ("we", "our", "us", or "Akruti").
+            </p>
+            <h3>TERMS OF WEBSITE USE</h3>
+            <p>
+                These terms of use (together with the documents referred therein) set out the terms on which
+                you may make use of our website www.akrutideveloper.com www.akrutideveloper.in, and any other website or
+                mobile
+                application operated by us ("Our Sites"), whether as a guest or a registered user. Use of Our Sites
+                includes accessing,
+                browsing or registering to use Our Sites. By proceeding to view Our Sites or any part of it, you
+                acknowledge that you have read,
+                understood and accepted these terms which shall constitute the entire binding agreement between you and
+                Akruti.
+                These terms may be varied by Akruti from time to time and the revised terms will be deemed to apply at
+                the relevant time in respect
+                of your registration and/or use of Our Sites. Please read these terms carefully before you start to use
+                Our Sites,
+                as these will apply to your use of Our Sites. If you do not agree to these terms, you must not use Our
+                Sites.
+            </p>
+            <h3>CHANGES TO THESE TERMS</h3>
+            <p>
+                We may revise these terms at any time by amending this page.<br>
+                Please check this page from time to time to take notice of any changes we made, as they are binding on
+                you.
+            </p>
+            <h3>ACCURACY OF INFORMATION ON OUR SITE</h3>
+            <p>
+                We may update Our Sites from time to time, and may change the content at any time. Although we make
+                reasonable
+                efforts to update the information on Our Sites, please note that any of the content may be out of date
+                at any given time,
+                and we are under no obligation to update it.
+            </p>
+            <p>
+                We do not guarantee that Our Sites, or their content, will be free from errors or omissions.
+                Akruti excludes all liability for any errors or omissions in the content to the fullest extent permitted
+                by law.
+            </p>
+            <p>
+                The information contained on Our Sites is provided for general guidance and for illustrative purposes
+                only. It is not intended to amount to advice on which you should rely. Whilst reasonable care has been
+                taken in providing this information, Akruti and its related companies and their representatives,
+                consultants and agents and, where applicable, the sellers or lessors of a property whose agents we may
+                be, accept no responsibility for, and, to the fullest extent permitted by law, exclude any liability
+                for, any loss or damage whatsoever arising out of or related to the accuracy or completeness of any
+                information contained on Our Sites or for any action taken in reliance on such information by any person
+                whether purchaser, potential purchaser, estate agent, advertiser, introducer or otherwise. We do not
+                make any representation or give any warranty, guarantee, condition, undertaking or term either expressed
+                or implied as to the condition, quality, state of readiness or fitness for purpose of any property or
+                any other information on Our Sites. No person employed or engaged by or on behalf of us has any
+                authority to make or give any representation or warranty whatever in relation to any property. Our Sites
+                do not constitute, nor constitute part of, an offer, contract, warranty or guarantee.
+            </p>
+            <p>
+                You should take appropriate steps to verify any information contained on Our Sites, by inspecting the
+                property and any other relevant documentation, and where applicable seek proper legal, tax and, if
+                appropriate, independent financial advice, from a qualified professional adviser before taking, or
+                refraining from, any action on the basis of the content on our sites. Nothing on Our Sites shall be
+                regarded or taken as legal or financial advice.
+            </p>
+            <p>
+                Notwithstanding the generality of the above, please note that: <br>
+
+                (i) all descriptions, dimensions, references to condition and necessary permission for use and
+                occupation, and other details are given in good faith and are believed to be correct, but no person,
+                whether purchaser, potential purchaser, estate agent, advertiser, introducer or otherwise, should rely
+                on them as statements or representations of fact, but must satisfy themselves by inspection or otherwise
+                as to the correctness of each of them.<br>
+
+                (ii) commentary, descriptions, figures, calculations, example financial projections (including, where
+                applicable, examples of possible rental income and yields), plans, images and representations are
+                illustrative only.<br>
+
+                (iii) images and plans may include artist impressions and computer-generated images which are not to
+                scale.<br>
+
+                (iv) changes to the property may be made during the further planning or development stages of any
+                development or otherwise, and dimensions, fittings, finishes, ongoing costs and specifications and
+                representations and any other aspect are subject to change without notice.<br>
+
+                (v) measurements provided are taken at the widest points of rooms, except on angled walls where the
+                measurement is generally taken at the centre of the room.<br>
+
+                (vi) apartment numbers are for sales purposes only and postal addresses may differ and<br>
+
+                (vii) all journey times stated are approximate.<br>
+            </p>
+            <h3>ACCESSING OUR SITE</h3>
+            <p>
+                Our Sites are made available free of charge.<br>
+
+                If you are provided with a user identification code, password or otherwise as part of our security
+                procedures, you must treat such information as confidential. You must not disclose it to any third
+                party.
+            </p>
+            <p>
+                We have the right to disable any user identification code or password, whether chosen by you or
+                allocated by us, at any time, if in our reasonable opinion you have failed to comply with any of the
+                provisions of these terms.
+            </p>
+            <p>
+                We do not guarantee that Our Sites, or any content on them, will always be available or be
+                uninterrupted. Access to Our Sites is permitted on a temporary basis. We may suspend, withdraw,
+                discontinue or change all or any part of Our Sites without notice. We will not be liable to you if for
+                any reason any of Our Sites are unavailable at any time or for any period. You are responsible for
+                making all arrangements necessary for you to have access to Our Sites.
+            </p>
+            <p>
+                You are also responsible for ensuring that all persons who access Our Sites through your internet
+                connection are aware of these terms and other applicable terms and conditions and that they comply with
+                them.
+            </p>
+            <h3>INTELLECTUAL PROPERTY RIGHTS</h3>
+            <p>
+                We are the owner or the licensee of all intellectual property rights in Our Sites, and in the material
+                published on them. You acknowledge and accept that all of the copyright, database rights and any other
+                intellectual property rights which subsist in the design, layout, processes, functions, data and content
+                of Our Sites are the property of Akruti or our licensors, information providers or contributors and we
+                reserve all our rights in the same. No part of Our Sites, their content or any of their underlying
+                software and databases may be copied or reproduced, shared with third parties, reverse engineered,
+                reverse assembled, or used to create any derivative work (whether in physical or electronic form)
+                without our prior written consent.
+            </p>
+            <p>
+                You must not modify the paper or digital copies of any materials you have printed off or downloaded in
+                any way, and you must not use any illustrations, photographs, video or audio sequences or any graphics
+                separately from any accompanying text. Our status (and that of any identified contributors) as the
+                authors of content on Our Sites must always be acknowledged. You are not permitted to publish the
+                contents of Our Sites including but not limited to publication on any other website or computer
+                environment. You must not use any part of the content on Our Sites for commercial purposes without
+                obtaining a licence to do so from us or our licensors. If you print off, copy or download any part of
+                Our Sites in breach of these terms, your right to use Our Sites will cease immediately and you must, at
+                our option, return or destroy any copies of the materials you have made.
+            </p>
+            <h3>LIMITATION OF OUR LIABILITY</h3>
+            <p>
+                To the extent permitted by law, we exclude all conditions, warranties, representations or other terms
+                which may apply to Our Sites or any content on them, whether express or implied.
+            </p>
+            <p>
+                We will not be liable to any user for any loss or damage, whether in contract, tort (including
+                negligence), breach of statutory duty, or otherwise, even if foreseeable, arising under or in connection
+                with: use of, or inability to use, Our Sites; or use of or reliance on any content displayed on Our
+                Sites.
+            </p>
+            <p>
+                If you are a business user, please note that in particular, we will not be liable for: loss of profits,
+                sales, business, or revenue; business interruption; loss of anticipated savings; loss of business
+                opportunity, goodwill or reputation; or any indirect or consequential loss or damage.
+            </p>
+            <p>
+                If you are a consumer user, please note that we only provide Our Sites for domestic and private use. You
+                agree not to use Our Sites for any commercial or business purposes, and we have no liability to you for
+                any loss of profit, loss of business, business interruption, or loss of business opportunity.
+            </p>
+            <p>
+                We will not be liable for any loss or damage caused by a virus, distributed denial-of-service attack, or
+                other technologically harmful material that may infect your computer equipment, computer programs, data
+                or other proprietary material due to your use of Our Sites or to your downloading of any content on it,
+                or on any website linked to it.
+            </p>
+            <h3>VIRUSES</h3>
+            <p>
+                We do not guarantee that Our Sites will be secure or free from bugs or viruses.
+            </p>
+            <p>
+                You are responsible for configuring your information technology, computer programmes and platform in
+                order to access Our Sites. You should use your own virus protection software.
+            </p>
+            <p>
+                You must not misuse Our Sites by knowingly introducing viruses, trojans, worms, logic bombs or other
+                material which is malicious or technologically harmful. You must not attempt to gain unauthorised access
+                to Our Sites, the server on which Our Sites are stored or any server, computer or database connected to
+                Our Sites. You must not attack Our Sites via a denial-of-service attack or a distributed denial-of
+                service attack. By breaching this provision, you would commit a criminal offence under the Information
+                Technology Act, 2000 and/ or any statutory amendments made therein. We will report any such breach to
+                the relevant law enforcement authorities and we will co-operate with those authorities by disclosing
+                your identity to them. In the event of such a breach, your right to use Our Sites will cease
+                immediately.
+            </p>
+            <h3>LINKS</h3>
+            <p>
+                Where Our Sites contain links to other sites and resources provided by third parties, these links are
+                provided for your information only.
+            </p>
+            <p>
+                We have no control over the contents of those sites or resources. We assume no responsibility for the
+                content of websites linked on Our Sites. Such links should not be interpreted as endorsement by us of
+                those linked websites. We will not be liable for any loss or damage that may arise from your use of
+                them.
+            </p>
+            <p>
+                You may link to our home page, provided you do so in a way that is fair and legal and does not damage
+                our reputation or take advantage of it.
+            </p>
+            <p>
+                You must not establish a link in such a way as to suggest any form of association, approval or
+                endorsement on our part where none exists.
+            </p>
+            <p>
+                You must not establish a link to Our Site in any website that is not owned by you. <br>
+
+                Our Site must not be framed on any other site, nor may you create a link to any part of Our Site other
+                than the home page. We reserve the right to withdraw linking permission without notice.
+            </p>
+            <h3>INDEMNITY</h3>
+            <p>
+                If you breach any of the terms and conditions or any law or do any act or deed that affects our rights
+                or of the third parties, we reserve the right to terminate your right to use Our Sites forthwith without
+                any notice to you. The provisions of these terms and conditions shall survive any such termination. You
+                shall also be liable to indemnify us, our respective subsidiaries, affiliates, associates, directors,
+                officers, agents and employees and defend and hold us/ them harmless from any claim or demand or action
+                arising out of any such breach by you. In case we fail to act with respect to a breach committed by you
+                or any other party, such failure shall not constitute a waiver nor shall it preclude us from exercising
+                the right to act in respect of subsequent breaches.
+            </p>
+            <h3>OTHER APPLICABLE TERMS</h3>
+            <p>
+                For information about Akruti’s data protection practices, please read Akruti’s Privacy Policy at
+                https://www.akrutideveloper.com/privacy-policy. This policy explains how Akruti treats your personal
+                information and protects your privacy when you use Our Sites. <br>
+
+                You agree to the use of your data in accordance with Akruti’s Privacy Policies
+            </p>
+            <h3>APPLICABLE LAW</h3>
+            <p>
+                If you are a consumer, please note that these terms, its subject matter and its formation, shall be
+                governed by laws of India and the Courts of Mumbai shall have an exclusive jurisdiction in respect of
+                any matter or dispute arising out of or in respect of the these terms.
+            </p>
+            <p>
+                Thank you for visiting our sites.
+            </p>
+
+
+
+
+
+
+
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+    <!--footer-->
+    <!-- ======= Footer Section ======= -->
+    <footer class="footer">
+
+
+
+        <div class="footer-content">
+            <!-- Logo -->
+            <div class="footer-logo">
+                <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo" />
+            </div>
+
+
+
+            <!-- Footer Columns -->
+            <div class="footer-columns">
+                <div class="footer-map-container">
+                    <img src="image/World_map_(blue_dots).svg" alt="World Map" class="footer-map" />
+                </div>
+                <!-- Social Links -->
+                <div class="footer-col">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a
+                            href="https://www.google.com/search?q=akruti+developer&sca_esv=8589ff96c128bd89&sxsrf=AE3TifMQm4MMKCf6JSjWer340YbYAeOKhQ%3A1764587489988&ei=4XctafONPICC4-EPucqxiQY&ved=0ahUKEwizgpDUoJyRAxUAwTgGHTllLGEQ4dUDCBE&uact=5&oq=akruti+developer&gs_lp=Egxnd3Mtd2l6LXNlcnAiEGFrcnV0aSBkZXZlbG9wZXIyChAjGIAEGCcYigUyBBAjGCcyBRAAGIAEMgoQABiABBgUGIcCMgUQABiABDIFEAAYgAQyBxAAGIAEGAoyCxAuGIAEGMcBGK8BMgYQABgWGB4yBhAAGBYYHkjfClDABVjABXABeAGQAQCYAZIBoAGSAaoBAzAuMbgBA8gBAPgBAZgCAqACngHCAgcQIxiwAxgnwgIKEAAYsAMY1gQYR8ICExAuGIAEGLADGEMYxwEYigUYrwGYAwCIBgGQBgqSBwMxLjGgB5QLsgcDMC4xuAeXAcIHAzItMsgHCg&sclient=gws-wiz-serp"><img
+                                src="image/google-svgrepo-com.svg" alt="Facebook" /></a>
+                        <a href="https://www.linkedin.com/company/akrutideveloper/"><img
+                                src="image/linkedin-rounded-svgrepo-com.svg" alt="LinkedIn" /></a>
+                        <a href="https://www.instagram.com/akrutideveloper?igsh=MXBmY3djbDQ1dm0yOA%3D%3D&utm_source=qr"><img
+                                src="image/instagram-167-svgrepo-com.svg" alt="Instagram" /></a>
+                    </div>
+                </div>
+
+                <!-- Address -->
+                <div class="footer-col">
+                    <h3>Find Us</h3>
+                    <p>403, Level 4, Stellar Enclave,<br>
+                        Aundh, Pune, Maharashtra, India.<br>
+                        Pincode: 411007</p>
+                    <p> Email: contactakrutii@gmail.com <br>
+                       Phone: +91 8007-44-9944</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="home.html">› Home</a></li>
+                        <li><a href="about.html">› About Us</a></li>
+                        <li><a href="contact.html">› Contact Us</a></li>
+                        <li><a href="career.html">› Career</a></li>
+                        <li><a href="channel-partner.html">› Channel Partner</a></li>
+                        <li><a href="nri-corner.html">› NRI Corner</a></li>
+                        <li><a href="our-services.html">› Our Services</a></li>
+                        <li><a href="project.html">› Completed Projects</a></li>
+                        <li><a href="public-advisory.html">› Public Advisory</a></li>
+                        <li><a href="terms.html">› Terms & conditions</a></li>
+                    </ul>
+                </div>
+
+                <!-- Our Project -->
+                <div class="footer-col">
+                    <h3>Our Projects</h3>
+                    <ul>
+                        <li><a href="antaaya.html">Antaaya</a></li>
+                        <li><a href="abt.html">ABT | Pune</a></li>
+                        <li><a href="antaaya-villas.html">Antaaya Villas</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <p>Copyright ©2026 | All Rights Reserved | Akruti Developer | <a href="#" id="privacyPolicyLink">Privacy
+                    Policy</a></p>
+        </div>
+
+        <!-- Floating Buttons -->
+        <div class="floating-buttons">
+            <a href="tel:+91 8007-44-9944" class="float-btn call">
+                <img src="image/phone-call-svgrepo-com (1).svg" alt="Call" />
+            </a>
+            <a href="https://wa.me/918007449944" target="_blank" class="float-btn whatsapp">
+                <img src="image/whatsapp-svgrepo-com.svg" alt="WhatsApp" />
+            </a>
+        </div>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+

@@ -1,0 +1,542 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="icon" href="image/akruti-final-logo.png" type="image/png">
+  <link rel="apple-touch-icon" sizes="180x180" href="image\akruti-final-logo.png">
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+    integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+    integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+    crossorigin="anonymous"></script>
+  <title>Contact | Akruti Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <nav style="height: 65px;">
+      <div class="navbar">
+        <a href="home.html" class="navbar-logo"><img src="image/Akruti White Background Logo.svg" style="width: 200px;"
+            alt=""></a>
+        <!-- Hamburger Icon -->
+        <div class="menu-toggle navbar-menu-toggle" id="menuToggle" aria-label="open menu">
+          <span style="background: white;"></span>
+          <span style="background: #0071bb;"></span>
+          <span style="background: white;"></span>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav class="mobile-menu" id="mobileMenu">
+        <ul>
+          <li><a href="home.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="dropdown">
+            <a href="project.html">Our Projects </a>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="our-services.html">Our Services</a></li>
+          <li><a href="redevelopment.html">Redevelopment</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="channel-partner.html">Channel Partner</a></li>
+          <li><a href="nri-corner.html">NRI Corner</a></li>
+        </ul>
+      </nav>
+  </header>
+
+  <!-- STICKY NAVBAR (shows on scroll) -->
+  <header class="sticky-navbar">
+    <nav style="height: 65px;">
+      <div class="navbar">
+        <a href="home.html"><img src="image/Final Logo AKRUTI.svg" style="width: 200px;" alt=""></a>
+        <!-- Hamburger Icon -->
+        <div class="menu-toggle" id="menuTogglesticky" aria-label="open menu">
+          <span style="background: black;"></span>
+          <span style="background: #0071bb;"></span>
+          <span style="background: black;"></span>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav class="mobile-menu" id="mobileMenusticky">
+        <ul>
+          <li><a href="home.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="dropdown">
+            <a href="project.html">Our Projects </a>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="our-services.html">Our Services</a></li>
+          <li><a href="redevelopment.html">Redevelopment</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="channel-partner.html">Channel Partner</a></li>
+          <li><a href="nri-corner.html">NRI Corner</a></li>
+        </ul>
+      </nav>
+
+  </header>
+
+
+  <!-- header for contact-->
+  <header class="page-header">
+    <h1 class="contact-intro">Contact Us</h1>
+  </header>
+  <!-- style for contact-->
+  <style>
+    .page-header {
+      top: -50px;
+      height: 70vh;
+      background: url('contact-bg.jpeg') center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+
+      opacity: 0;
+      transform: translateY(-80px);
+      animation: bgFadeDown 1.2s ease-out forwards;
+    }
+
+    @keyframes bgFadeDown {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .page-header h1 {
+      color: white;
+      font-size: 48px;
+      font-weight: bold;
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: headingSlideDown 1s ease-out forwards;
+      animation-delay: 0.6s;
+      /* starts after background finishes */
+    }
+
+    @keyframes headingSlideDown {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+
+  <!-- Contact -->
+  <section class="contact-section">
+
+    <h1>Get In Touch With Us</h1>
+    <div class="underline"></div>
+
+    <div class="contact-container">
+      <!-- LEFT: Form -->
+      <!-- LEFT: Form -->
+      <form id="contactForm" class="contact-form" action="contactmail.php" method="POST">
+        <input type="hidden" name="form_type" value="contact_form">
+
+
+        <div class="form-group">
+          <label>Your name <span>*</span></label>
+          <input type="text" name="name" placeholder="Name" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your email<span>*</span></label>
+            <input type="email" name="email" placeholder="Email" required />
+          </div>
+          <div class="form-group">
+            <label>Your phone<span>*</span></label>
+            <input type="tel" name="phone" placeholder="Phone" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Select Category</label>
+          <select name="category" id="category" required>
+            <option value="">— Please choose an option —</option>
+            <option value="Akruti | Office">Akruti | Office</option>
+            <option value="Akruti | Villas">Akruti | Villas</option>
+            <option value="Akruti | Showroom">Akruti | Showroom</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Select Project</label>
+          <select name="project" id="project" required>
+            <option value="">— Please choose a category first —</option>
+          </select>
+        </div>
+
+
+        <div class="form-group">
+          <label>Select budget</label>
+          <select name="budget" required>
+            <option value="">—Please choose an option—</option>
+            <option>60 L - 1.5 Cr</option>
+            <option>1.5 Cr - 2.5 Cr</option>
+            <option>2.5 Cr - 4 Cr</option>
+            <option>4 Cr - Above</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Your message</label>
+          <textarea name="message" rows="4" placeholder="Message"></textarea>
+        </div>
+
+
+        <button type="submit" class="btn" style="background-color: #0071bb;">Submit</button>
+        <div id="popupMessage" class="popup hidden">
+          <p>✅ Your message has been sent successfully!</p>
+        </div>
+
+        <style>
+          .popup {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #0071bb;
+            color: white;
+            padding: 14px 20px;
+            border-radius: 8px;
+            font-size: 16px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+            z-index: 999999;
+            opacity: 0;
+            transform: translateY(-20px);
+            transition: all 0.4s ease;
+          }
+
+          .popup.show {
+            opacity: 1;
+            transform: translateY(0);
+          }
+
+          .hidden {
+            display: none;
+          }
+
+          .add-logo {
+            margin-top: 100px;
+            margin-bottom: 50px;
+          }
+
+          .project-logo {
+            height: 70px !important;
+            width: 200px !important;
+            display: block !important;
+            object-fit: contain !important;
+            margin: 0 !important;
+            padding: 0 !important;
+          }
+
+          .form-group span {
+            color: red;
+            margin-left: 4px;
+          }
+        </style>
+
+      </form>
+
+      <!-- RIGHT: Address -->
+      <div class="contact-info">
+        <div class="info-left">
+          <div class="add-logo">
+            <img src="image/Akruti Black Logo (Fetured Project).svg" alt="Akruti Logo" class="project-logo">
+          </div>
+
+          <h3> Office Address</h3>
+          <p>403, Level 4, Stellar Enclave,<br>
+            Aundh, Pune, Maharashtra, India.<br>
+            Pincode: 411007</p>
+
+          <h3>General Inquiries</h3>
+          <p>
+            Email: contactakrutii@gmail.com <br>
+            Phone: +91 8007-44-9944
+          </p>
+        </div>
+
+        <div class="info-right">
+          <!-- MAP -->
+          <div class="map-container" style="margin-top: 40px;">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.2526877980595!2d73.80511607595741!3d18.562643267886223!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf4b72fa7f13%3A0x9e08707f9c5d80bd!2sAkruti%20Developer!5e0!3m2!1sen!2sin!4v1763979591490!5m2!1sen!2sin"
+              allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+
+      </div>
+
+
+    </div>
+
+  </section>
+
+  <script>
+    const categorySelect = document.getElementById("category");
+    const projectSelect = document.getElementById("project");
+
+    const projectData = {
+
+      "Akruti | Villas": [
+        "Akruti | AVL"
+      ],
+      "Akruti | Office": [
+        "Akruti | ABT",
+        "Akruti | Antaaya"
+      ],
+      "Akruti | Showroom": [
+        "Akruti | Antaaya"
+      ]
+    };
+
+    categorySelect.addEventListener("change", function () {
+      const selectedCategory = this.value;
+
+      // Reset project dropdown
+      projectSelect.innerHTML =
+        '<option value="">— Please choose an option —</option>';
+
+      if (!selectedCategory) return;
+
+      // Populate projects based on category
+      projectData[selectedCategory].forEach(project => {
+        const option = document.createElement("option");
+        option.value = project;
+        option.textContent = project;
+        projectSelect.appendChild(option);
+      });
+    });
+  </script>
+
+  <!-- animation -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const contactSection = document.querySelector(".contact-section");
+
+      if (window.innerWidth <= 768) {
+        // On mobile, add class directly for immediate animation
+        contactSection.classList.add("show");
+      } else {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              contactSection.classList.add("show");
+              observer.unobserve(contactSection); // run once
+            }
+          });
+        }, {
+          threshold: 0.2
+        });
+
+        if (contactSection) {
+          observer.observe(contactSection);
+        }
+      }
+
+    });
+  </script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const contactContainer = document.querySelector(".contact-container");
+
+      if (window.innerWidth <= 768) {
+        // On mobile, add class directly for immediate animation
+        contactContainer.classList.add("show");
+      } else {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              contactContainer.classList.add("show");
+              observer.unobserve(contactContainer); // run once
+            }
+          });
+        }, {
+          threshold: 0.2
+        });
+
+        if (contactContainer) {
+          observer.observe(contactContainer);
+        }
+      }
+
+    });
+  </script>
+
+
+
+  <!-- style for contact map -->
+  <style>
+    .info-right .map-container {
+      position: relative;
+      width: 130%;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .info-right .map-container iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 350px;
+      border-radius: 10px;
+      border: 0;
+    }
+
+    /* Laptop */
+    @media (max-width: 1280px) {
+      .map-container {
+        height: 450px;
+      }
+    }
+
+    /* Tablet */
+    @media (max-width: 992px) {
+      .map-container {
+        height: 400px;
+        padding: 10px;
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+      .map-container {
+        height: 350px;
+      }
+    }
+  </style>
+
+  <!--project counts-->
+  <section class="stats-section">
+    <div class="stat-box">
+      <h2 class="count" data-target="1046">0</h2>
+      <p>Happy Family</p>
+    </div>
+    <div class="stat-box">
+      <h2 class="count" data-target="18">0</h2>
+      <p>Lakh Sqft Delivered</p>
+    </div>
+    <div class="stat-box">
+      <h2 class="count" data-target="10">0</h2>
+      <p>Upcoming Lakh Sqft </p>
+    </div>
+    <div class="stat-box">
+      <h2 class="count" data-target="21">0</h2>
+      <p>Years of consistency</p>
+    </div>
+  </section>
+  <!--footer-->
+  <!-- ======= Footer Section ======= -->
+  <footer class="footer">
+
+
+
+    <div class="footer-content">
+      <!-- Logo -->
+      <div class="footer-logo">
+        <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo" />
+      </div>
+
+
+
+      <!-- Footer Columns -->
+      <div class="footer-columns">
+        <div class="footer-map-container">
+          <img src="image/World_map_(blue_dots).svg" alt="World Map" class="footer-map" />
+        </div>
+        <!-- Social Links -->
+        <div class="footer-col">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a
+              href="https://www.google.com/search?q=akruti+developer&sca_esv=8589ff96c128bd89&sxsrf=AE3TifMQm4MMKCf6JSjWer340YbYAeOKhQ%3A1764587489988&ei=4XctafONPICC4-EPucqxiQY&ved=0ahUKEwizgpDUoJyRAxUAwTgGHTllLGEQ4dUDCBE&uact=5&oq=akruti+developer&gs_lp=Egxnd3Mtd2l6LXNlcnAiEGFrcnV0aSBkZXZlbG9wZXIyChAjGIAEGCcYigUyBBAjGCcyBRAAGIAEMgoQABiABBgUGIcCMgUQABiABDIFEAAYgAQyBxAAGIAEGAoyCxAuGIAEGMcBGK8BMgYQABgWGB4yBhAAGBYYHkjfClDABVjABXABeAGQAQCYAZIBoAGSAaoBAzAuMbgBA8gBAPgBAZgCAqACngHCAgcQIxiwAxgnwgIKEAAYsAMY1gQYR8ICExAuGIAEGLADGEMYxwEYigUYrwGYAwCIBgGQBgqSBwMxLjGgB5QLsgcDMC4xuAeXAcIHAzItMsgHCg&sclient=gws-wiz-serp"><img
+                src="image/google-svgrepo-com.svg" alt="Facebook" /></a>
+            <a href="https://www.linkedin.com/company/akrutideveloper/"><img
+                src="image/linkedin-rounded-svgrepo-com.svg" alt="LinkedIn" /></a>
+            <a href="https://www.instagram.com/akrutideveloper?igsh=MXBmY3djbDQ1dm0yOA%3D%3D&utm_source=qr"><img
+                src="image/instagram-167-svgrepo-com.svg" alt="Instagram" /></a>
+          </div>
+        </div>
+
+        <!-- Address -->
+        <div class="footer-col">
+          <h3>Find Us</h3>
+          <p>403, Level 4, Stellar Enclave,<br>
+            Aundh, Pune, Maharashtra, India.<br>
+            Pincode: 411007</p>
+          <p> Email: contactakrutii@gmail.com <br>
+            Phone: +91 8007-44-9944</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="home.html">› Home</a></li>
+            <li><a href="about.html">› About Us</a></li>
+            <li><a href="contact.html">› Contact Us</a></li>
+            <li><a href="career.html">› Career</a></li>
+            <li><a href="channel-partner.html">› Channel Partner</a></li>
+            <li><a href="nri-corner.html">› NRI Corner</a></li>
+            <li><a href="our-services.html">› Our Services</a></li>
+            <li><a href="project.html">› Completed Projects</a></li>
+            <li><a href="public-advisory.html">› Public Advisory</a></li>
+            <li><a href="terms.html">› Terms & conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Our Project -->
+        <div class="footer-col">
+          <h3>Our Projects</h3>
+          <ul>
+            <li><a href="antaaya.html">Antaaya</a></li>
+            <li><a href="abt.html">ABT | Pune</a></li>
+            <li><a href="antaaya-villas.html">Antaaya Villas</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>Copyright ©2026 | All Rights Reserved | Akruti Developer | <a href="#" id="privacyPolicyLink">Privacy
+          Policy</a></p>
+    </div>
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+      <a href="tel:+91 8007-44-9944" class="float-btn call">
+        <img src="image/phone-call-svgrepo-com (1).svg" alt="Call" />
+      </a>
+      <a href="https://wa.me/918007449944" target="_blank" class="float-btn whatsapp">
+        <img src="image/whatsapp-svgrepo-com.svg" alt="WhatsApp" />
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
