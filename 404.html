@@ -1,0 +1,230 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" href="assets/images/brand/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/brand/favicon.png">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+        integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+    <title>Page not found | Akruti Developer</title>
+    <base href="/">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261105e" />
+    <link rel="stylesheet" href="assets/css/responsive.css?v=20261105e">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
+  <link rel="stylesheet" href="assets/css/pages/404.css?v=20261105e">
+  <link rel="stylesheet" href="assets/css/custom.css?v=20261105e">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <nav>
+            <div class="navbar">
+                <a href="home.html" class="navbar-logo"><img src="assets/images/brand/akruti-logo.svg" width="200" height="81"
+                        alt="Akruti Developer home"></a>
+                <!-- Hamburger Icon -->
+                <div class="menu-toggle navbar-menu-toggle" id="menuToggle" role="button" tabindex="0" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+                    <span style="background: black;"></span>
+                    <span style="background: #0071bb;"></span>
+                    <span style="background: black;"></span>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <nav class="mobile-menu" id="mobileMenu">
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li class="dropdown">
+                        <a href="project.html">Our Projects </a>
+                    </li>
+                    <li><a href="our-services.html">Our Services</a></li>
+                    <li><a href="career.html">Career</a></li>
+                    <li><a href="channel-partner.html">Channel Partner</a></li>
+                    <li><a href="nri-corner.html">NRI Corner</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="menu-contact"><a href="tel:+918007449944" class="main-btn blue-btn">Call us</a><a href="https://wa.me/918007449944" target="_blank" rel="noopener" class="main-btn ghost-btn">WhatsApp</a></div>
+            </nav>
+    </nav>
+  </header>
+
+    <!-- STICKY NAVBAR (shows on scroll) -->
+    <header class="sticky-navbar">
+        <nav>
+            <div class="navbar">
+                <a href="home.html"><img src="assets/images/brand/akruti-logo.svg" width="200" height="81" alt="Akruti Developer home"></a>
+                <!-- Hamburger Icon -->
+                <div class="menu-toggle" id="menuTogglesticky" role="button" tabindex="0" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenusticky">
+                    <span style="background: black;"></span>
+                    <span style="background: #0071bb;"></span>
+                    <span style="background: black;"></span>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <nav class="mobile-menu" id="mobileMenusticky">
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li class="dropdown">
+                        <a href="project.html">Our Projects </a>
+                    </li>
+                    <li><a href="our-services.html">Our Services</a></li>
+                    <li><a href="career.html">Career</a></li>
+                    <li><a href="channel-partner.html">Channel Partner</a></li>
+                    <li><a href="nri-corner.html">NRI Corner</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="menu-contact"><a href="tel:+918007449944" class="main-btn blue-btn">Call us</a><a href="https://wa.me/918007449944" target="_blank" rel="noopener" class="main-btn ghost-btn">WhatsApp</a></div>
+            </nav>
+
+
+    </nav>
+  </header>
+
+
+
+
+    <!-- Animation -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const sections = document.querySelectorAll(".public");
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("show");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0
+            });
+
+            sections.forEach(section => {
+                observer.observe(section);
+                // Check if already in view on load
+                const rect = section.getBoundingClientRect();
+                if (rect.top < window.innerHeight && rect.bottom > 0) {
+                    section.classList.add("show");
+                    observer.unobserve(section);
+                }
+            });
+
+        });
+    </script>
+
+
+    <section class="public page-404">
+        <div class="heading">
+            <p class="error-code" aria-hidden="true">404</p>
+            <h1 class="section-heading heading-center">Page not found</h1>
+            <p class="error-text">Sorry, the page you were looking for doesn’t exist or has moved. Try one of these instead.</p>
+            <div class="error-btns">
+                <a href="home.html" class="main-btn blue-btn">Go to the home page</a>
+                <a href="project.html" class="main-btn border-btn">See our projects</a>
+            </div>
+            <p class="error-help">Need help? Call <a href="tel:+918007449944">+91 8007-44-9944</a> or <a href="contact.html">contact us</a>.</p>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+    <!--footer-->
+    <!-- ======= Footer Section ======= -->
+    <footer class="footer">
+    <div class="footer-top">
+      <a href="home.html" class="footer-logo"><img loading="lazy" decoding="async" src="assets/images/brand/akruti-logo-white.svg" alt="Akruti Developer home" width="180" height="40"></a>
+      <div class="footer-follow">
+        <p class="follow-text">Follow us</p>
+        <div class="social-icons">
+          <a href="https://maps.google.com/?cid=11387475351192830141" target="_blank" rel="noopener" aria-label="Akruti Developer on Google Maps"><img loading="lazy" decoding="async" src="assets/images/icons/google.svg" alt="" width="20" height="20"></a>
+          <a href="https://www.linkedin.com/company/akrutideveloper/" target="_blank" rel="noopener" aria-label="Akruti Developer on LinkedIn"><img loading="lazy" decoding="async" src="assets/images/icons/linkedin.svg" alt="" width="20" height="20"></a>
+          <a href="https://www.instagram.com/akrutideveloper/" target="_blank" rel="noopener" aria-label="Akruti Developer on Instagram"><img loading="lazy" decoding="async" src="assets/images/icons/instagram.svg" alt="" width="20" height="20"></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-columns">
+      <div class="footer-map-container" aria-hidden="true"><img loading="lazy" decoding="async" src="assets/images/common/world-map-dots.png" alt="" width="760" height="475"></div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Find Us</h2>
+        <address class="footer-address">403, Level 4, Stellar Enclave,<br>Aundh, Pune, Maharashtra 411007, India</address>
+        <ul class="footer-contact">
+          <li><span>Email</span><a href="mailto:contactakrutii@gmail.com">contactakrutii@gmail.com</a></li>
+          <li><span>Phone</span><a href="tel:+918007449944">+91 8007-44-9944</a></li>
+        </ul>
+      </div>
+
+      <nav class="footer-col quick-links" aria-label="Quick links">
+        <h2 class="footer-title">Quick Links</h2>
+        <ul class="footer-links two-col">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="our-services.html">Our Services</a></li>
+          <li><a href="redevelopment.html">Redevelopment</a></li>
+          <li><a href="nri-corner.html">NRI Corner</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="channel-partner.html">Channel Partner</a></li>
+          <li><a href="public-advisory.html">Public Advisory</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Our projects">
+        <h2 class="footer-title">Our Projects</h2>
+        <ul class="footer-links">
+          <li><a href="antaaya.html">Antaaya</a></li>
+          <li><a href="abt.html">ABT, Pune</a></li>
+          <li><a href="antaaya-villas.html">Antaaya Villas</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-text">© 2026 Akruti Developer. All rights reserved.</p>
+      <p class="footer-text"><a href="privacy-policy.html" id="privacyPolicyLink">Privacy Policy</a><span aria-hidden="true">·</span><a href="terms.html">Terms &amp; Conditions</a></p>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <div class="floating-buttons" id="floatingButtons">
+    <div class="float-menu" id="floatMenu" hidden>
+      <a class="float-btn whatsapp" href="https://wa.me/918007449944" target="_blank" rel="noopener">
+        <span class="float-icon wa-icon"><img src="assets/images/icons/whatsapp.svg" alt="" width="20" height="20"></span>
+        <span>WhatsApp us</span>
+      </a>
+      <a class="float-btn" href="tel:+918007449944">
+        <span class="float-icon"><img src="assets/images/icons/phone.svg" alt="" width="20" height="20"></span>
+        <span>Call +91 8007-44-9944</span>
+      </a>
+    </div>
+    <button class="float-toggle" type="button" aria-expanded="false" aria-controls="floatMenu" aria-label="Contact options">
+      <svg class="open-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Zm-3 11H7v-2h10v2Zm0-4H7V7h10v2Z"/></svg>
+      <svg class="close-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M18.3 5.71 12 12l6.3 6.29-1.41 1.42L10.59 13.4 4.29 19.7 2.88 18.3 9.17 12 2.88 5.71 4.29 4.29l6.3 6.3 6.29-6.3z"/></svg>
+    </button>
+  </div>
+
+
+
+    <script src="assets/js/script.js?v=20261105e"></script>
+</body>
+
+</html>
+

@@ -1,0 +1,140 @@
+# ------------------------------------------------------------
+# 1. Force index.html as default document; no folder listings
+# ------------------------------------------------------------
+DirectoryIndex index.html
+Options -Indexes
+ServerSignature Off
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # ------------------------------------------------------------
+    # 0. HTTPS + www: http://... and https://akrutideveloper.com -> https://www.akrutideveloper.com
+    #    (skipped on localhost so local testing still works)
+    #    If the live site should be WITHOUT www, delete the two "akrutideveloper\.com" lines.
+    # ------------------------------------------------------------
+    RewriteCond %{HTTP_HOST} ^akrutideveloper\.com$ [NC]
+    RewriteRule ^ https://www.akrutideveloper.com%{REQUEST_URI} [R=301,L]
+
+    RewriteCond %{HTTPS} off
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https
+    RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:[0-9]+)?$ [NC]
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+    # ------------------------------------------------------------
+    # 0a. Hide dot-files and dot-folders (.github, .vscode, .git ...) - except .well-known (SSL checks)
+    # ------------------------------------------------------------
+    RewriteRule (^|/)\.(?!well-known(/|$)) - [R=404,L]
+
+    # 0a-2. Never serve the local-only files: the _unused/ review folder and notes (*.md)
+    RewriteRule ^_unused(/|$) - [R=404,L]
+    RewriteRule \.md$ - [R=404,L]
+
+    # 0a-3. HR data (career openings list, HR password hash): read only by PHP, never served
+    RewriteRule ^data(/|$) - [R=404,L]
+
+    # ------------------------------------------------------------
+    # 0b. Remove a trailing slash from page URLs: /about/ -> /about
+    #     (with the slash, relative paths like style.css loaded from /about/style.css = 404,
+    #      and the page showed without any CSS). Real folders are left alone.
+    # ------------------------------------------------------------
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+    # ------------------------------------------------------------
+    # 0c. Brochure PDFs live in /brochures/ (closed by brochures/.htaccess) and are only
+    #     served by forms/brochure-download.php after the brochure form.
+    #     Old direct links to root PDFs (/ABT%20Launching%20Soon.pdf) go through the same script:
+    #     it sends the PDF if the visitor filled the form in the last 30 minutes,
+    #     otherwise opens the form on the project page.
+    #     (A PDF that should be public goes in /assets/docs/.)
+    # ------------------------------------------------------------
+    RewriteRule ^([^/]+)\.pdf$ forms/brochure-download.php?f=$1 [B,L,NC]
+
+    # ------------------------------------------------------------
+    # Force root (/) to always serve index.html — fixes the jump issue
+    # ------------------------------------------------------------
+    RewriteRule ^$ index.html [L]
+
+    # ------------------------------------------------------------
+    # 2. Redirect /page.html → /page only if the .html file actually exists
+    #    (prevents redirecting to 404s — SEO safe)
+    # ------------------------------------------------------------
+    RewriteCond %{THE_REQUEST} \s/+([^\s?.]+)\.html[\s?] [NC]
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^(.+)\.html$ /$1 [R=301,L]
+
+    # ------------------------------------------------------------
+    # 3. Specific clean URLs
+    # ------------------------------------------------------------
+    RewriteRule ^home/?$                home.html                [L]
+    RewriteRule ^about/?$               about.html               [L]
+    RewriteRule ^abt/?$                 abt.html                 [L]
+    RewriteRule ^antaaya-villas/?$      antaaya-villas.html      [L]
+    RewriteRule ^antaaya/?$             antaaya.html             [L]
+    RewriteRule ^career/?$              career.html              [L]
+    RewriteRule ^contact/?$             contact.html             [L]
+    RewriteRule ^project/?$             project.html             [L]
+    RewriteRule ^our-services/?$        our-services.html        [L]
+    RewriteRule ^public-advisory/?$     public-advisory.html     [L]
+    RewriteRule ^terms/?$               terms.html               [L]
+
+    # ------------------------------------------------------------
+    # 4. Generic fallback: /anything → anything.html (if file exists)
+    #    This never runs on root because of the rule above
+    # ------------------------------------------------------------
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}.html -f
+    RewriteRule ^([^/.]+)/?$ $1.html [L]
+
+</IfModule>
+
+# ------------------------------------------------------------
+# 5. Security headers
+# ------------------------------------------------------------
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), payment=()"
+    # Browsers remember to use HTTPS for a year (only sent on HTTPS responses)
+    Header always set Strict-Transport-Security "max-age=31536000" env=HTTPS
+    Header always unset X-Powered-By
+    Header unset X-Powered-By
+</IfModule>
+
+# ------------------------------------------------------------
+# 6. Browser caching. CSS/JS links carry ?v=YYYYMMDDnn: change that number when you edit
+#    assets/css/style.css / assets/css/responsive.css / assets/js/script.js, so visitors get the new file.
+# ------------------------------------------------------------
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault                          "access plus 1 hour"
+    ExpiresByType text/html                 "access plus 0 seconds"
+    ExpiresByType application/json          "access plus 0 seconds"
+    ExpiresByType text/css                  "access plus 30 days"
+    ExpiresByType application/javascript    "access plus 30 days"
+    ExpiresByType text/javascript           "access plus 30 days"
+    ExpiresByType image/jpeg                "access plus 30 days"
+    ExpiresByType image/png                 "access plus 30 days"
+    ExpiresByType image/webp                "access plus 30 days"
+    ExpiresByType image/avif                "access plus 30 days"
+    ExpiresByType image/svg+xml             "access plus 30 days"
+    ExpiresByType image/x-icon              "access plus 30 days"
+    ExpiresByType font/woff2                "access plus 1 year"
+</IfModule>
+
+# ------------------------------------------------------------
+# 7. Compression (text files only; images are already compressed)
+# ------------------------------------------------------------
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+# ------------------------------------------------------------
+# Custom 404 page
+# ------------------------------------------------------------
+ErrorDocument 404 /404.html
+ErrorDocument 403 /404.html

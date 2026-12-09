@@ -5,27 +5,32 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Akruti Developer</title>
+  <meta name="description" content="Akruti Developer, Pune: residential and commercial real estate since 2004. 26+ projects including Antaaya offices, ABT and Antaaya Villas, Lonavala.">
+  <link rel="canonical" href="https://www.akrutideveloper.com/home">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Akruti Developer">
+  <meta property="og:title" content="Akruti Developer">
+  <meta property="og:description" content="Akruti Developer, Pune: residential and commercial real estate since 2004. 26+ projects including Antaaya offices, ABT and Antaaya Villas, Lonavala.">
+  <meta property="og:url" content="https://www.akrutideveloper.com/home">
+  <meta property="og:image" content="https://www.akrutideveloper.com/assets/images/social/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="image/akruti-final-logo.png" type="image/png">
-  <link rel="apple-touch-icon" sizes="180x180" href="image\akruti-final-logo.png">
+  <link rel="icon" href="assets/images/brand/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/brand/favicon.png">
 
-  <link rel="shortcut icon" href="image/Akruti Final Log-8.png" type="image/png" />
+  
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
     integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous" />
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
-    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
-    crossorigin="anonymous"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
-    integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
-    crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261105e" />
+  <link rel="stylesheet" href="assets/css/responsive.css?v=20261105e">
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
 
-  <link rel="preload" as="image" href="intro-page.svg">
+  
 
-</head>
+  <!-- without JavaScript, go straight to the home page -->
+  <noscript><meta http-equiv="refresh" content="0; url=home.html"></noscript>
+
 <style>
   * {
     margin: 0;
@@ -156,17 +161,21 @@
     }
   }
 </style>
+</head>
+
 
 <body>
   <!-- BACKGROUND IMAGE -->
   <div class="bg-image">
-    <img src="intro-bg-black.png" alt="Intro background" fetchpriority="high">
+    <img src="assets/images/backgrounds/intro-bg.jpg" alt="Intro background" fetchpriority="high">
   </div>
 
 
+  <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">Akruti Developer</h1>
+
   <!-- LOGO -->
   <div class="logo-container">
-    <img src="image/Akruti White Background Logo.svg" alt="Akruti Developer Logo" />
+    <img src="assets/images/brand/akruti-logo-white.svg" alt="Akruti Developer Logo" />
   </div>
 
   <script>
@@ -175,17 +184,17 @@
       document.body.classList.add("animate");
     }, 100);
 
-    // Fade + redirect
+    // Fade + redirect (shorter intro; replace() keeps the splash out of the Back-button history)
     setTimeout(() => {
       document.body.classList.add("fade-out");
-    }, 3500);
+    }, 2200);
 
     setTimeout(() => {
-      window.location.href = "home.html";
-    }, 4300);
+      window.location.replace("home.html");
+    }, 2800);
   </script>
 
-  <script src="script.js"></script>
+  <!-- script.js is not needed on the splash page -->
 </body>
 
 </html>

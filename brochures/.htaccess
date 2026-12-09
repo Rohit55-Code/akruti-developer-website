@@ -1,0 +1,9 @@
+# No direct web access to this folder.
+# The PDFs are sent by /forms/brochure-download.php after the brochure form is filled.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>

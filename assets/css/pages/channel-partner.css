@@ -1,0 +1,166 @@
+/* Channel Partner page */
+
+.page-header {
+  background: url('../../images/backgrounds/channel-partner-bg.jpeg') center/cover no-repeat;
+}
+
+@keyframes bgFadeDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes headingSlideDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+  
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* ------- HEADING -------- */
+
+.career-section .heading p {
+  color: black;
+}
+
+/* ===== INITIAL STATE ===== */
+
+.career-section .heading p {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: all 0.7s ease;
+}
+
+.career-section .heading h2 {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: all 0.7s ease;
+}
+
+/* Remove transform from strong */
+.career-section .heading p strong {
+  display: inline-block;
+  transition: color 0.4s ease;
+}
+
+/* ===== ACTIVE STATE ===== */
+
+.career-section .heading h2.show {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.2s;
+}
+
+.career-section .heading p.show {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.8s;
+}
+
+/* Optional: strong highlight after paragraph appears */
+.career-section .heading p strong.show {
+  transition-delay: 1.4s;
+}
+
+
+
+
+/* -------- CONTACT AREA -------- */
+
+/* Force form look consistent across breakpoints (prevents other global rules from adding full box borders) */
+.contact-area input:not(.form-input, [type="checkbox"]) {
+  border: none !important;
+  border-bottom: 1px solid #ddd !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.contact-area .formunderline {
+  width: 150px;
+  height: 2px;
+  background: #0071bb;
+  margin-bottom: 20px;
+  border-radius: 10px;
+
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.6s ease;
+}
+
+.form-box h3 {
+
+  opacity: 0;
+  transform: translateY(16px);
+  transition: all 0.6s ease;
+}
+
+/* ===== FORM INITIAL ===== */
+
+/* ===== ACTIVE STATES ===== */
+
+.form-box h3.show {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.2s;
+}
+
+.formunderline.show {
+  transform: scaleX(1);
+  transition-delay: 0.7s;
+}
+
+.form-box form.show {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 1.2s;
+}
+
+input:where(:not(.filter-wrapper *, .form-input, [type="checkbox"])) {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #ddd;
+  padding: 8px 4px;
+  outline: none;
+}
+
+/* Tablet + small laptop responsive (1024px) */
+
+/* Mobile Responsive */
+
+.underline {
+  width: 180px;
+  height: 2.8px;
+  background: #0071bb;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+/* ===== INITIAL STATE ===== */
+.career-section .underline {
+  width: 0;
+  height: 2.8px;
+  background: #0071bb;
+  margin-bottom: 20px;
+  border-radius: 10px;
+
+  transition: width 0.6s ease;
+}
+
+/* ===== ACTIVE STATE ===== */
+.career-section .underline.show {
+  width: 180px;
+  transition-delay: 0.4s;
+  /* runs after heading */
+}
+  

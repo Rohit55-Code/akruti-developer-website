@@ -1,5 +1,23 @@
-# Editor / OS files
+# ── HR panel login — real username + password hash ─────────
+includes/hr-config.php
+
+# ── HR data written on the server (openings, password, backups) ─
+data/*
+!data/.htaccess
+
+# ── Local-only folders and server utilities ─────────────────
+_unused/
+fix-perms.php
+
+# ── Editor / OS files ───────────────────────────────────────
 .vscode/
+.idea/
 .DS_Store
 Thumbs.db
+desktop.ini
 *.log
+
+# ── Archives / backups ──────────────────────────────────────
+*.zip
+*.rar
+*.7z

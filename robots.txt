@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /forms/jobs.php
+Disallow: /*.php$
+Allow: /
+
+Sitemap: https://www.akrutideveloper.com/sitemap.xml

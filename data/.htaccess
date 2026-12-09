@@ -1,0 +1,9 @@
+# HR data (career openings list, HR password hash). Read and written only by PHP, never opened in a browser.
+# Do NOT overwrite or delete this folder when you re-upload the website.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>

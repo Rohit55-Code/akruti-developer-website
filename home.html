@@ -5,67 +5,40 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <link rel="icon" href="image/akruti-final-logo.png" type="image/png">
-  <link rel="apple-touch-icon" sizes="180x180" href="image\akruti-final-logo.png">
+  <link rel="icon" href="assets/images/brand/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/brand/favicon.png">
 
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
     integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
-    integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
-    crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
-    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
-    crossorigin="anonymous"></script>
-  <title> Akruti Developer</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="responsive.css">
+  <title>Akruti Developer</title>
+  <meta name="description" content="Akruti Developer, Pune: 26+ residential and commercial projects since 2004. Explore Antaaya, ABT, Antaaya Villas Lonavala, redevelopment and NRI services.">
+  <link rel="canonical" href="https://www.akrutideveloper.com/home">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Akruti Developer">
+  <meta property="og:title" content="Akruti Developer">
+  <meta property="og:description" content="Akruti Developer, Pune: 26+ residential and commercial projects since 2004. Explore Antaaya, ABT, Antaaya Villas Lonavala, redevelopment and NRI services.">
+  <meta property="og:url" content="https://www.akrutideveloper.com/home">
+  <meta property="og:image" content="https://www.akrutideveloper.com/assets/images/social/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261105e" />
+  <link rel="stylesheet" href="assets/css/responsive.css?v=20261105e">
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
+  <link rel="stylesheet" href="assets/css/pages/home.css?v=20261105e">
+  <link rel="stylesheet" href="assets/css/custom.css?v=20261105e">
 </head>
 
 <body>
-  <!-- Disclaimer Popup -->
-  <div class="disclaimer-popup" id="disclaimerPopup">
-    <div class="disclaimer-content">
-      <h2> <strong> Disclaimer </strong> </h2>
-      <p>
-        The information provided on this website is for general informational purposes only
-        and is not intended to serve as professional engineering, architectural, or legal advice.
-        While we strive to ensure the accuracy and reliability of the content, drawings, project details,
-        specifications, and images displayed, Akruti makes no representations or warranties of any kind,
-        express or implied, about completeness, accuracy, suitability, or availability.
-      </p>
-      <p>
-        Any reliance you place on such information is strictly at your own risk.
-        Under no circumstances shall the company be liable for any loss or damage arising from the use of this website.
-      </p>
-      <p>
-        Links to external websites, if provided, are for convenience only.
-        We do not endorse or take responsibility for the content or reliability of any linked sites.
-      </p>
-      <p>
-        The images are only indicative of Property furniture arrangement, furniture and accessories
-        will not be provided by the developer.
-        All plans are subject to accommodate the changes as per sanction authority.
-        The images / plans / drawings may vary/differ due to construction contingencies and site conditions.
-      </p>
-      <p>
-        By using this website, you agree to this Disclaimer and all applicable terms and conditions.
-      </p>
-      <a class="diclam-btn">
-        <button id="agreeBtn">Yes, I agree</button>
-      </a>
-    </div>
-  </div>
+  <!-- Disclaimer popup is added by script.js on every page (text: DISCLAIMER_HTML in script.js) -->
 
   <!-- Navbar -->
   <header class="navbar">
-    <nav style="height: 65px;">
+    <nav>
       <div class="navbar">
-        <a href="home.html" class="navbar-logo"><img src="image/Akruti White Background Logo.svg" style="width: 200px;"
-            alt=""></a>
+        <a href="home.html" class="navbar-logo"><img src="assets/images/brand/akruti-logo-white.svg" width="200" height="81"
+            alt="Akruti Developer home"></a>
         <!-- Hamburger Icon -->
-        <div class="menu-toggle navbar-menu-toggle" id="menuToggle" aria-label="open menu">
+        <div class="menu-toggle navbar-menu-toggle" id="menuToggle" role="button" tabindex="0" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
           <span style="background: white;"></span>
           <span style="background: #0071bb;"></span>
           <span style="background: white;"></span>
@@ -75,29 +48,30 @@
       <!-- Mobile Menu -->
       <nav class="mobile-menu" id="mobileMenu">
         <ul>
-          <li><a href="home.html" class="active">Home</a></li>
+          <li><a href="home.html" class="active" aria-current="page">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li class="dropdown">
             <a href="project.html">Our Projects </a>
           </li>
-          <li><a href="contact.html">Contact</a></li>
           <li><a href="our-services.html">Our Services</a></li>
           <li><a href="redevelopment.html">Redevelopment</a></li>
           <li><a href="career.html">Career</a></li>
           <li><a href="channel-partner.html">Channel Partner</a></li>
           <li><a href="nri-corner.html">NRI Corner</a></li>
-
+          <li><a href="contact.html">Contact</a></li>
         </ul>
+        <div class="menu-contact"><a href="tel:+918007449944" class="main-btn blue-btn">Call us</a><a href="https://wa.me/918007449944" target="_blank" rel="noopener" class="main-btn ghost-btn">WhatsApp</a></div>
       </nav>
+  </nav>
   </header>
 
   <!-- STICKY NAVBAR (shows on scroll) -->
   <header class="sticky-navbar">
-    <nav style="height: 65px;">
+    <nav>
       <div class="navbar">
-        <a href="home.html"><img src="image/Final Logo AKRUTI.svg" style="width: 200px;" alt=""></a>
+        <a href="home.html"><img src="assets/images/brand/akruti-logo.svg" width="200" height="81" alt="Akruti Developer home"></a>
         <!-- Hamburger Icon -->
-        <div class="menu-toggle" id="menuTogglesticky" aria-label="open menu">
+        <div class="menu-toggle" id="menuTogglesticky" role="button" tabindex="0" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenusticky">
           <span style="background: black;"></span>
           <span style="background: #0071bb;"></span>
           <span style="background: black;"></span>
@@ -107,20 +81,22 @@
       <!-- Mobile Menu -->
       <nav class="mobile-menu" id="mobileMenusticky">
         <ul>
-          <li><a href="home.html" class="active">Home</a></li>
+          <li><a href="home.html" class="active" aria-current="page">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li class="dropdown">
             <a href="project.html">Our Projects </a>
           </li>
-          <li><a href="contact.html">Contact</a></li>
           <li><a href="our-services.html">Our Services</a></li>
           <li><a href="redevelopment.html">Redevelopment</a></li>
           <li><a href="career.html">Career</a></li>
           <li><a href="channel-partner.html">Channel Partner</a></li>
           <li><a href="nri-corner.html">NRI Corner</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
+        <div class="menu-contact"><a href="tel:+918007449944" class="main-btn blue-btn">Call us</a><a href="https://wa.me/918007449944" target="_blank" rel="noopener" class="main-btn ghost-btn">WhatsApp</a></div>
       </nav>
 
+  </nav>
   </header>
 
 
@@ -134,260 +110,31 @@
     </div>
 
     <div class="hero-content">
-      <h1 style="color: white;">Elevating the Standards of Modern Construction</h1>
+      <h1>Elevating the Standards of Modern Construction</h1>
       <p>Experience timeless architecture, crafted with precision and elegance.</p>
+      <div class="hero-cta">
+        <a href="project.html" class="main-btn blue-btn">View Our Projects</a>
+        <a href="contact.html" class="main-btn ghost-btn">Contact Us</a>
+      </div>
 
     </div>
   </section>
 
   <!-- side by side img and text -->
-  <section>
-    <style>
-      :root {
-        --bg: white;
-        --muted: #555;
-        --accent: #0071bb;
-        --radius: 16px;
-        --transition: 0.6s cubic-bezier(0.23, 1, 0.32, 1);
-      }
-
-      body {
-        margin: 0;
-        font-family: "Poppins", system-ui, sans-serif;
-        background: white;
-        color: #1a1a1a;
-      }
-
-      /* --- SECTION WRAPPER --- */
-      .section {
-        display: grid;
-        grid-template-columns: 60% 40%;
-        align-items: center;
-        min-height: 90vh;
-        overflow: hidden;
-        background: transparent;
-        /* Added breathing space around */
-        margin: 80px auto;
-        padding: 40px;
-        max-width: 1600px;
-        border-radius: 16px;
-        box-shadow: 0 0 0 rgba(0, 0, 0, 0.08);
-
-      }
-
-      /* --- IMAGE SIDE --- */
-      .image-side {
-        position: relative;
-        overflow: hidden;
-        height: 100%;
-        border-radius: 16px;
-        box-shadow: 0 8px 12px rgba(0, 0, 0, 0);
-      }
-
-      .image-side img {
-        width: 100%;
-        height: 80vh;
-        object-fit: cover;
-        transform: scale(1.05);
-        transition: transform var(--transition), filter var(--transition);
-        filter: brightness(1.1);
-      }
-
-      .image-side::after {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background: linear-gradient(90deg, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.15) 40%, transparent);
-        z-index: 1;
-      }
-
-      .image-side:hover img {
-        transform: scale(1.1);
-        filter: brightness(1.12);
-      }
-
-      /* --- TEXT SIDE --- */
-      .text-side {
-        padding: 80px 60px;
-        background: white;
-        border-radius: 16px;
-        margin-left: -60px;
-        box-shadow: 0 4px 25px rgba(0, 0, 0, 0.05);
-        position: relative;
-        z-index: 2;
-      }
-
-      .text-side h2 {
-        font-size: 32px;
-        margin-bottom: 16px;
-        color: #1a1a1a;
-      }
-
-      .text-side p {
-        color: var(--muted);
-        line-height: 1.7;
-        margin-bottom: 20px;
-        color: black;
-        text-align: justify;
-        hyphens: auto;
-      }
-
-      .read-more {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        font-weight: 600;
-        color: var(--accent);
-        text-decoration: none;
-        border-bottom: 2px solid transparent;
-        transition: all 0.3s ease;
-      }
-
-      .read-more:hover {
-        border-color: var(--accent);
-        transform: translateX(4px);
-      }
-
-      /* --- ENTRANCE ANIMATION --- */
-      .fade-in {
-        opacity: 0;
-        transition: opacity 0.8s ease, transform 0.8s ease;
-      }
-
-      /* Image slides in from left */
-      .image-side.fade-in {
-        transform: translateX(-80px);
-      }
-
-      .image-side.fade-in.in-view {
-        opacity: 1;
-        transform: translateX(0);
-      }
-
-      /* Text slides in from right */
-      .text-side.fade-in {
-        transform: translateX(80px);
-      }
-
-      .text-side.fade-in.in-view {
-        opacity: 1;
-        transform: translateX(0);
-      }
-
-      /* Staggered animation for text-side children */
-      .text-side h2 {
-        opacity: 0;
-        transform: translateX(80px);
-        transition: opacity 0.8s ease 0.3s, transform 0.8s ease 0.3s;
-      }
-
-      .text-side.fade-in.in-view h2 {
-        opacity: 1;
-        transform: translateX(0);
-      }
-
-      .text-side .about-aklogo {
-        opacity: 0;
-        transform: translateX(80px);
-        transition: opacity 0.8s ease 0.45s, transform 0.8s ease 0.45s;
-      }
-
-      .text-side.fade-in.in-view .about-aklogo {
-        opacity: 1;
-        transform: translateX(0);
-      }
-
-      .text-side p {
-        opacity: 0;
-        transform: translateX(80px);
-        transition: opacity 0.8s ease 0.6s, transform 0.8s ease 0.6s;
-      }
-
-      .text-side.fade-in.in-view p {
-        opacity: 1;
-        transform: translateX(0);
-      }
-
-      .text-side .read-more {
-        opacity: 0;
-        transform: translateX(80px);
-        transition: opacity 0.8s ease 0.75s, transform 0.8s ease 0.75s;
-      }
-
-      .text-side.fade-in.in-view .read-more {
-        opacity: 1;
-        transform: translateX(0);
-      }
-
-      /* Section fade in */
-      .section.fade-in {
-        transform: translateY(0);
-      }
-
-      .section.fade-in.in-view {
-        opacity: 1;
-      }
-
-      /* --- RESPONSIVE --- */
-      @media (max-width: 900px) {
-        .section {
-          grid-template-columns: 1fr;
-          margin: 40px 20px;
-          padding: 0;
-          border-radius: 12px;
-        }
-
-        .image-side {
-          height: 320px;
-          border-radius: 12px 12px 0 0;
-        }
-
-        .text-side {
-          margin: 0;
-          padding: 40px 24px;
-          border-radius: 0 0 12px 12px;
-          box-shadow: none;
-        }
-
-        .image-side::after {
-          background: linear-gradient(180deg, rgba(0, 0, 0, 0.4), transparent);
-        }
-      }
-    </style>
-    <section class="section fade-in">
+  <section class="home-about wrapper">
+    <section class="section fade-in full-width">
       <div class="image-side fade-in">
-        <img src="image/Antaaya orignal img.jpg" alt="Beautiful Architecture">
+        <img src="assets/images/projects/antaaya/antaaya-original.jpg" alt="Beautiful Architecture">
       </div>
 
       <div class="text-side fade-in">
-        <style>
-          .about-aklogo {
-            display: flex !important;
-            align-items: center !important;
-            gap: 10px !important;
-            margin: 15px 0 10px 0 !important;
-            font-size: 25px !important;
-            font-weight: 600 !important;
-            color: black !important;
-
-          }
-
-          .about-aklogo .project-logo {
-            height: 60px !important;
-            width: 120px !important;
-            display: block !important;
-            object-fit: contain !important;
-            margin: 0 !important;
-            padding: 0 !important;
-          }
-        </style>
 
 
-        <h2 class="about-aklogo">
+        <h2 class="about-aklogo section-heading">
           <span>About</span>
           <span>|</span>
 
-          <img src="image/Akruti Black Logo (Fetured Project).svg" alt="Akruti Logo" class="project-logo">
+          <img loading="lazy" decoding="async" src="assets/images/brand/akruti-logo-featured.svg" alt="Akruti Logo" class="project-logo">
         </h2>
         <p>
           Founded by <strong> Mr. Balasaheb Karanjule</strong> in 2004, <strong>Akruti Developer</strong> has become
@@ -397,7 +144,7 @@
           From world-class commercial destinations to iconic residential addresses,
           our creations stand proudly at Pune’s most central and premium locations.
         </p>
-        <a href="about.html" class="read-more">READ MORE →</a>
+        <a href="about.html" class="read-more arrow-link">Read more<span class="hidden-text"> about Akruti</span></a>
       </div>
     </section>
     <script>
@@ -419,158 +166,17 @@
   </section>
 
   <!-- key project counts -->
-  <section style="margin:0;padding:0;">
-    <style>
-      .who-we-are {
-        display: flex;
-        width: 100%;
-        margin-left: 0;
-        margin-right: 0;
-        justify-content: space-between;
-        align-items: center;
-        padding: 80px 10% 0;
-        background: #000000;
-        color: #ffffff;
-        font-family: "Montserrat", sans-serif;
-        flex-wrap: wrap;
-        margin-top: 0;
-        box-sizing: border-box;
-      }
-
-      .who-content {
-        flex: 1;
-        min-width: 300px;
-        padding-left: 60px;
-      }
-
-      .section-subtitle {
-        color: #0071bb;
-        letter-spacing: 2px;
-        font-size: 11px;
-        text-transform: uppercase;
-        margin-bottom: 15px;
-      }
-
-      .who-content h1 {
-        font-size: 28px;
-        line-height: 1.6;
-        color: rgb(255, 255, 255);
-        font-weight: 400;
-        margin-top: 30px;
-
-        opacity: 0;
-        transform: translateX(-20px);
-        transition: opacity 0.8s ease 0.15s, transform 0.8s ease 0.15s;
-      }
-
-      .who-content.animate-in h1 {
-        opacity: 1;
-        transform: translateX(0);
-      }
-
-      .who-content span {
-        font-weight: 600;
-        color: #0071bb;
-      }
-
-      .who-stats {
-        display: flex;
-        gap: 80px;
-        align-items: center;
-        justify-content: flex-end;
-        flex: 1;
-        min-width: 250px;
-        padding-right: 60px;
-
-
-      }
-
-      .who-stats.stat-box {
-        text-align: center;
-        box-shadow: none;
-      }
-
-      .stat-box h2 {
-        font-size: 4.5rem;
-        color: #0071bb;
-        display: inline-block;
-        margin: 0;
-        position: relative;
-        font-family: "Poppins", sans-serif;
-      }
-
-      .stat-box .plus {
-        font-size: 3rem;
-        color: #0071bb;
-        position: relative;
-        top: -25px;
-        left: 5px;
-      }
-
-      .stat-box p {
-        margin-top: 10px;
-        font-size: 1rem;
-        color: rgb(255, 255, 255);
-      }
-
-
-
-      .logo-inline img {
-        height: 63px;
-        /* matches text height — adjust if needed */
-        vertical-align: middle;
-        margin: 0 15px;
-        margin-bottom: 10px;
-      }
-
-      .who-content .underline {
-        width: 150px;
-        height: 3px;
-        background: black;
-        border-radius: 5px;
-        margin: -8px 0 0 0;
-        /* reset margin-left */
-      }
-
-
-
-
-
-
-      /* --- ANIMATION FOR WHO-WE-ARE --- */
-      .who-content {
-        opacity: 0;
-        transform: translateX(-80px);
-        transition: opacity 0.8s ease, transform 0.8s ease;
-      }
-
-      .who-content.animate-in {
-        opacity: 1;
-        transform: translateX(0);
-      }
-
-      .who-stats {
-        opacity: 0;
-        transform: translateX(80px);
-        transition: opacity 0.8s ease 0.3s, transform 0.8s ease 0.3s;
-      }
-
-      .who-stats.animate-in {
-        opacity: 1;
-        transform: translateX(0);
-      }
-    </style>
-    <section class="who-we-are">
+  <section class="home-who">
+    <section class="who-we-are wrapper">
       <div class="who-content">
-        <h6 class="section-subtitle" style="font-size: 18px;"><strong> WHO WE ARE </strong></h6>
-        <div class="underline" style="display: none;"></div>
-        <h1>
+        <p class="section-subtitle tagline tagline-white">Who we are</p>
+        <h2 class="section-heading heading-white heading-center heading-caps who-title">
           <strong> At<span class="logo-inline">
-              <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo">
-            </span> , we are Designing
+              <img loading="lazy" decoding="async" src="assets/images/brand/akruti-logo-white.svg" alt="Akruti Logo">
+            </span>, we are designing
             future-ready spaces for
             today’s Pune.</strong>
-        </h1>
+        </h2>
       </div>
 
       <div class="who-stats">
@@ -645,224 +251,19 @@
   </section>
 
   <!-- Environmental Care -->
-  <section style="margin:0;padding:0;">
-    <style>
-      .page-wrap {
-        width: 100%;
-        max-width: none;
-        box-sizing: border-box;
-        background-position: center;
-        margin-left: 0;
-        margin-right: 0;
-        margin-bottom: 0;
-        padding: 0;
-        background: #000000;
-      }
-
-      /* Split hero */
-      .split-hero {
-        display: grid;
-        grid-template-columns: 1.3fr 1fr;
-        min-height: 500px;
-        align-items: stretch;
-        overflow: visible;
-      }
-
-      /* left image column */
-      .split-left {
-        position: relative;
-        background-size: cover;
-        background-position: center;
-        display: flex;
-        align-items: flex-start;
-        justify-content: flex-start;
-        padding-left: 60px;
-      }
-
-      .hero-image {
-        width: 100%;
-        height: 88%;
-        object-fit: cover;
-        display: block;
-      }
-
-
-      /* right content column */
-      .split-right {
-        padding: 10px 60px;
-
-        display: flex;
-        align-items: flex-start;
-        justify-content: center;
-      }
-
-      .inner {
-        max-width: 640px
-      }
-
-      /* eyeline and heading */
-      .eyeline {
-        height: 2px;
-        width: 200px;
-        background: var(--accent);
-        margin: 0 auto 18px;
-        border-radius: 2px;
-      }
-
-      h1 {
-        font-size: 30px;
-        letter-spacing: 2px;
-        margin: 0 0 20px;
-        text-align: center;
-        text-transform: uppercase;
-        font-weight: 700;
-        color: #ffffff;
-      }
-
-      .lead {
-        color: rgb(255, 255, 255);
-        line-height: 1.8;
-        font-size: 14px;
-        margin: 0 0 12px;
-        text-align: justify;
-      }
-
-      /* Below area */
-      .below {
-        display: grid;
-        grid-template-columns: 1fr auto 1fr;
-        gap: 8px;
-        align-items: start;
-        padding: 26px 24px;
-        background: white;
-        border-top: 1px solid #eee;
-      }
-
-      .left-note {
-        padding: 6px 24px
-      }
-
-      .left-note ul {
-        margin: 0;
-        padding-left: 18px
-      }
-
-      .left-note li {
-        margin-bottom: 10px;
-        color: var(--text);
-        line-height: 1.6;
-        font-size: 14px
-      }
-
-      /* logo */
-      /* logo inside text section (below text) */
-      .logo-below-text {
-        margin-top: 10px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-      }
-
-      .logo-below-text img {
-        width: 80px;
-        height: 100px;
-        border: 2px solid #ddd;
-        border-radius: 8px;
-        background: white;
-        padding: 12px;
-        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
-      }
-
-      .logo-below-text img:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-      }
-
-
-
-      /* small reveal animation */
-      .reveal {
-        opacity: 0;
-        transform: translateY(12px);
-        transition: all .6s ease-out
-      }
-
-      .reveal.in {
-        opacity: 1;
-        transform: none
-      }
-
-      /* --- ENVIRONMENTAL CARE SECTION ANIMATIONS --- */
-      .split-left.fade-in {
-        opacity: 0;
-        transform: translateX(-80px);
-        transition: opacity 0.8s ease, transform 0.8s ease;
-      }
-
-      .split-left.fade-in.in-view {
-        opacity: 1;
-        transform: translateX(0);
-      }
-
-      .split-right.fade-in {
-        opacity: 0;
-        transform: translateX(80px);
-        transition: opacity 0.8s ease, transform 0.8s ease;
-      }
-
-      .split-right.fade-in.in-view {
-        opacity: 1;
-        transform: translateX(0);
-      }
-
-      /* Cascading delays for split-right content */
-      .split-right.fade-in h1 {
-        opacity: 0;
-        transform: translateX(80px);
-        transition: opacity 0.8s ease 0.3s, transform 0.8s ease 0.3s;
-      }
-
-      .split-right.fade-in.in-view h1 {
-        opacity: 1;
-        transform: translateX(0);
-      }
-
-      .split-right.fade-in .logo-below-text {
-        opacity: 0;
-        transform: translateX(80px);
-        transition: opacity 0.8s ease 0.45s, transform 0.8s ease 0.45s;
-      }
-
-      .split-right.fade-in.in-view .logo-below-text {
-        opacity: 1;
-        transform: translateX(0);
-      }
-
-      .split-right.fade-in p.lead {
-        opacity: 0;
-        transform: translateX(80px);
-        transition: opacity 0.8s ease 0.6s, transform 0.8s ease 0.6s;
-      }
-
-      .split-right.fade-in.in-view p.lead {
-        opacity: 1;
-        transform: translateX(0);
-      }
-    </style>
+  <section class="home-env">
     <section class="page-wrap">
       <!-- Split hero -->
-      <section class="split-hero">
+      <section class="split-hero wrapper">
         <div class="split-left fade-in" id="leftImage">
-          <img src="image/Simple_Environment.jpeg" alt="Green Hills" class="hero-image">
+          <img loading="lazy" decoding="async" src="assets/images/home/green-environment.jpeg" alt="Green Hills" class="hero-image">
 
         </div>
 
         <div class="split-right fade-in">
           <div class="inner">
 
-            <h1 id="title">ENVIRONMENTAL CARE</h1>
-            <div class="eyeline" id="lineTop" aria-hidden="true"></div>
+            <h2 id="title" class="section-heading heading-white heading-center">Environmental Care</h2>
 
             <p class="lead" id="p1">
               Our construction practice is firmly committed to the ideals of energy efficient,
@@ -881,7 +282,7 @@
 
             <!-- ✅ Logo placed below text -->
             <div class="logo-below-text">
-              <img src="image/igbc logo.png" alt="IGBC Member Logo">
+              <img loading="lazy" decoding="async" src="assets/images/common/igbc-logo.png?v=2" alt="IGBC Member Logo">
             </div>
           </div>
         </div>
@@ -934,245 +335,67 @@
 
   <!-- Featured Projects -->
 
-  <style>
-    .projects-top-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      padding: 20px 0;
-      width: 70%;
-      margin-top: 80px;
-      margin-bottom: -100px;
-      margin-left: 275px;
-    }
 
-    .sub-heading {
-      font-size: 18px;
-      font-weight: 600;
-      letter-spacing: 1px;
-      color: #000;
-      margin: 8px;
-      display: inline-block;
-      transition: transform 0.25s ease, color 0.25s ease;
-    }
-
-    .sub-heading:hover {
-      transform: scale(1.08);
-      /* Slight zoom */
-      color: #0071bb;
-      /* optional */
-    }
-
-    .main-heading {
-      font-size: 32px;
-      font-weight: 800;
-      color: #0071bb;
-      margin: 5px 0 0 0;
-    }
-
-    .view-btn {
-      font-size: 18px;
-      font-weight: 600;
-      color: #0071bb;
-      text-decoration: none;
-      display: inline-block;
-      transition: transform 0.25s ease, color 0.25s ease;
-    }
-
-    .view-btn:hover {
-      transform: scale(1.08);
-      /* Slight zoom */
-      color: black;
-      /* optional */
-    }
-
-    .left-text .underline {
-      width: 200px;
-      height: 3px;
-      background: #0071bb;
-      margin: auto;
-      margin-bottom: 15px;
-      margin-left: 0;
-      border-radius: 10px;
-    }
-
-    /* --- PROJECTS TOP BAR ANIMATION --- */
-    .projects-top-bar.fade-in {
-      opacity: 0;
-      transform: translateX(-80px);
-      transition: opacity 0.8s ease, transform 0.8s ease;
-    }
-
-    .projects-top-bar.fade-in.in-view {
-      opacity: 1;
-      transform: translateX(0);
-    }
-
-    /* Cascading delays for child elements */
-    .projects-top-bar.fade-in .sub-heading {
-      opacity: 0;
-      transform: translateX(-80px);
-      transition: opacity 0.8s ease 0.3s, transform 0.8s ease 0.3s;
-    }
-
-    .projects-top-bar.fade-in.in-view .sub-heading {
-      opacity: 1;
-      transform: translateX(0);
-    }
-
-    .projects-top-bar.fade-in .main-heading {
-      opacity: 0;
-      transform: translateX(-80px);
-      transition: opacity 0.8s ease 0.45s, transform 0.8s ease 0.45s;
-    }
-
-    .projects-top-bar.fade-in.in-view .main-heading {
-      opacity: 1;
-      transform: translateX(0);
-    }
-
-    .projects-top-bar.fade-in .view-btn {
-      opacity: 0;
-      transform: translateX(-80px);
-      transition: opacity 0.8s ease 0.6s, transform 0.8s ease 0.6s;
-    }
-
-    .projects-top-bar.fade-in.in-view .view-btn {
-      opacity: 1;
-      transform: translateX(0);
-    }
-
-    /* RESPONSIVE */
-    @media (max-width: 768px) {
-      .projects-top-bar {
-        flex-direction: column;
-        text-align: center;
-        gap: 15px;
-      }
-
-      .main-heading {
-        font-size: 26px;
-      }
-
-      .sub-heading {
-        margin-bottom: 50px;
-      }
-    }
-  </style>
-
-  <section class="projects-top-bar fade-in">
+  <section class="projects-top-bar fade-in wrapper">
     <div class="left-text">
-      <p class="sub-heading">FEATURED PROJECTS</p>
+      <p class="sub-heading tagline">Featured projects</p>
 
-      <h2 class="main-heading">PUNE’S POPULAR LIFESTYLE CHOICES</h2>
+      <h2 class="main-heading section-heading">Pune’s Popular Lifestyle Choices</h2>
     </div>
 
-    <a href="project.html" class="view-btn">
-      View all Projects →
-    </a>
+    <a href="project.html" class="view-btn arrow-link">View all projects</a>
   </section>
 
 
 
-  <section class="lux-section fade-in">
-    <style>
-      /* --- LUX SECTION ANIMATION --- */
-      .lux-section.fade-in {
-        opacity: 1;
-      }
-
-      /* Cinema cards - bottom to top animation */
-      .cinema-card {
-        opacity: 0;
-        transform: translateY(80px);
-        transition: opacity 0.8s ease, transform 0.8s ease;
-      }
-
-      .cinema-card.in-view {
-        opacity: 1;
-        transform: translateY(0);
-      }
-
-      /* Cascading delays for each card (starts after projects-top-bar completes at 1.4s) */
-      .cinema-card:nth-child(1) {
-        transition-delay: 0.5s;
-      }
-
-      .cinema-card:nth-child(2) {
-        transition-delay: 0.7s;
-      }
-
-      .cinema-card:nth-child(3) {
-        transition-delay: 0.9s;
-      }
-
-      .cinema-glass .project-heading {
-        display: flex !important;
-        align-items: center !important;
-        gap: 10px !important;
-        margin: 0 !important;
-        font-size: 20px !important;
-        font-weight: 600 !important;
-        color: white !important;
-      }
-
-      .cinema-glass .project-logo {
-        height: 55px !important;
-        width: 140px !important;
-        display: block !important;
-        object-fit: contain !important;
-        margin: 0 !important;
-        padding: 0 !important;
-      }
-    </style>
+  <section class="lux-section fade-in wrapper">
 
 
-    <div class="cinema-grid">
+    <div class="cinema-grid full-width">
 
       <!-- Card -->
       <!-- Antaaya -->
-      <a href="antaaya.html" class="cinema-card" style="background-image: url('image/Project/Antaaya 1.jpeg');">
+      <a href="antaaya.html" class="cinema-card" style="background-image: url('assets/images/projects/antaaya/antaaya-1.jpeg');">
         <span class="launched-tag">Launched</span>
         <div class="cinema-glass">
           <h3 class="project-heading">
-            <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo" class="project-logo">
+            <img loading="lazy" decoding="async" src="assets/images/brand/akruti-logo-white.svg" alt="Akruti Logo" class="project-logo">
             <span></span>
             <span>|</span>
-            <img src="image/Antaaya SVG white.svg" alt="Imperia" class="project-logo">
+            <img loading="lazy" decoding="async" src="assets/images/projects/logos/antaaya-logo-white.svg" alt="Imperia" class="project-logo">
           </h3>
         </div>
       </a>
 
       <!-- ABT -->
-      <a href="abt.html" class="cinema-card" style="background-image: url('image/Project/ABT.jpg');">
+      <a href="abt.html" class="cinema-card" style="background-image: url('assets/images/projects/abt/abt-cover.jpg');">
         <div class="glass-overlay">
           <span class="gall-launch-tag">Launching Soon</span>
         </div>
         <span class="launch-tag">Launching Soon</span>
         <div class="cinema-glass">
           <h3 class="project-heading">
-            <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo" class="project-logo">
+            <img loading="lazy" decoding="async" src="assets/images/brand/akruti-logo-white.svg" alt="Akruti Logo" class="project-logo">
             <span></span>
             <span>|</span>
-            <img src="image/ABT SVG white.svg" alt="Imperia" class="project-logo">
+            <img loading="lazy" decoding="async" src="assets/images/projects/logos/abt-logo-white.svg" alt="Imperia" class="project-logo">
           </h3>
         </div>
       </a>
 
       <!-- Antaaya Villas -->
       <a href="antaaya-villas.html" class="cinema-card"
-        style="background-image: url('image/Project/Antaaya Villas.jpg');">
+        style="background-image: url('assets/images/projects/antaaya-villas/antaaya-villas-cover.jpg');">
         <div class="glass-overlay">
           <span class="gall-launch-tag">Launching Soon</span>
         </div>
         <span class="launch-tag">Launching Soon</span>
         <div class="cinema-glass">
           <h3 class="project-heading">
-            <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo" class="project-logo">
+            <img loading="lazy" decoding="async" src="assets/images/brand/akruti-logo-white.svg" alt="Akruti Logo" class="project-logo">
             <span></span>
             <span>|</span>
-            <img src="image/AVL White SVG .svg" alt="Imperia" class="project-logo">
+            <img loading="lazy" decoding="async" src="assets/images/projects/logos/antaaya-villas-logo-white.svg" alt="Imperia" class="project-logo">
           </h3>
         </div>
       </a>
@@ -1206,123 +429,79 @@
 
 
   <!-- Map -->
-  <section>
+  <section class="home-location">
     <!-- ========== Location Map Section ========== -->
-    <style>
-      /* --- LOCATION MAP ANIMATION --- */
-      .location-map.fade-in {
-        opacity: 0;
-        transform: translateY(-60px);
-        transition: opacity 0.8s ease, transform 0.8s ease;
-      }
-
-      .location-map.fade-in.in-view {
-        opacity: 1;
-        transform: translateY(0);
-      }
-
-      /* Cascading delays for location map child elements */
-      .location-map.fade-in .section-title {
-        opacity: 0;
-        transform: translateY(-60px);
-        transition: opacity 0.8s ease 0.3s, transform 0.8s ease 0.3s;
-      }
-
-      .location-map.fade-in.in-view .section-title {
-        opacity: 1;
-        transform: translateY(0);
-      }
-
-      .location-map.fade-in .underline {
-        opacity: 0;
-        transform: translateY(-60px);
-        transition: opacity 0.8s ease 0.45s, transform 0.8s ease 0.45s;
-      }
-
-      .location-map.fade-in.in-view .underline {
-        opacity: 1;
-        transform: translateY(0);
-      }
-
-      .location-map.fade-in .section-subtitle {
-        opacity: 0;
-        transform: translateY(-60px);
-        transition: opacity 0.8s ease 0.6s, transform 0.8s ease 0.6s;
-      }
-
-      .location-map.fade-in.in-view .section-subtitle {
-        opacity: 1;
-        transform: translateY(0);
-      }
-
-      .location-map.fade-in .map-box {
-        opacity: 0;
-        transition: opacity 0.8s ease 0.75s;
-      }
-
-      .location-map.fade-in.in-view .map-box {
-        opacity: 1;
-      }
-    </style>
     <section class="location-map fade-in" id="location">
       <div class="container">
-        <h2 class="section-title">Our Location</h2>
-        <div class="underline"></div>
-        <p class="section-subtitle">Visit our project site on Google Maps</p>
+        <h2 class="section-title section-heading heading-center">Our Location</h2>
+        <p class="section-subtitle map-sub">Visit our project sites on Google Maps</p>
 
         <div class="map-box">
           <div class="map-overlay" id="mapOverlay">Use Ctrl + Scroll to zoom the map</div>
-          <iframe
+          <iframe title="Akruti Developer project locations on Google Maps"
             src="https://www.google.com/maps/d/u/0/embed?mid=1qQ2oRGE68140dzXvMcG3KBtgybawZa8&ehbc=2E312F&noprof=1"
             allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
       </div>
     </section>
     <script>
-      // Fade-in animation when map enters viewport
+      // Fade-in animation when map enters viewport (observer instead of a scroll listener)
       const mapSection = document.querySelector(".location-map");
-      window.addEventListener("scroll", () => {
-        const sectionTop = mapSection.getBoundingClientRect().top;
-        const windowHeight = window.innerHeight;
-        if (sectionTop < windowHeight - 50) {
-          mapSection.classList.add("show-map");
-        }
-      });
-
-      // Control + Scroll behavior for map zoom
-      const iframe = document.querySelector(".map-box iframe");
-      const overlay = document.getElementById("mapOverlay");
-
-      // detect mobile vs desktop
-      const isDesktop = window.innerWidth >= 1024;
-
-      if (isDesktop) {
-        // desktop: require Ctrl
-        iframe.style.pointerEvents = "none";
-        overlay.style.opacity = 0;
-
-        document.addEventListener("keydown", (e) => {
-          if (e.ctrlKey) {
-            iframe.style.pointerEvents = "auto"; // enable map zoom
-            overlay.style.opacity = 1;
+      if (mapSection && "IntersectionObserver" in window) {
+        const mapObserver = new IntersectionObserver((entries) => {
+          if (entries[0].isIntersecting) {
+            mapSection.classList.add("show-map");
+            mapObserver.disconnect();
           }
-        });
-
-        document.addEventListener("keyup", (e) => {
-          if (!e.ctrlKey) {
-            iframe.style.pointerEvents = "none"; // disable map zoom
-            overlay.style.opacity = 0;
-          }
-        });
-      } else {
-        // mobile: always interactive, hide overlay
-        iframe.style.pointerEvents = "auto";
-        if (overlay) overlay.style.display = "none";
+        }, { rootMargin: "0px 0px -50px 0px" });
+        mapObserver.observe(mapSection);
+      } else if (mapSection) {
+        mapSection.classList.add("show-map");
       }
 
+      // Map lock for mouse users: scrolling the page over the map doesn't zoom it.
+      // Click the map (or hold Ctrl / ⌘) to use it; it locks again when the mouse leaves.
+      // Touch screens: always usable.
+      (function () {
+        const box = document.querySelector(".map-box");
+        const iframe = box && box.querySelector("iframe");
+        const overlay = document.getElementById("mapOverlay");
+        if (!box || !iframe || !overlay) return;
 
+        const mouseUser = window.matchMedia("(hover: hover) and (pointer: fine)");
+        let clickedOpen = false;
 
+        const setActive = (on) => {
+          iframe.style.pointerEvents = on ? "auto" : "none";
+          overlay.style.opacity = on ? 0 : 1;
+        };
+        const apply = () => {
+          if (!mouseUser.matches) {               // touch device
+            setActive(true);
+            overlay.style.display = "none";
+            return;
+          }
+          overlay.style.display = "";
+          overlay.textContent = "Use Ctrl + Scroll to zoom the map";
+          setActive(clickedOpen);
+          overlay.style.opacity = 0;              // hint appears on hover only
+        };
 
+        box.addEventListener("mouseenter", () => { if (mouseUser.matches && !clickedOpen) overlay.style.opacity = 1; });
+        box.addEventListener("click", () => { if (mouseUser.matches) { clickedOpen = true; setActive(true); } });
+        box.addEventListener("mouseleave", () => {
+          if (!mouseUser.matches) return;
+          clickedOpen = false;
+          setActive(false);
+          overlay.style.opacity = 0;
+        });
+        document.addEventListener("keydown", (e) => { if (mouseUser.matches && (e.ctrlKey || e.metaKey)) setActive(true); });
+        document.addEventListener("keyup", (e) => { if (mouseUser.matches && !e.ctrlKey && !e.metaKey && !clickedOpen) setActive(false); });
+        window.addEventListener("blur", () => { if (mouseUser.matches && !clickedOpen) setActive(false); });
+        if (mouseUser.addEventListener) mouseUser.addEventListener("change", apply);
+
+        apply();
+      })();
     </script>
   </section>
 
@@ -1349,516 +528,120 @@
 
   <!--our services to value Added Services -->
   <section class="value-services" id="valueServicesSection">
-    <h2>Value Added Services</h2>
-    <div class="underline"></div>
+    <h2 class="section-heading heading-white heading-center">Value Added Services</h2>
 
     <div class="slider-container">
-      <button class="prev">&#10094;</button>
+      <button class="prev" type="button" aria-label="Previous service">&#10094;</button>
 
 
       <!-- slide 1 -->
       <div class="slide active">
-        <img src="image/Value Added Services/Antaaya Design.jpg" alt="">
+        <img src="assets/images/services/value-added/antaaya-design.jpg" alt="Antaaya Design interior">
         <div class="text-area">
           <div class="logo-container">
-            <img src="image/antaaya-design-white-logo.svg" alt="Logo" class="logo-img">
+            <img src="assets/images/services/logos/antaaya-design-logo-white.svg?v=20261105e" alt="" class="logo-img">
           </div>
           <p> <strong> Antaaya Design </strong> specializes in creating visually compelling and meaningful design
             solutions.
             Inspired by modern aesthetics and thoughtful composition, the brand focuses on delivering clean,
             impactful designs that elevate identity and communication. </p>
-          <button class="btn"><a href="our-services.html" class="read-more-value">Know More</a></button>
+          <a href="our-services.html" class="vas-know-more main-btn blue-btn">Know More</a>
         </div>
       </div>
 
       <!-- slide 2 -->
       <div class="slide">
-        <img src="image/Value Added Services/ABT Office Care.jpg" alt="">
+        <img src="assets/images/services/value-added/abt-office-care.jpg" alt="ABT Office Care service">
         <div class="text-area">
           <div class="logo-container">
-            <img src="image/abt-office-care-white-logo.svg" alt="Logo" class="logo-img" style="margin-right: -160px;">
+            <img src="assets/images/services/logos/abt-office-care-logo-white.svg?v=20261105e" alt="" class="logo-img">
           </div>
           <p> <strong> ABT Office Care </strong> provides comprehensive office maintenance and care services tailored to
             the needs of modern workplaces.
             Through dependable service and a focus on excellence, we help organizations maintain spaces that
             inspire productivity and well-being.</p>
-          <button class="btn"><a href="our-services.html" class="read-more-value">Know More</a></button>
+          <a href="our-services.html" class="vas-know-more main-btn blue-btn">Know More</a>
         </div>
       </div>
 
       <!-- slide 3 -->
       <div class="slide">
-        <img src="image/Value Added Services/Akruti Lease assist.jpg" alt="">
+        <img src="assets/images/services/value-added/akruti-lease-assist.jpg" alt="Akruti Lease Assist service">
         <div class="text-area">
           <div class="logo-container">
-            <img src="image/akruti-lease-assist-white-logo.svg" alt="Logo" class="logo-img">
+            <img src="assets/images/services/logos/akruti-lease-assist-logo-white.svg?v=20261105e" alt="" class="logo-img">
           </div>
           <p> <strong> Akruti Lease Assist </strong> offers comprehensive assistance for all leasing requirements,
             helping clients navigate paperwork, processes,
             and negotiations with confidence. With a focus on professionalism and precision, we ensure hassle-free lease
             management.</p>
-          <button class="btn"><a href="our-services.html" class="read-more-value">Know More</a></button>
+          <a href="our-services.html" class="vas-know-more main-btn blue-btn">Know More</a>
         </div>
       </div>
 
       <!-- slide 4 -->
       <div class="slide">
-        <img src="image/Value Added Services/Akruti Home Care.jpg" alt="">
+        <img src="assets/images/services/value-added/akruti-home-care.jpg" alt="Akruti Home Care service">
         <div class="text-area">
           <div class="logo-container">
-            <img src="image/akruti-home-care-white-logo.svg" alt="Logo" class="logo-img">
+            <img src="assets/images/services/logos/akruti-home-care-logo-white.svg?v=20261105e" alt="" class="logo-img">
           </div>
           <p> <strong> Akruti Home Care</strong>, we deliver dependable home maintenance and support solutions designed
             to simplify everyday living.
             With a focus on quality, safety, and comfort, we ensure your home runs smoothly and efficiently.</p>
-          <button class="btn"><a href="our-services.html" class="read-more-value">Know More</a></button>
+          <a href="our-services.html" class="vas-know-more main-btn blue-btn">Know More</a>
         </div>
       </div>
 
       <!-- slide 5 -->
       <div class="slide">
-        <img src="image/Value Added Services/Akruti Cusotmer Care.jpg" alt="">
+        <img src="assets/images/services/value-added/akruti-customer-care.jpg" alt="Akruti Customer Care service">
         <div class="text-area">
           <div class="logo-container">
-            <img src="image/akruti-cusotmer-care-white-logo.svg" alt="Logo" class="logo-img"
-              style="margin-right: -40px;">
+            <img src="assets/images/services/logos/akruti-customer-care-logo-white.svg?v=20261105e" alt="Logo" class="logo-img"
+             >
           </div>
           <p> <strong> Akruti Customer Care </strong> specializes in offering streamlined customer support designed to
             enhance convenience and confidence.
             We combine professionalism and care to ensure every interaction is smooth, helpful, and meaningful.</p>
-          <button class="btn"><a href="our-services.html" class="read-more-value">Know More</a></button>
+          <a href="our-services.html" class="vas-know-more main-btn blue-btn">Know More</a>
         </div>
       </div>
 
-      <button class="next">&#10095;</button>
+      <button class="next" type="button" aria-label="Next service">&#10095;</button>
     </div>
   </section>
 
-  <style>
-    /* -----------------------
-   Section Styling
-------------------------- */
-    .value-services {
-      margin-top: 0;
-      text-align: center;
-      padding: 0;
-      background: #000000;
-      min-height: 900px;
-      /* Ensure sufficient height for content */
-    }
-
-    .value-services h2 {
-      padding-top: 60px;
-      font-size: 2.1rem;
-      font-weight: 600;
-      margin-bottom: 10px;
-      letter-spacing: 1px;
-      color: #ffffff;
-      opacity: 0;
-      transform: translateY(-60px);
-      transition: opacity 0.8s ease, transform 0.8s ease;
-    }
-
-    .value-services.animate-in h2 {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* Blue underline */
-    .underline {
-      width: 130px;
-      height: 2px;
-      background: #1a8cd8;
-      margin: 0 auto 50px;
-      margin-bottom: 20px;
-      border-radius: 5px;
-      opacity: 0;
-      transform: translateY(-60px);
-      transition: opacity 0.8s ease 0.15s, transform 0.8s ease 0.15s;
-    }
-
-    .value-services.animate-in .underline {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* -----------------------
-   Slider Box
-------------------------- */
-    .slider-container {
-      width: 85%;
-      height: 650px;
-      margin: auto;
-      background: #000000;
-      padding: 100px 40px;
-      position: relative;
-      overflow: hidden;
-      border-radius: 5px;
-      display: flex;
-      align-items: center;
-      opacity: 0;
-      transform: translateY(-60px);
-      transition: opacity 0.8s ease 0.3s, transform 0.8s ease 0.3s;
-    }
-
-    .value-services.animate-in .slider-container {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* -----------------------
-   Slides
-------------------------- */
-    .slide {
-      display: none;
-      align-items: center;
-      justify-content: center;
-      gap: 200px;
-      width: 100%;
-      animation: fade 1.2s ease-in-out;
-    }
-
-    .slide.active {
-      display: flex;
-      align-items: center;
-    }
-
-    /* Left Side Image */
-    .slide img {
-      width: 500px;
-      height: 350px;
-      object-fit: cover;
-      border-radius: 4px;
-      filter: contrast(1.05) saturate(1.1);
-    }
-
-
-
-    /* -----------------------
-   Right Side Content
-------------------------- */
-    .text-area {
-      max-width: 600px;
-      text-align: right;
-      font-family: "Montserrat-SemiBold", sans-serif;
-      margin-bottom: 100px;
-    }
-
-    .logo-container {
-      margin-bottom: 10px;
-      max-width: 100%;
-      height: auto;
-    }
-
-    .logo-img {
-      margin-right: -100px;
-
-
-    }
-
-    /* Text Under Logo */
-    .text-area p {
-      margin-top: -100px;
-      font-size: 15px;
-      line-height: 23px;
-      color: rgb(255, 255, 255);
-      margin-bottom: 80px;
-      text-align: justify;
-
-    }
-
-    /* Button */
-    .text-area .btn {
-      padding: 10px 35px;
-      background: #1a8cd8;
-      width: auto;
-      border: none;
-      border-radius: 8px;
-      color: #fff;
-      transition: 0.3s;
-      white-space: nowrap;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: bold;
-      text-decoration: none;
-    }
-
-
-    .btn:hover {
-      background: #1471b3;
-    }
-
-
-    /* -----------------------
-   Navigation Arrows
-------------------------- */
-    .prev,
-    .next {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      font-size: 35px;
-      cursor: pointer;
-      border: none;
-      background: none;
-      padding: 10px;
-      opacity: 0.7;
-      transition: 0.3s;
-      color: #ffffff;
-    }
-
-    .prev:hover,
-    .next:hover {
-      opacity: 1;
-      color: #1a8cd8;
-    }
-
-    .prev {
-      left: 25px;
-    }
-
-    .next {
-      right: 25px;
-    }
-
-    /* Swipe animation effect */
-    .slider-container.swiping .slide.active {
-      transition: none;
-      transform: translateX(var(--swipe-offset));
-    }
-
-    .slide {
-      transition: transform 0.35s ease;
-    }
-
-
-    .read-more-value {
-      margin-top: 0;
-      display: inline-block;
-      font-size: 15px;
-      font-weight: bold;
-
-      text-decoration: none;
-      transition: 0.3s;
-    }
-
-    .read-more-value:hover {
-      color: white;
-    }
-
-    /* -----------------------
-   Animation
-------------------------- */
-    @keyframes fade {
-      from {
-        opacity: 0;
-        transform: translateX(20px);
-      }
-
-      to {
-        opacity: 1;
-        transform: translateX(0);
-      }
-    }
-  </style>
 
   <!-- Value Added Services to Our Services -->
 
-  <section>
-    <style>
-      h2 {
-        margin: 0;
-        font-family: 'Montserrat', sans-serif;
-        text-align: center;
-        font-size: 2.1rem;
-        font-weight: bold;
-        margin-top: 20px;
-        margin-bottom: 10px;
-        color: black;
-      }
+  <section class="home-services wrapper">
 
-      .underline {
-        width: 150px;
-        height: 3px;
-        background: #0071bb;
-        margin: auto;
-        margin-bottom: 15px;
-        border-radius: 10px;
-      }
+    <h2 class="fade-in section-heading heading-center">Our Services</h2>
 
-      /* --- OUR SERVICES SECTION ANIMATIONS --- */
-      h2.fade-in {
-        opacity: 0;
-        transform: translateY(-60px);
-        transition: opacity 0.8s ease, transform 0.8s ease;
-      }
-
-      h2.fade-in.in-view {
-        opacity: 1;
-        transform: translateY(0);
-      }
-
-      section>.underline.fade-in {
-        opacity: 0;
-        transform: translateY(-60px);
-        transition: opacity 0.8s ease 0.15s, transform 0.8s ease 0.15s;
-      }
-
-      section>.underline.fade-in.in-view {
-        opacity: 1;
-        transform: translateY(0);
-      }
-
-      /* Cards - bottom to top animation */
-      .s-card.fade-in {
-        opacity: 0;
-        transform: translateY(80px);
-        transition: opacity 0.8s ease, transform 0.8s ease;
-      }
-
-      .s-card.fade-in.in-view {
-        opacity: 1;
-        transform: translateY(0);
-      }
-
-      /* Cascading delays for each card */
-      .s-card.fade-in:nth-child(1) {
-        transition-delay: 0.3s;
-      }
-
-      .s-card.fade-in:nth-child(2) {
-        transition-delay: 0.45s;
-      }
-
-      .s-card.fade-in:nth-child(3) {
-        transition-delay: 0.6s;
-      }
-
-      /* Card internal animations */
-      .s-card.fade-in img {
-        opacity: 0;
-        transition: opacity 0.8s ease;
-      }
-
-      .s-card.fade-in.in-view img {
-        opacity: 1;
-      }
-
-      .s-card.fade-in h3 {
-        opacity: 0;
-        transition: opacity 0.8s ease 0.15s;
-      }
-
-      .s-card.fade-in.in-view h3 {
-        opacity: 1;
-      }
-
-      .s-card.fade-in p {
-        opacity: 0;
-        transition: opacity 0.8s ease 0.3s;
-      }
-
-      .s-card.fade-in.in-view p {
-        opacity: 1;
-      }
-
-      .s-card.fade-in .read-more {
-        opacity: 0;
-        transition: opacity 0.8s ease 0.45s;
-      }
-
-      .s-card.fade-in.in-view .read-more {
-        opacity: 1;
-      }
-
-      .service-section {
-        margin: 0;
-        font-family: 'Montserrat', sans-serif;
-        text-align: center;
-        display: flex;
-        justify-content: center;
-        gap: 35px;
-        padding: 40px 10px;
-        flex-wrap: wrap;
-      }
-
-      .s-card {
-        width: 430px;
-        height: 500px;
-        background: transparent;
-        border-radius: 10px;
-        transition: 0.3s ease;
-        padding-bottom: 20px;
-      }
-
-
-
-
-      .s-card img {
-        width: 100%;
-        border-radius: 10px 10px 10px 10px;
-        height: 350px;
-        object-fit: cover;
-      }
-
-      .s-card h3 {
-        margin-top: 15px;
-        font-size: 19px;
-        font-weight: 600;
-        color: black;
-      }
-
-      .s-cardd p {
-        font-size: 14px;
-        color: black;
-        width: 85%;
-        margin: 15px auto;
-        line-height: 20px;
-
-      }
-
-      .read-more {
-        margin-top: 20px;
-        display: inline-block;
-        font-size: 15px;
-        font-weight: bold;
-        color: #0071bb;
-        text-decoration: none;
-        transition: 0.3s;
-      }
-
-      .read-more:hover {
-        color: black;
-      }
-    </style>
-
-    <h2 class="fade-in">Our Services</h2>
-    <div class="underline fade-in"></div>
-
-    <div class="service-section">
+    <div class="service-section full-width">
 
       <div class="s-card fade-in">
-        <img src="image/Development man.jpg" alt="">
+        <img loading="lazy" decoding="async" src="assets/images/services/development-management.jpg" alt="Development management: reviewing building plans">
         <h3>Development management</h3>
         <p>Akruti Projects management ensure the efficient and timely executions of all projects</p><br> <br>
-        <a href="our-services.html" class="read-more">READ MORE</a>
+        <a href="our-services.html" class="read-more arrow-link">Read more</a>
       </div>
 
       <div class="s-card fade-in">
-        <img src="image/Facility Management.jpg" alt="">
+        <img loading="lazy" decoding="async" src="assets/images/services/facility-management.jpg" alt="Facility management: cleaning a glass facade">
         <h3>Facility Management</h3>
         <p>Facility management at Akruti involves maintaining and optimizing the operational efficiency of real estate
           properties.</p><br>
-        <a href="our-services.html" class="read-more">READ MORE</a>
+        <a href="our-services.html" class="read-more arrow-link">Read more</a>
       </div>
 
       <div class="s-card fade-in">
-        <img src="fit-out 2.png" alt="">
+        <img loading="lazy" decoding="async" src="assets/images/services/fit-out-management.jpg" alt="Fit-out management: a finished office interior">
         <h3>Fit-Out Management</h3>
         <p>Fit-out management at Akruti involves overseeing the customization and finishing of interior spaces to meet
           the specific requirements and preferences of clients.</p>
-        <a href="our-services.html" class="read-more">READ MORE</a>
+        <a href="our-services.html" class="read-more arrow-link">Read more</a>
       </div>
 
 
@@ -2083,118 +866,92 @@
   </script>
 
   <!--project counts-->
-  <section class="stats-section">
-    <div class="stat-box">
-      <h2 class="count" data-target="1046">0</h2>
-      <p>Happy Family</p>
-    </div>
-    <div class="stat-box">
-      <h2 class="count" data-target="18">0</h2>
-      <p>Lakh Sqft Delivered</p>
-    </div>
-    <div class="stat-box">
-      <h2 class="count" data-target="10">0</h2>
-      <p>Upcoming Lakh SqFt</p>
-    </div>
-
-    <div class="stat-box">
-      <h2 class="count" data-target="21">0</h2>
-      <p>Years of Consistency</p>
+  <section class="stats-section" aria-label="Akruti in numbers">
+    <div class="stats-row">
+      <div class="stat-item"><p class="stat-number"><span class="count" data-target="1046" data-suffix="+">1046+</span></p><p class="stat-text">Happy families</p></div>
+      <div class="stat-item"><p class="stat-number"><span class="count" data-target="18">18</span></p><p class="stat-text">Lakh sq ft delivered</p></div>
+      <div class="stat-item"><p class="stat-number"><span class="count" data-target="10">10</span></p><p class="stat-text">Lakh sq ft upcoming</p></div>
+      <div class="stat-item"><p class="stat-number"><span class="count" data-target="21">21</span></p><p class="stat-text">Years of consistency</p></div>
     </div>
   </section>
 
-  <!--footer-->
-  <!-- ======= Footer Section ======= -->
+  <!-- Footer -->
   <footer class="footer">
-
-
-
-    <div class="footer-content">
-      <!-- Logo -->
-      <div class="footer-logo">
-        <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo" />
-      </div>
-
-
-
-      <!-- Footer Columns -->
-      <div class="footer-columns">
-        <div class="footer-map-container">
-          <img src="image/World_map_(blue_dots).svg" alt="World Map" class="footer-map" />
-        </div>
-        <!-- Social Links -->
-        <div class="footer-col">
-          <h3>Follow Us</h3>
-          <div class="social-icons">
-            <a
-              href="https://www.google.com/search?q=akruti+developer&sca_esv=8589ff96c128bd89&sxsrf=AE3TifMQm4MMKCf6JSjWer340YbYAeOKhQ%3A1764587489988&ei=4XctafONPICC4-EPucqxiQY&ved=0ahUKEwizgpDUoJyRAxUAwTgGHTllLGEQ4dUDCBE&uact=5&oq=akruti+developer&gs_lp=Egxnd3Mtd2l6LXNlcnAiEGFrcnV0aSBkZXZlbG9wZXIyChAjGIAEGCcYigUyBBAjGCcyBRAAGIAEMgoQABiABBgUGIcCMgUQABiABDIFEAAYgAQyBxAAGIAEGAoyCxAuGIAEGMcBGK8BMgYQABgWGB4yBhAAGBYYHkjfClDABVjABXABeAGQAQCYAZIBoAGSAaoBAzAuMbgBA8gBAPgBAZgCAqACngHCAgcQIxiwAxgnwgIKEAAYsAMY1gQYR8ICExAuGIAEGLADGEMYxwEYigUYrwGYAwCIBgGQBgqSBwMxLjGgB5QLsgcDMC4xuAeXAcIHAzItMsgHCg&sclient=gws-wiz-serp"><img
-                src="image/google-svgrepo-com.svg" alt="Facebook" /></a>
-            <a href="https://www.linkedin.com/company/akrutideveloper/"><img
-                src="image/linkedin-rounded-svgrepo-com.svg" alt="LinkedIn" /></a>
-            <a href="https://www.instagram.com/akrutideveloper?igsh=MXBmY3djbDQ1dm0yOA%3D%3D&utm_source=qr"><img
-                src="image/instagram-167-svgrepo-com.svg" alt="Instagram" /></a>
-          </div>
-        </div>
-
-        <!-- Address -->
-        <div class="footer-col">
-          <h3>Find Us</h3>
-          <p>403, Level 4, Stellar Enclave,<br>
-            Aundh, Pune, Maharashtra, India.<br>
-            Pincode: 411007</p>
-
-          <p> Email: contactakrutii@gmail.com <br>
-            Phone: +91 8007-44-9944</p>
-        </div>
-
-        <!-- Quick Links -->
-        <div class="footer-col">
-          <h3>Quick Links</h3>
-          <ul>
-            <li><a href="home.html">› Home</a></li>
-            <li><a href="about.html">› About Us</a></li>
-            <li><a href="contact.html">› Contact Us</a></li>
-            <li><a href="career.html">› Career</a></li>
-            <li><a href="channel-partner.html">› Channel Partner</a></li>
-            <li><a href="nri-corner.html">› NRI Corner</a></li>
-            <li><a href="our-services.html">› Our Services</a></li>
-            <li><a href="project.html">› Completed Projects</a></li>
-            <li><a href="public-advisory.html">› Public Advisory</a></li>
-            <li><a href="terms.html">› Terms & conditions</a></li>
-          </ul>
-        </div>
-
-
-        <!-- Our Project -->
-        <div class="footer-col">
-          <h3>Our Projects</h3>
-          <ul>
-            <li><a href="antaaya.html">Antaaya</a></li>
-            <li><a href="abt.html">ABT | Pune</a></li>
-            <li><a href="antaaya-villas.html">Antaaya Villas</a></li>
-          </ul>
+    <div class="footer-top">
+      <a href="home.html" class="footer-logo"><img loading="lazy" decoding="async" src="assets/images/brand/akruti-logo-white.svg" alt="Akruti Developer home" width="180" height="40"></a>
+      <div class="footer-follow">
+        <p class="follow-text">Follow us</p>
+        <div class="social-icons">
+          <a href="https://maps.google.com/?cid=11387475351192830141" target="_blank" rel="noopener" aria-label="Akruti Developer on Google Maps"><img loading="lazy" decoding="async" src="assets/images/icons/google.svg" alt="" width="20" height="20"></a>
+          <a href="https://www.linkedin.com/company/akrutideveloper/" target="_blank" rel="noopener" aria-label="Akruti Developer on LinkedIn"><img loading="lazy" decoding="async" src="assets/images/icons/linkedin.svg" alt="" width="20" height="20"></a>
+          <a href="https://www.instagram.com/akrutideveloper/" target="_blank" rel="noopener" aria-label="Akruti Developer on Instagram"><img loading="lazy" decoding="async" src="assets/images/icons/instagram.svg" alt="" width="20" height="20"></a>
         </div>
       </div>
     </div>
 
-    <!-- Footer Bottom -->
+    <div class="footer-columns">
+      <div class="footer-map-container" aria-hidden="true"><img loading="lazy" decoding="async" src="assets/images/common/world-map-dots.png" alt="" width="760" height="475"></div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Find Us</h2>
+        <address class="footer-address">403, Level 4, Stellar Enclave,<br>Aundh, Pune, Maharashtra 411007, India</address>
+        <ul class="footer-contact">
+          <li><span>Email</span><a href="mailto:contactakrutii@gmail.com">contactakrutii@gmail.com</a></li>
+          <li><span>Phone</span><a href="tel:+918007449944">+91 8007-44-9944</a></li>
+        </ul>
+      </div>
+
+      <nav class="footer-col quick-links" aria-label="Quick links">
+        <h2 class="footer-title">Quick Links</h2>
+        <ul class="footer-links two-col">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="our-services.html">Our Services</a></li>
+          <li><a href="redevelopment.html">Redevelopment</a></li>
+          <li><a href="nri-corner.html">NRI Corner</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="channel-partner.html">Channel Partner</a></li>
+          <li><a href="public-advisory.html">Public Advisory</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Our projects">
+        <h2 class="footer-title">Our Projects</h2>
+        <ul class="footer-links">
+          <li><a href="antaaya.html">Antaaya</a></li>
+          <li><a href="abt.html">ABT, Pune</a></li>
+          <li><a href="antaaya-villas.html">Antaaya Villas</a></li>
+        </ul>
+      </nav>
+    </div>
+
     <div class="footer-bottom">
-      <p>Copyright ©2026 | All Rights Reserved | Akruti Developer | <a href="#" id="privacyPolicyLink">Privacy
-          Policy</a></p>
-    </div>
-
-    <!-- Floating Buttons -->
-    <div class="floating-buttons">
-      <a href="tel:+91 8007-44-9944" class="float-btn call">
-        <img src="image/phone-call-svgrepo-com (1).svg" alt="Call" />
-      </a>
-      <a href="https://wa.me/918007449944" target="_blank" class="float-btn whatsapp">
-        <img src="image/whatsapp-svgrepo-com.svg" alt="WhatsApp" />
-      </a>
+      <p class="footer-text">© 2026 Akruti Developer. All rights reserved.</p>
+      <p class="footer-text"><a href="privacy-policy.html" id="privacyPolicyLink">Privacy Policy</a><span aria-hidden="true">·</span><a href="terms.html">Terms &amp; Conditions</a></p>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <!-- Floating Buttons -->
+  <div class="floating-buttons" id="floatingButtons">
+    <div class="float-menu" id="floatMenu" hidden>
+      <a class="float-btn whatsapp" href="https://wa.me/918007449944" target="_blank" rel="noopener">
+        <span class="float-icon wa-icon"><img src="assets/images/icons/whatsapp.svg" alt="" width="20" height="20"></span>
+        <span>WhatsApp us</span>
+      </a>
+      <a class="float-btn" href="tel:+918007449944">
+        <span class="float-icon"><img src="assets/images/icons/phone.svg" alt="" width="20" height="20"></span>
+        <span>Call +91 8007-44-9944</span>
+      </a>
+    </div>
+    <button class="float-toggle" type="button" aria-expanded="false" aria-controls="floatMenu" aria-label="Contact options">
+      <svg class="open-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Zm-3 11H7v-2h10v2Zm0-4H7V7h10v2Z"/></svg>
+      <svg class="close-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M18.3 5.71 12 12l6.3 6.29-1.41 1.42L10.59 13.4 4.29 19.7 2.88 18.3 9.17 12 2.88 5.71 4.29 4.29l6.3 6.3 6.29-6.3z"/></svg>
+    </button>
+  </div>
+
+  <script src="assets/js/script.js?v=20261105e"></script>
 </body>
 
 </html>

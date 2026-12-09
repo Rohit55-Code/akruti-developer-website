@@ -1,0 +1,20 @@
+/* NRI Corner page */
+
+.page-header {
+  background: url('../../images/backgrounds/nri-corner-bg.jpg') center/cover no-repeat;
+}
+
+@keyframes bgFadeDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes headingSlideDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+  

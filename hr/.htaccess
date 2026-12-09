@@ -1,0 +1,8 @@
+# HR panel: akrutideveloper.com/hr/  (login required, see includes/hr-auth.php)
+DirectoryIndex index.php
+Options -Indexes
+
+<IfModule mod_headers.c>
+    # never in Google
+    Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>

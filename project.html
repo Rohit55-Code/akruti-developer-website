@@ -5,33 +5,38 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <link rel="icon" href="image/akruti-final-logo.png" type="image/png">
-  <link rel="apple-touch-icon" sizes="180x180" href="image\akruti-final-logo.png">
+  <link rel="icon" href="assets/images/brand/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/brand/favicon.png">
 
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
     integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
-    integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
-    crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
-    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
-    crossorigin="anonymous"></script>
   <title>Projects | Akruti Developer</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="responsive.css">
+  <meta name="description" content="All Akruti Developer projects in Pune: ongoing and completed residential and commercial buildings in Baner, Aundh, Pimple Nilakh, Ravet and more.">
+  <link rel="canonical" href="https://www.akrutideveloper.com/project">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Akruti Developer">
+  <meta property="og:title" content="Projects | Akruti Developer">
+  <meta property="og:description" content="All Akruti Developer projects in Pune: ongoing and completed residential and commercial buildings in Baner, Aundh, Pimple Nilakh, Ravet and more.">
+  <meta property="og:url" content="https://www.akrutideveloper.com/project">
+  <meta property="og:image" content="https://www.akrutideveloper.com/assets/images/projects/antaaya/antaaya-1.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261105e" />
+  <link rel="stylesheet" href="assets/css/responsive.css?v=20261105e">
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
+  <link rel="stylesheet" href="assets/css/pages/project.css?v=20261105e">
+  <link rel="stylesheet" href="assets/css/custom.css?v=20261105e">
 </head>
 
 <body>
   <!-- Navbar -->
   <header class="navbar">
-    <nav style="height: 65px;">
+    <nav>
       <div class="navbar">
-        <a href="home.html" class="navbar-logo"><img src="image/Akruti White Background Logo.svg" style="width: 200px;"
-            alt=""></a>
+        <a href="home.html" class="navbar-logo"><img src="assets/images/brand/akruti-logo-white.svg" width="200" height="81"
+            alt="Akruti Developer home"></a>
         <!-- Hamburger Icon -->
-        <div class="menu-toggle navbar-menu-toggle" id="menuToggle" aria-label="open menu">
+        <div class="menu-toggle navbar-menu-toggle" id="menuToggle" role="button" tabindex="0" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
           <span style="background: white;"></span>
           <span style="background: #0071bb;"></span>
           <span style="background: white;"></span>
@@ -41,29 +46,31 @@
       <!-- Mobile Menu -->
       <nav class="mobile-menu" id="mobileMenu">
         <ul>
-          <li><a href="home.html" class="active">Home</a></li>
+          <li><a href="home.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li class="dropdown">
-            <a href="project.html">Our Projects</a>
+            <a href="project.html" class="active" aria-current="page">Our Projects</a>
 
           </li>
-          <li><a href="contact.html">Contact</a></li>
           <li><a href="our-services.html">Our Services</a></li>
           <li><a href="redevelopment.html">Redevelopment</a></li>
           <li><a href="career.html">Career</a></li>
           <li><a href="channel-partner.html">Channel Partner</a></li>
           <li><a href="nri-corner.html">NRI Corner</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
+        <div class="menu-contact"><a href="tel:+918007449944" class="main-btn blue-btn">Call us</a><a href="https://wa.me/918007449944" target="_blank" rel="noopener" class="main-btn ghost-btn">WhatsApp</a></div>
       </nav>
+  </nav>
   </header>
 
   <!-- STICKY NAVBAR (shows on scroll) -->
   <header class="sticky-navbar">
-    <nav style="height: 65px;">
+    <nav>
       <div class="navbar">
-        <a href="home.html"><img src="image/Final Logo AKRUTI.svg" style="width: 200px;" alt=""></a>
+        <a href="home.html"><img src="assets/images/brand/akruti-logo.svg" width="200" height="81" alt="Akruti Developer home"></a>
         <!-- Hamburger Icon -->
-        <div class="menu-toggle" id="menuTogglesticky" aria-label="open menu">
+        <div class="menu-toggle" id="menuTogglesticky" role="button" tabindex="0" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenusticky">
           <span style="background: black;"></span>
           <span style="background: #0071bb;"></span>
           <span style="background: black;"></span>
@@ -73,21 +80,23 @@
       <!-- Mobile Menu -->
       <nav class="mobile-menu" id="mobileMenusticky">
         <ul>
-          <li><a href="home.html" class="active">Home</a></li>
+          <li><a href="home.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li class="dropdown">
-            <a href="project.html">Our Projects </a>
+            <a href="project.html" class="active" aria-current="page">Our Projects </a>
 
           </li>
-          <li><a href="contact.html">Contact</a></li>
           <li><a href="our-services.html">Our Services</a></li>
           <li><a href="redevelopment.html">Redevelopment</a></li>
           <li><a href="career.html">Career</a></li>
           <li><a href="channel-partner.html">Channel Partner</a></li>
           <li><a href="nri-corner.html">NRI Corner</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
+        <div class="menu-contact"><a href="tel:+918007449944" class="main-btn blue-btn">Call us</a><a href="https://wa.me/918007449944" target="_blank" rel="noopener" class="main-btn ghost-btn">WhatsApp</a></div>
       </nav>
 
+  </nav>
   </header>
 
 
@@ -98,144 +107,18 @@
 
     <div class="hero-content1">
       <h1 class="hero-title">The Future of Luxury Construction</h1>
-      <p class="hero-sub">Premium Residences & Commercial Marvels Across Pune.</p>
+      <p class="hero-sub">Premium residences and commercial landmarks across Pune.</p>
 
       <div class="hero-stats">
-        <div class="stat">
-          <h2> 18L+</h2>
-          <p>Lakh Sqft Delivered</p>
-        </div>
-        <div class="stat">
-          <h2>21+</h2>
-          <p>Years of Legacy</p>
-        </div>
-        <div class="stat">
-          <h2>27</h2>
-          <p>Happy Communities</p>
-        </div>
+        <div class="stat"><p class="stat-num">18L+</p><p class="stat-label">Sq ft delivered</p></div>
+        <div class="stat"><p class="stat-num">21+</p><p class="stat-label">Years of legacy</p></div>
+        <div class="stat"><p class="stat-num">27</p><p class="stat-label">Happy communities</p></div>
       </div>
     </div>
   </section>
 
   <!-- FILTER BAR -->
   <!-- filter style -->
-  <style>
-    /* FILTER WRAPPER */
-    .filter-wrapper {
-      width: 100%;
-      margin: 0 auto;
-      font-family: 'Montserrat', sans-serif;
-    }
-
-    /* SEARCH BOX */
-    .search-box {
-      width: 100%;
-      position: relative;
-      margin-bottom: 25px;
-    }
-
-    .search-box input {
-      width: 100%;
-      padding: 12px 45px 12px 10px;
-      font-size: 17px;
-      border: none;
-      border-bottom: 2px solid #ddd;
-      outline: none;
-      transition: 0.3s;
-    }
-
-    .search-box input:focus {
-      border-bottom: 2px solid #0071bb;
-    }
-
-    .search-icon {
-      position: absolute;
-      right: 10px;
-      top: 10px;
-      font-size: 20px;
-      color: #777;
-    }
-
-    /* TITLE */
-    .filter-title {
-      font-size: 35px;
-      font-weight: 600;
-      margin-bottom: 15px;
-      color: #0071bb;
-    }
-
-    /* FILTER ROW */
-    .filter-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 25px;
-      margin-bottom: 25px;
-    }
-
-    /* SELECT BOX */
-    .filter-row select {
-      padding: 12px;
-      border-radius: 8px;
-      border: 1px solid #ccc;
-      background: #fff;
-      min-width: 200px;
-      font-size: 15px;
-      cursor: pointer;
-      transition: 0.3s;
-    }
-
-    .filter-row select:hover {
-      border-color: #0071bb;
-    }
-
-    /* BUTTONS */
-    .filter-buttons {
-      display: flex;
-      gap: 15px;
-    }
-
-    .clear,
-    .apply {
-      padding: 8px 25px;
-      font-size: 15px;
-      border-radius: 8px;
-      border: 2px solid #0071bb;
-      cursor: pointer;
-      transition: 0.3s;
-    }
-
-    .clear {
-      background: #fff;
-      color: #0071bb;
-    }
-
-    .apply {
-      background: #0071bb;
-      color: #fff;
-    }
-
-    .clear:hover {
-      background: #eee;
-    }
-
-    .apply:hover {
-      opacity: 0.8;
-    }
-
-    /* ===== SMOOTH FADE IN ===== */
-
-    .fade-item {
-      opacity: 0;
-      transform: translateY(25px);
-      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
-        transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .fade-item.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  </style>
 
 
   <script>
@@ -268,36 +151,37 @@
   </script>
 
   <!-- filter main -->
-  <section class="filter-wrapper fade-section">
-
-    <!-- Search -->
-    <div class="search-box fade-item">
-      <input type="text" id="searchInput" placeholder="Search a project name or location">
-      <span class="search-icon">🔍</span>
+  <section class="filter-wrapper fade-section" aria-label="Find a project">
+    <div class="filter-top">
+      <h2 class="filter-title fade-item">All Projects</h2>
+      <div class="search-box fade-item">
+        <label for="searchInput" class="hidden-text">Search projects</label>
+        <input type="search" id="searchInput" placeholder="Search by project name or location" autocomplete="off">
+        <span class="search-icon" aria-hidden="true"></span>
+      </div>
     </div>
 
-    <h3 class="filter-title fade-item">All Projects</h3>
-
-    <!-- Filter Row -->
     <div class="filter-row">
-
-      <!-- 1. PROJECT STATUS -->
-      <select id="statusFilter" class="fade-item">
-        <option value="">All</option>
-        <option value="ongoing">Ongoing Projects</option>
-        <option value="completed">Completed Projects</option>
+      <div class="filter-field">
+        <label class="filter-label" for="statusFilter">Status</label>
+        <select id="statusFilter" class="filter-select fade-item">
+        <option value="">All projects</option>
+        <option value="ongoing">Ongoing</option>
+        <option value="completed">Completed</option>
       </select>
-
-      <!-- 2. PROJECT TYPE -->
-      <select id="typeFilter" class="fade-item">
-        <option value="">All</option>
+      </div>
+      <div class="filter-field">
+        <label class="filter-label" for="typeFilter">Type</label>
+        <select id="typeFilter" class="filter-select fade-item">
+        <option value="">All types</option>
         <option value="residential">Residential</option>
         <option value="commercial">Commercial</option>
       </select>
-
-      <!-- 3. PROJECT NAME FILTER -->
-      <select id="projectNameFilter" class="fade-item">
-        <option value="">All Project</option>
+      </div>
+      <div class="filter-field">
+        <label class="filter-label" for="projectNameFilter">Project</label>
+        <select id="projectNameFilter" class="filter-select fade-item">
+        <option value="">All projects</option>
 
         <!-- Ongoing -->
         <option>Antaaya</option>
@@ -329,18 +213,20 @@
         <option>Sourabh Residency</option>
         <option>Mansion</option>
       </select>
-
-      <!-- 4. CITY -->
-      <select id="cityFilter" class="fade-item">
-        <option value="">City</option>
+      </div>
+      <div class="filter-field">
+        <label class="filter-label" for="cityFilter">City</label>
+        <select id="cityFilter" class="filter-select fade-item">
+        <option value="">All cities</option>
         <option value="pune">Pune</option>
         <option value="pcmc">PCMC</option>
         <option value="Lonavala">Lonavala</option>
       </select>
-
-      <!-- 5. LOCALITY -->
-      <select id="localityFilter" class="fade-item">
-        <option value="">Locality</option>
+      </div>
+      <div class="filter-field">
+        <label class="filter-label" for="localityFilter">Locality</label>
+        <select id="localityFilter" class="filter-select fade-item">
+        <option value="">All localities</option>
         <option>Aundh</option>
         <option>Baner</option>
         <option>Belewadi</option>
@@ -352,14 +238,11 @@
 
 
       </select>
-
+      </div>
+      <div class="filter-buttons fade-item">
+        <button id="clearBtn" class="clear" type="button">Clear filters</button>
+      </div>
     </div>
-
-    <div class="filter-buttons fade-item">
-      <button id="clearBtn" class="clear">Clear</button>
-
-    </div>
-
   </section>
 
   <!-- project section befor filter  -->
@@ -367,56 +250,55 @@
   <!-- =========== ONGOING PROJECTS (CINEMATIC CARDS) =========== -->
 
 
-  <section class="ongoingwrap">
+  <section class="ongoingwrap wrapper">
 
-    <h2 class="lux-heading"> Ongoing Projects </h2>
-    <div class="underline"></div>
+    <h2 class="lux-heading section-heading heading-center">Ongoing Projects</h2>
 
-    <div class="cinema-grid">
+    <div class="cinema-grid full-width">
       <!-- Card -->
       <!-- Antaaya -->
-      <a href="antaaya.html" class="cinema-card" style="background-image: url('image/Project/Antaaya 1.jpeg');">
+      <a href="antaaya.html" class="cinema-card" style="background-image: url('assets/images/projects/antaaya/antaaya-1.jpeg');">
         <span class="launched-tag">Launched</span>
         <div class="cinema-glass">
           <h3 class="project-heading">
-            <img src="image/Akruti White Background Logo.svg" alt="Commercial Building" class="project-logo">
+            <img loading="lazy" decoding="async" src="assets/images/brand/akruti-logo-white.svg" alt="Commercial Building" class="project-logo">
             <span></span>
             <span>|</span>
-            <img src="image/Antaaya SVG white.svg" alt="Antaaya" class="project-logo">
+            <img loading="lazy" decoding="async" src="assets/images/projects/logos/antaaya-logo-white.svg" alt="Antaaya" class="project-logo">
           </h3>
         </div>
       </a>
 
       <!-- ABT -->
-      <a href="abt.html" class="cinema-card" style="background-image: url('image/Project/ABT.jpg');">
+      <a href="abt.html" class="cinema-card" style="background-image: url('assets/images/projects/abt/abt-cover.jpg');">
         <div class="glass-overlay">
           <span class="gall-launch-tag">Launching Soon</span>
         </div>
         <span class="launch-tag">Launching Soon</span>
         <div class="cinema-glass">
           <h3 class="project-heading">
-            <img src="image/Akruti White Background Logo.svg" alt="Commercial Building" class="project-logo">
+            <img loading="lazy" decoding="async" src="assets/images/brand/akruti-logo-white.svg" alt="Commercial Building" class="project-logo">
             <span></span>
             <span>|</span>
-            <img src="image/ABT SVG white.svg" alt="ABT" class="project-logo">
+            <img loading="lazy" decoding="async" src="assets/images/projects/logos/abt-logo-white.svg" alt="ABT" class="project-logo">
           </h3>
         </div>
       </a>
 
       <!-- Antaaya Villas -->
       <a href="antaaya-villas.html" class="cinema-card"
-        style="background-image: url('image/Project/Antaaya Villas.jpg');">
+        style="background-image: url('assets/images/projects/antaaya-villas/antaaya-villas-cover.jpg');">
         <div class="glass-overlay">
           <span class="gall-launch-tag">Launching Soon</span>
         </div>
         <span class="launch-tag">Launching Soon</span>
         <div class="cinema-glass">
           <h3 class="project-heading">
-            <img src="image/Akruti White Background Logo.svg" alt="Residential Building , Lonavala"
+            <img loading="lazy" decoding="async" src="assets/images/brand/akruti-logo-white.svg" alt="Residential Building , Lonavala"
               class="project-logo">
             <span></span>
             <span>|</span>
-            <img src="image/AVL White SVG .svg" alt="AVL,Antaaya Villas" class="project-logo">
+            <img loading="lazy" decoding="async" src="assets/images/projects/logos/antaaya-villas-logo-white.svg" alt="AVL,Antaaya Villas" class="project-logo">
           </h3>
         </div>
       </a>
@@ -426,124 +308,60 @@
 
 
   <!-- project logo -->
-  <style>
-    .cinema-glass .project-heading {
-      display: flex !important;
-      align-items: center !important;
-      gap: 10px !important;
-      margin: 0 !important;
-      font-size: 20px !important;
-      font-weight: 600 !important;
-      color: white !important;
-    }
-
-    .cinema-glass .project-logo {
-      height: 55px !important;
-      width: 140px !important;
-      display: block !important;
-      object-fit: contain !important;
-      margin: 0 !important;
-      padding: 0 !important;
-    }
-
-    .project-card .project-heading {
-      display: flex !important;
-      align-items: center !important;
-      gap: 10px !important;
-      margin: 15px 0 10px 0 !important;
-      font-size: 25px !important;
-      font-weight: 600 !important;
-      color: black !important;
-    }
-
-    /* Logo styling */
-    .project-card .project-logo {
-      height: 60px !important;
-      width: 120px !important;
-      display: block !important;
-      object-fit: contain !important;
-      margin: 0 !important;
-      padding: 0 !important;
-    }
-
-    /* Blue underline */
-    .underline {
-      width: 220px;
-      height: 3px;
-      background: black;
-      margin: -5px auto 50px;
-      border-radius: 5px;
-
-      opacity: 0;
-      transform: translateY(-50px);
-      transition: all 0.8s ease-out;
-      animation-delay: 0.6s;
-    }
-
-    /* reveal underline when heading animates */
-    .underline.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  </style>
   <!-- =========== COMPLETED PROJECTS (GLASS GRID) =========== -->
 
   <!-- wrap all completed projects -->
   <section class="completedwrap">
 
-    <h2 class="lux-heading"> Completed Projects </h2>
-    <div class="underline"></div>
+    <h2 class="lux-heading section-heading heading-center">Completed Projects</h2>
 
     <div class="completed-cards-container" id="completedCardsContainer">
       <section class="projects-list">
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/kastruri.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/kasturi.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span> Kasturi</span>
               </h3>
-              <p>• Residential Building 25,080 sqft constructed and delivered.
-                • Location: Baner, Pune
-              </p>
+              <p class="card-desc">Residential Building 25,080 sq ft constructed and delivered.</p>
+              <p class="card-loc">Baner, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Buildingr" src="image/Project/imperia.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Buildingr" src="assets/images/projects/imperia.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
-                <img alt="Imperia" class="project-logo" src="image/Imperia Logo SVG.svg" />
+                <img loading="lazy" decoding="async" alt="Imperia" class="project-logo" src="assets/images/projects/logos/imperia-logo.svg" />
               </h3>
-              <p>• Residential Building over 40,750 sqft constructed and delivered.
-                • Location: Baner, Pune
-              </p>
+              <p class="card-desc">Residential Building over 40,750 sq ft constructed and delivered.</p>
+              <p class="card-loc">Baner, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/Panaroma.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/panorama.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
-                <img alt="Panorama" class="project-logo" src="image/orama-logo.png" />
+                <img loading="lazy" decoding="async" alt="Panorama" class="project-logo" src="assets/images/projects/logos/panorama-logo.png" />
               </h3>
-              <p>• Residential Project over 50,500 sqft executed and delivered.
-                • Location: Baner, Pune.
-              </p>
+              <p class="card-desc">Residential Project over 50,500 sq ft executed and delivered.</p>
+              <p class="card-loc">Baner, Pune</p>
             </div>
           </div>
         </div>
@@ -551,363 +369,341 @@
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/Seirra.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/seirra.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span> Seirra</span>
               </h3>
-              <p>• Over 61,280 sqft of Residential constructed and delivered.
-                • Location: Baner, Pune
-              </p>
+              <p class="card-desc">Over 61,280 sq ft of Residential constructed and delivered.</p>
+              <p class="card-loc">Baner, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/Suyog Paradise.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/suyog-paradise.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span> Suyog Paradise</span>
               </h3>
-              <p>• Over 46,856 sqft Residential Project constructed and Delivered.
-                • Location: Ravet, Pune
-              </p>
+              <p class="card-desc">Over 46,856 sq ft Residential Project constructed and delivered.</p>
+              <p class="card-loc">Ravet, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Commercial Building" src="image/Project/Kalpavruksha.jpg" />
+            <img loading="lazy" decoding="async" alt="Commercial Building" src="assets/images/projects/kalpavruksha.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span> Kalpavruksha</span>
               </h3>
-              <p>• Commercial Project of over 28,900 constructed and delivered.
-                • Location: Pimple Nilakh, Pune
-              </p>
+              <p class="card-desc">Commercial Project of over 28,900 sq ft constructed and delivered.</p>
+              <p class="card-loc">Pimple Nilakh, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Commercial Building" src="image/Project/Avenues.png" />
+            <img loading="lazy" decoding="async" alt="Commercial Building" src="assets/images/projects/avenues.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span> Avenues</span>
               </h3>
-              <p>• Commercial Building over 60,000 sqft constructed and delivered.
-                • Location: Belewadi, Pune
-              </p>
+              <p class="card-desc">Commercial Building over 60,000 sq ft constructed and delivered.</p>
+              <p class="card-loc">Belewadi, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Buildingr" src="image/Project/Serenity.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Buildingr" src="assets/images/projects/serenity.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span>Serenity</span>
               </h3>
-              <p>• Residential Building over 30,600 sqft constructed and delivered.
-                • Location: Baner, Pune
-              </p>
+              <p class="card-desc">Residential Building over 30,600 sq ft constructed and delivered.</p>
+              <p class="card-loc">Baner, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/Saundarya.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/saundarya.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
-                <img alt="Saundarya" class="project-logo" src="image/Saundarya Logo.svg" />
+                <img loading="lazy" decoding="async" alt="Saundarya" class="project-logo" src="assets/images/projects/logos/saundarya-logo.svg" />
               </h3>
-              <p>• Residential Project over 45,605 sqft executed and delivered.
-                • Location: Wakad, Pune.
-              </p>
+              <p class="card-desc">Residential Project over 45,605 sq ft executed and delivered.</p>
+              <p class="card-loc">Wakad, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/Gracia.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/gracia.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
-                <img alt="Gracia Apartment" class="project-logo" src="image/Gracia Logo.svg" />
+                <img loading="lazy" decoding="async" alt="Gracia Apartment" class="project-logo" src="assets/images/projects/logos/gracia-logo.svg" />
               </h3>
-              <p>• Residential Building 34,400 sqft Approx executed and delivered.
-                • Location: Baner, Pune
-              </p>
+              <p class="card-desc">Residential Building 34,400 sq ft (approx.) executed and delivered.</p>
+              <p class="card-loc">Baner, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/residency.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/residency.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span>Residency</span>
               </h3>
-              <p>• Residential Building over 25,440 sqft constructed and delivered.
-                • Location: Pune
-              </p>
+              <p class="card-desc">Residential Building over 25,440 sq ft constructed and delivered.</p>
+              <p class="card-loc">Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/samruddhi.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/samruddhi.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
-                <img alt=" Samruddhi" class="project-logo" src="image/Samruddhi Logo.svg" />
+                <img loading="lazy" decoding="async" alt=" Samruddhi" class="project-logo" src="assets/images/projects/logos/samruddhi-logo.svg" />
               </h3>
-              <p>• Residential Project over 37,433 sqft executed and delivered.
-                • Location: Pimple Nilakh, Pune
-              </p>
+              <p class="card-desc">Residential Project over 37,433 sq ft executed and delivered.</p>
+              <p class="card-loc">Pimple Nilakh, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/sanskruti.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/sanskruti.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span> Sanskruti</span>
               </h3>
-              <p>• Residential Building 22,300 sqft Approx executed and delivered.
-                • Location: Pimple Nilakh, Pune
-              </p>
+              <p class="card-desc">Residential Building 22,300 sq ft (approx.) executed and delivered.</p>
+              <p class="card-loc">Pimple Nilakh, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/sundar mohan park.png" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/sundar-mohan-park.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span>Sundar Mohan Park</span>
               </h3>
-              <p>• Residential Building over 11,500 sqft constructed and delivered.
-                • Location: Tathawade, Pune
-              </p>
+              <p class="card-desc">Residential Building over 11,500 sq ft constructed and delivered.</p>
+              <p class="card-loc">Tathawade, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/Akshay nagar.jpeg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/akshay-nagar.jpeg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span>Akshay Nagar</span>
               </h3>
-              <p>• Residential Building 1,10,000 sqft Approx executed and delivered.
-                • Location: Pimple Nilakh, Pune
-              </p>
+              <p class="card-desc">Residential Building 1,10,000 sq ft (approx.) executed and delivered.</p>
+              <p class="card-loc">Pimple Nilakh, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/Akshay park.png" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/akshay-park.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span> Akshay Park</span>
               </h3>
-              <p>• Residential Project over 70,000 sqft executed and delivered.
-                • Location: Karegaon
-              </p>
+              <p class="card-desc">Residential Project over 70,000 sq ft executed and delivered.</p>
+              <p class="card-loc">Karegaon</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/akshay complex.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/akshay-complex.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span>Akshay Complex</span>
               </h3>
-              <p>• Residential Building 20,000 sqft Approx executed and delivered.
-                • Location: PCMC
-              </p>
+              <p class="card-desc">Residential Building 20,000 sq ft (approx.) executed and delivered.</p>
+              <p class="card-loc">PCMC</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/Amardeep.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/amardeep-vrundavan.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span> Amardeep Vrundavan</span>
               </h3>
-              <p>• Residential Project over 2,23,240 sqft executed and delivered.
-                • Location: Pune
-
-              </p>
+              <p class="card-desc">Residential Project over 2,23,240 sq ft executed and delivered.</p>
+              <p class="card-loc">Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/aditya angan.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/aditya-angan.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span> Aditya Angan</span>
               </h3>
-              <p>• Residential Building over 74,520 sqft constructed and delivered.
-                • Location: Shirur Pune
-              </p>
+              <p class="card-desc">Residential Building over 74,520 sq ft constructed and delivered.</p>
+              <p class="card-loc">Shirur, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Commercial Building" src="image/Project/harde hospital.JPG" />
+            <img loading="lazy" decoding="async" alt="Commercial Building" src="assets/images/projects/harde-hospital.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span> Harde Hospital</span>
               </h3>
-              <p>• Commercial Building over 55,550 sqft constructed and delivered.
-                • Location: Shirur Pune
-              </p>
+              <p class="card-desc">Commercial Building over 55,550 sq ft constructed and delivered.</p>
+              <p class="card-loc">Shirur, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Commercial Building" src="image/Project/omkar hospital.jpg" />
+            <img loading="lazy" decoding="async" alt="Commercial Building" src="assets/images/projects/omkar-hospital.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span> Omkar Hospital</span>
               </h3>
-              <p>• Commercial Building 43,250 sqft Approx executed and delivered.
-                • Location: Pune
-              </p>
+              <p class="card-desc">Commercial Building 43,250 sq ft (approx.) executed and delivered.</p>
+              <p class="card-loc">Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Buildingr" src="image/Project/saurab construction.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Buildingr" src="assets/images/projects/sourabh-residency.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span> Sourabh Residency</span>
               </h3>
-              <p>• Residential Building over 41,760 sqft constructed and delivered.
-                • Location: Shirur, Pune
-              </p>
+              <p class="card-desc">Residential Building over 41,760 sq ft constructed and delivered.</p>
+              <p class="card-loc">Shirur, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/Mansion.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/mansion.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span> Mansion 2</span>
               </h3>
-              <p>• Residential Building over 20,000 sqft constructed and delivered.
-                • Location:Magarpatta , Pune
-              </p>
+              <p class="card-desc">Residential Building over 20,000 sq ft constructed and delivered.</p>
+              <p class="card-loc">Magarpatta, Pune</p>
             </div>
           </div>
         </div>
         <div class="completed-item">
           <div class="project-card large">
             <span class="Sold-tag">Sold Out</span>
-            <img alt="Residential Building" src="image/Project/Mansion 2.jpg" />
+            <img loading="lazy" decoding="async" alt="Residential Building" src="assets/images/projects/mansion-2.jpg" />
             <div class="info">
               <h3 class="project-heading">
-                <img alt="Akruti Logo" class="project-logo" src="image/Akruti Black Logo (Fetured Project).svg" />
+                <img loading="lazy" decoding="async" alt="Akruti Logo" class="project-logo" src="assets/images/brand/akruti-logo-featured.svg" />
                 <span></span>
                 <span>|</span>
                 <span> Mansion</span>
               </h3>
-              <p>• Residential Building over 10,000 sqft constructed and delivered.
-                • Location: Magarpatta , Pune
-              </p>
+              <p class="card-desc">Residential Building over 10,000 sq ft constructed and delivered.</p>
+              <p class="card-loc">Magarpatta, Pune</p>
             </div>
           </div>
         </div>
       </section>
-      <div aria-label="Completed projects pagination" class="completed-pagination" id="completedPagination">
+      <div role="navigation" aria-label="Completed projects pagination" class="completed-pagination" id="completedPagination">
         <button aria-label="Previous page" class="page-arrow" id="completedPrev">←</button>
         <div class="page-numbers" id="completedPages"></div>
         <button aria-label="Next page" class="page-arrow" id="completedNext">→</button>
@@ -918,113 +714,90 @@
   <!-- All projects end -->
 
   <!--project counts-->
-  <section class="stats-section">
-    <div class="stat-box">
-      <h2 class="count" data-target="1046">0</h2>
-      <p>Happy Family</p>
-    </div>
-    <div class="stat-box">
-      <h2 class="count" data-target="18">0</h2>
-      <p>Lakh Sqft Delivered</p>
-    </div>
-    <div class="stat-box">
-      <h2 class="count" data-target="10">0</h2>
-      <p>Upcoming Lakh Sqft </p>
-    </div>
-    <div class="stat-box">
-      <h2 class="count" data-target="21">0</h2>
-      <p>Years of consistency</p>
+  <section class="stats-section" aria-label="Akruti in numbers">
+    <div class="stats-row">
+      <div class="stat-item"><p class="stat-number"><span class="count" data-target="1046" data-suffix="+">1046+</span></p><p class="stat-text">Happy families</p></div>
+      <div class="stat-item"><p class="stat-number"><span class="count" data-target="18">18</span></p><p class="stat-text">Lakh sq ft delivered</p></div>
+      <div class="stat-item"><p class="stat-number"><span class="count" data-target="10">10</span></p><p class="stat-text">Lakh sq ft upcoming</p></div>
+      <div class="stat-item"><p class="stat-number"><span class="count" data-target="21">21</span></p><p class="stat-text">Years of consistency</p></div>
     </div>
   </section>
 
-  <!--footer-->
-  <!-- ======= Footer Section ======= -->
+  <!-- Footer -->
   <footer class="footer">
-
-
-
-    <div class="footer-content">
-      <!-- Logo -->
-      <div class="footer-logo">
-        <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo" />
-      </div>
-
-
-
-      <!-- Footer Columns -->
-      <div class="footer-columns">
-        <div class="footer-map-container">
-          <img src="image/World_map_(blue_dots).svg" alt="World Map" class="footer-map" />
-        </div>
-        <!-- Social Links -->
-        <div class="footer-col">
-          <h3>Follow Us</h3>
-          <div class="social-icons">
-            <a
-              href="https://www.google.com/search?q=akruti+developer&sca_esv=8589ff96c128bd89&sxsrf=AE3TifMQm4MMKCf6JSjWer340YbYAeOKhQ%3A1764587489988&ei=4XctafONPICC4-EPucqxiQY&ved=0ahUKEwizgpDUoJyRAxUAwTgGHTllLGEQ4dUDCBE&uact=5&oq=akruti+developer&gs_lp=Egxnd3Mtd2l6LXNlcnAiEGFrcnV0aSBkZXZlbG9wZXIyChAjGIAEGCcYigUyBBAjGCcyBRAAGIAEMgoQABiABBgUGIcCMgUQABiABDIFEAAYgAQyBxAAGIAEGAoyCxAuGIAEGMcBGK8BMgYQABgWGB4yBhAAGBYYHkjfClDABVjABXABeAGQAQCYAZIBoAGSAaoBAzAuMbgBA8gBAPgBAZgCAqACngHCAgcQIxiwAxgnwgIKEAAYsAMY1gQYR8ICExAuGIAEGLADGEMYxwEYigUYrwGYAwCIBgGQBgqSBwMxLjGgB5QLsgcDMC4xuAeXAcIHAzItMsgHCg&sclient=gws-wiz-serp"><img
-                src="image/google-svgrepo-com.svg" alt="Facebook" /></a>
-            <a href="https://www.linkedin.com/company/akrutideveloper/"><img
-                src="image/linkedin-rounded-svgrepo-com.svg" alt="LinkedIn" /></a>
-            <a href="https://www.instagram.com/akrutideveloper?igsh=MXBmY3djbDQ1dm0yOA%3D%3D&utm_source=qr"><img
-                src="image/instagram-167-svgrepo-com.svg" alt="Instagram" /></a>
-          </div>
-        </div>
-
-        <!-- Address -->
-        <div class="footer-col">
-          <h3>Find Us</h3>
-          <p>403, Level 4, Stellar Enclave,<br>
-            Aundh, Pune, Maharashtra, India.<br>
-            Pincode: 411007</p>
-          <p> Email: contactakrutii@gmail.com <br>
-             Phone: +91 8007-44-9944</p>
-        </div>
-
-        <!-- Quick Links -->
-        <div class="footer-col">
-          <h3>Quick Links</h3>
-          <ul>
-            <li><a href="home.html">› Home</a></li>
-            <li><a href="about.html">› About Us</a></li>
-            <li><a href="contact.html">› Contact Us</a></li>
-            <li><a href="career.html">› Career</a></li>
-            <li><a href="channel-partner.html">› Channel Partner</a></li>
-            <li><a href="nri-corner.html">› NRI Corner</a></li>
-            <li><a href="our-services.html">› Our Services</a></li>
-            <li><a href="project.html">› Completed Projects</a></li>
-            <li><a href="public-advisory.html">› Public Advisory</a></li>
-            <li><a href="terms.html">› Terms & conditions</a></li>
-          </ul>
-        </div>
-
-        <!-- Our Project -->
-        <div class="footer-col">
-          <h3>Our Projects</h3>
-          <ul>
-            <li><a href="antaaya.html">Antaaya</a></li>
-            <li><a href="abt.html">ABT | Pune</a></li>
-            <li><a href="antaaya-villas.html">Antaaya Villas</a></li>
-          </ul>
+    <div class="footer-top">
+      <a href="home.html" class="footer-logo"><img loading="lazy" decoding="async" src="assets/images/brand/akruti-logo-white.svg" alt="Akruti Developer home" width="180" height="40"></a>
+      <div class="footer-follow">
+        <p class="follow-text">Follow us</p>
+        <div class="social-icons">
+          <a href="https://maps.google.com/?cid=11387475351192830141" target="_blank" rel="noopener" aria-label="Akruti Developer on Google Maps"><img loading="lazy" decoding="async" src="assets/images/icons/google.svg" alt="" width="20" height="20"></a>
+          <a href="https://www.linkedin.com/company/akrutideveloper/" target="_blank" rel="noopener" aria-label="Akruti Developer on LinkedIn"><img loading="lazy" decoding="async" src="assets/images/icons/linkedin.svg" alt="" width="20" height="20"></a>
+          <a href="https://www.instagram.com/akrutideveloper/" target="_blank" rel="noopener" aria-label="Akruti Developer on Instagram"><img loading="lazy" decoding="async" src="assets/images/icons/instagram.svg" alt="" width="20" height="20"></a>
         </div>
       </div>
     </div>
 
-    <!-- Footer Bottom -->
+    <div class="footer-columns">
+      <div class="footer-map-container" aria-hidden="true"><img loading="lazy" decoding="async" src="assets/images/common/world-map-dots.png" alt="" width="760" height="475"></div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Find Us</h2>
+        <address class="footer-address">403, Level 4, Stellar Enclave,<br>Aundh, Pune, Maharashtra 411007, India</address>
+        <ul class="footer-contact">
+          <li><span>Email</span><a href="mailto:contactakrutii@gmail.com">contactakrutii@gmail.com</a></li>
+          <li><span>Phone</span><a href="tel:+918007449944">+91 8007-44-9944</a></li>
+        </ul>
+      </div>
+
+      <nav class="footer-col quick-links" aria-label="Quick links">
+        <h2 class="footer-title">Quick Links</h2>
+        <ul class="footer-links two-col">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="our-services.html">Our Services</a></li>
+          <li><a href="redevelopment.html">Redevelopment</a></li>
+          <li><a href="nri-corner.html">NRI Corner</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="channel-partner.html">Channel Partner</a></li>
+          <li><a href="public-advisory.html">Public Advisory</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Our projects">
+        <h2 class="footer-title">Our Projects</h2>
+        <ul class="footer-links">
+          <li><a href="antaaya.html">Antaaya</a></li>
+          <li><a href="abt.html">ABT, Pune</a></li>
+          <li><a href="antaaya-villas.html">Antaaya Villas</a></li>
+        </ul>
+      </nav>
+    </div>
+
     <div class="footer-bottom">
-      <p>Copyright ©2026 | All Rights Reserved | Akruti Developer | <a href="#" id="privacyPolicyLink">Privacy
-          Policy</a></p>
-    </div>
-
-    <!-- Floating Buttons -->
-    <div class="floating-buttons">
-      <a href="tel:+91 8007-44-9944" class="float-btn call">
-        <img src="image/phone-call-svgrepo-com (1).svg" alt="Call" />
-      </a>
-      <a href="https://wa.me/918007449944" target="_blank" class="float-btn whatsapp">
-        <img src="image/whatsapp-svgrepo-com.svg" alt="WhatsApp" />
-      </a>
+      <p class="footer-text">© 2026 Akruti Developer. All rights reserved.</p>
+      <p class="footer-text"><a href="privacy-policy.html" id="privacyPolicyLink">Privacy Policy</a><span aria-hidden="true">·</span><a href="terms.html">Terms &amp; Conditions</a></p>
     </div>
   </footer>
+
+  <!-- Floating Buttons -->
+  <div class="floating-buttons" id="floatingButtons">
+    <div class="float-menu" id="floatMenu" hidden>
+      <a class="float-btn whatsapp" href="https://wa.me/918007449944" target="_blank" rel="noopener">
+        <span class="float-icon wa-icon"><img src="assets/images/icons/whatsapp.svg" alt="" width="20" height="20"></span>
+        <span>WhatsApp us</span>
+      </a>
+      <a class="float-btn" href="tel:+918007449944">
+        <span class="float-icon"><img src="assets/images/icons/phone.svg" alt="" width="20" height="20"></span>
+        <span>Call +91 8007-44-9944</span>
+      </a>
+    </div>
+    <button class="float-toggle" type="button" aria-expanded="false" aria-controls="floatMenu" aria-label="Contact options">
+      <svg class="open-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Zm-3 11H7v-2h10v2Zm0-4H7V7h10v2Z"/></svg>
+      <svg class="close-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M18.3 5.71 12 12l6.3 6.29-1.41 1.42L10.59 13.4 4.29 19.7 2.88 18.3 9.17 12 2.88 5.71 4.29 4.29l6.3 6.3 6.29-6.3z"/></svg>
+    </button>
+  </div>
 
   <!-- script for filet section -->
   <script>
@@ -1070,59 +843,58 @@
       return matrix[b.length][a.length];
     }
 
+    // Search: exact text first. Typo-tolerance (1 letter) only for words of 4+ letters,
+    // so short input like "zz" no longer matches every project.
     function fuzzyMatch(text, search) {
       if (!search) return true;
       text = text.toLowerCase();
-      search = search.toLowerCase();
+      search = search.toLowerCase().trim();
       if (text.includes(search)) return true;
-      for (let word of text.split(/\s+/)) {
-        if (levenshtein(word, search) <= 2) return true;
-      }
-      return false;
+      if (search.length < 4) return false;
+      const words = text.split(/[^a-z0-9]+/).filter(Boolean);
+      return search.split(/\s+/).filter(Boolean).every(term =>
+        text.includes(term) ||
+        (term.length >= 4 && words.some(w => Math.abs(w.length - term.length) <= 1 && levenshtein(w, term) <= 1))
+      );
     }
 
     /* --------------------------------------------
         SECTION VISIBILITY (ONGOING + COMPLETED)
+        Headings are optional (#ongoingHeading / #completedHeading don't exist on the page,
+        which used to crash every filter change and skip pagination).
     -------------------------------------------- */
-    /* --------------------------------------------
-       SECTION VISIBILITY (ONGOING + COMPLETED)
-   -------------------------------------------- */
+    function setShown(el, show) {
+      if (el) el.style.display = show ? "block" : "none";
+    }
+
     function updateSectionVisibility() {
+      const visibleOngoing = Array.from(document.querySelectorAll(".ongoingwrap .cinema-card"))
+        .filter(c => c.style.display !== "none").length;
+      const visibleCompleted = getVisibleCompletedWrappers().length;
 
-      const ongoingWrap = document.querySelector(".ongoingwrap");
-      const completedWrap = document.querySelector(".completedwrap");
+      // Ongoing projects show only on page 1 of the completed results
+      const showOngoing = visibleOngoing > 0 && completedCurrentPage === 1;
+      setShown(document.querySelector(".ongoingwrap"), showOngoing);
+      setShown(document.getElementById("ongoingHeading"), showOngoing);
+      setShown(document.querySelector(".completedwrap"), visibleCompleted > 0);
+      setShown(document.getElementById("completedHeading"), visibleCompleted > 0);
 
-      const ongoingHeading = document.getElementById("ongoingHeading");
-      const completedHeading = document.getElementById("completedHeading");
-
-      const visibleOngoing =
-        document.querySelectorAll(".ongoingwrap .cinema-card:not([style*='display: none'])").length;
-
-      const visibleCompleted =
-        document.querySelectorAll(".completedwrap .project-card.large:not([style*='display: none'])").length;
-
-      /* ⭐⭐⭐ FIXED CODE START — previously this condition was missing ⭐⭐⭐ */
-      if (visibleOngoing > 0) {
-        ongoingWrap.style.display = "block";
-        ongoingHeading.style.display = "block";
-      } else {
-        ongoingWrap.style.display = "none";
-        ongoingHeading.style.display = "none";
+      // "No results" message when the filters match nothing
+      let empty = document.getElementById("noProjectsMsg");
+      if (!empty) {
+        empty = document.createElement("p");
+        empty.id = "noProjectsMsg";
+        empty.textContent = "No projects match your search. Try another name or location, or press Clear.";
+        empty.style.cssText = "text-align:center;padding:40px 16px;color:#555;font-size:16px;display:none;";
+        const ongoing = document.querySelector(".ongoingwrap");
+        if (ongoing) ongoing.parentNode.insertBefore(empty, ongoing);
       }
-      /* ⭐⭐⭐ FIXED CODE END ⭐⭐⭐ */
-
-      if (visibleCompleted > 0) {
-        completedWrap.style.display = "block";
-        completedHeading.style.display = "block";
-      } else {
-        completedWrap.style.display = "none";
-        completedHeading.style.display = "none";
-      }
+      empty.style.display = (visibleOngoing === 0 && visibleCompleted === 0) ? "block" : "none";
     }
 
 
     /* --------------------------------------------
-        MAIN FILTER FUNCTION (with pagination fix)
+        MAIN FILTER FUNCTION
     -------------------------------------------- */
     function autoFilter() {
 
@@ -1136,7 +908,7 @@
       cards.forEach(card => {
 
         let imgAlts = Array.from(card.querySelectorAll("img"))
-          .map(img => img.getAttribute("alt")?.toLowerCase() || "")
+          .map(img => (img.getAttribute("alt") || "").toLowerCase())
           .join(" ");
 
         let combined = (card.innerText.toLowerCase() + " " + imgAlts);
@@ -1151,22 +923,10 @@
         if (localityVal && !fuzzyMatch(combined, localityVal)) show = false;
 
         card.style.display = show ? "block" : "none";
-
-        if (card.classList.contains("project-card")) {
-          const wrapper = card.closest(".completed-item");
-          if (wrapper) wrapper.style.display = show ? "block" : "none";
-        }
       });
 
-      /* ⭐⭐ FIX ADDED BACK ⭐⭐ */
-      if (statusVal === "completed") {
-        document.querySelector(".ongoingwrap").style.display = "none";
-        document.getElementById("ongoingHeading").style.display = "none";
-      }
-
-
-      updateSectionVisibility();
-      paginateCompleted();
+      completedCurrentPage = 1;      // new filter = start from the first page
+      paginateCompleted(false);      // re-paginates and updates section visibility
     }
 
     /* --------------------------------------------
@@ -1186,18 +946,14 @@
       cityFilter.value = "";
       localityFilter.value = "";
 
-      cards.forEach(card => {
-        card.style.display = "block";
-        const wrapper = card.closest(".completed-item");
-        if (wrapper) wrapper.style.display = "block";
-      });
+      cards.forEach(card => { card.style.display = "block"; });
 
-      updateSectionVisibility();
-      paginateCompleted();
+      completedCurrentPage = 1;
+      paginateCompleted(false);
     });
 
     /* --------------------------------------------
-        PAGINATION SYSTEM
+        PAGINATION SYSTEM (6 completed projects per page)
     -------------------------------------------- */
     let completedCurrentPage = 1;
     const completedPageSize = 6;
@@ -1206,29 +962,15 @@
       return Array.from(document.querySelectorAll('#completedCardsContainer .completed-item'));
     }
 
+    // Wrappers whose card passes the current filters (the card's own display, not the page's)
     function getVisibleCompletedWrappers() {
       return getCompletedWrappers().filter(w => {
         const card = w.querySelector('.project-card.large');
-        return card && window.getComputedStyle(card).display !== "none";
+        return card && card.style.display !== "none";
       });
     }
 
-    function toggleOngoingSectionForPagination() {
-      const ongoingWrap = document.querySelector(".ongoingwrap");
-      const ongoingHeading = document.getElementById("ongoingHeading");
-
-      if (completedCurrentPage === 1) {
-        ongoingWrap.style.display = "block";
-        if (ongoingHeading) ongoingHeading.style.display = "block";
-      } else {
-        ongoingWrap.style.display = "none";
-        if (ongoingHeading) ongoingHeading.style.display = "none";
-      }
-    }
-
-    let firstLoad = true;
-
-    function paginateCompleted() {
+    function paginateCompleted(scrollToTop) {
       const visible = getVisibleCompletedWrappers();
       const totalPages = Math.max(1, Math.ceil(visible.length / completedPageSize));
 
@@ -1242,16 +984,15 @@
         .forEach(w => w.style.display = "block");
 
       renderCompletedPaginationControls(totalPages);
-      toggleOngoingSectionForPagination();
+      updateSectionVisibility();
 
-      if (!firstLoad) {
+      // only when the visitor changes page (not while typing in the search box)
+      if (scrollToTop) {
         const completedSection = document.querySelector(".filter-wrapper");
         if (completedSection) {
           completedSection.scrollIntoView({ behavior: "smooth", block: "start" });
         }
       }
-
-      firstLoad = false;
     }
 
 
@@ -1261,11 +1002,12 @@
 
       for (let i = 1; i <= totalPages; i++) {
         const btn = document.createElement("button");
+        btn.type = "button";
         btn.textContent = i;
         btn.className = i === completedCurrentPage ? "active" : "";
         btn.onclick = () => {
           completedCurrentPage = i;
-          paginateCompleted();
+          paginateCompleted(true);
         };
         pagesContainer.appendChild(btn);
       }
@@ -1275,13 +1017,12 @@
     }
 
     document.addEventListener("click", e => {
-      if (e.target.id === "completedPrev") { completedCurrentPage--; paginateCompleted(); }
-      if (e.target.id === "completedNext") { completedCurrentPage++; paginateCompleted(); }
+      if (e.target.id === "completedPrev") { completedCurrentPage--; paginateCompleted(true); }
+      if (e.target.id === "completedNext") { completedCurrentPage++; paginateCompleted(true); }
     });
 
     document.addEventListener("DOMContentLoaded", () => {
-      paginateCompleted();
-      updateSectionVisibility();
+      paginateCompleted(false);
     });
 
   </script>
@@ -1346,6 +1087,25 @@
   </script>
 
   <script>
+    // touch screens: tap a card to show the sold out tag
+    (function () {
+      const list = document.querySelector(".projects-list");
+      if (!list) return;
+      const touchOnly = () => !window.matchMedia("(hover: hover)").matches;
+      const closeAll = except => list.querySelectorAll(".project-card.active").forEach(c => { if (c !== except) c.classList.remove("active"); });
+      list.addEventListener("click", e => {
+        if (!touchOnly()) return;
+        const card = e.target.closest(".project-card");
+        closeAll(card);
+        if (card) card.classList.toggle("active");
+      });
+      document.addEventListener("click", e => {
+        if (!e.target.closest(".projects-list .project-card")) closeAll(null);
+      });
+    })();
+  </script>
+
+  <script>
     document.addEventListener("DOMContentLoaded", function () {
 
       const section = document.querySelector(".projects-list");
@@ -1398,7 +1158,7 @@
   </script>
 
 
-  <script src="script.js"></script>
+  <script src="assets/js/script.js?v=20261105e"></script>
 </body>
 
 </html>

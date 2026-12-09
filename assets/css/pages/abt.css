@@ -1,0 +1,50 @@
+/* ABT page */
+
+/* Overlay */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  display: none;
+  backdrop-filter: blur(6px);
+  animation: fadeIn .3s ease;
+}
+
+/* Popup Box */
+.popup-box {
+  box-shadow: 0px 12px 40px rgba(0, 0, 0, 0.25);
+  animation: popIn .35s ease;
+}
+
+/* Close Button */
+.popup-close {
+  cursor: pointer;
+  opacity: .7;
+  transition: .2s;
+}
+
+.popup-close:hover {
+  opacity: 1;
+}
+
+/* Form */
+
+.popup-form input:not(.form-input, [type="checkbox"]) {
+  width: 100%;
+  border: 1px solid #ddd;
+  padding: 12px 10px;
+  margin-bottom: 18px;
+  border-radius: 6px;
+  font-size: 15px;
+  background: #fafafa;
+  transition: 0.25s;
+}
+
+.popup-form input:focus:not(.form-input, [type="checkbox"]) {
+  background: #fff;
+  border-color: #0071bb;
+}
+
+/* Submit Button */
+  

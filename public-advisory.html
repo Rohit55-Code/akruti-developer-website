@@ -5,33 +5,38 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link rel="icon" href="image/akruti-final-logo.png" type="image/png">
-    <link rel="apple-touch-icon" sizes="180x180" href="image\akruti-final-logo.png">
+    <link rel="icon" href="assets/images/brand/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/brand/favicon.png">
 
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
         integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
-        integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
-        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
-        crossorigin="anonymous"></script>
     <title>Public Advisory | Akruti Developer</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="responsive.css">
+    <meta name="description" content="Public advisory: Akruti Developer does not offer investment programmes, paid memberships or earning platforms. Anyone claiming otherwise is not associated with us.">
+    <link rel="canonical" href="https://www.akrutideveloper.com/public-advisory">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Akruti Developer">
+    <meta property="og:title" content="Public Advisory | Akruti Developer">
+    <meta property="og:description" content="Public advisory: Akruti Developer does not offer investment programmes, paid memberships or earning platforms. Anyone claiming otherwise is not associated with us.">
+    <meta property="og:url" content="https://www.akrutideveloper.com/public-advisory">
+    <meta property="og:image" content="https://www.akrutideveloper.com/assets/images/social/og-default.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261105e" />
+    <link rel="stylesheet" href="assets/css/responsive.css?v=20261105e">
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
+  <link rel="stylesheet" href="assets/css/pages/public-advisory.css?v=20261105e">
+  <link rel="stylesheet" href="assets/css/custom.css?v=20261105e">
 </head>
 
 <body>
     <!-- Navbar -->
     <header class="navbar">
-        <nav style="height: 65px;">
+        <nav>
             <div class="navbar">
-                <a href="home.html" class="navbar-logo"><img src="image/Final Logo AKRUTI.svg" style="width: 200px;"
-                        alt=""></a>
+                <a href="home.html" class="navbar-logo"><img src="assets/images/brand/akruti-logo.svg" width="200" height="81"
+                        alt="Akruti Developer home"></a>
                 <!-- Hamburger Icon -->
-                <div class="menu-toggle navbar-menu-toggle" id="menuToggle" aria-label="open menu">
+                <div class="menu-toggle navbar-menu-toggle" id="menuToggle" role="button" tabindex="0" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
                     <span style="background: black;"></span>
                     <span style="background: #0071bb;"></span>
                     <span style="background: black;"></span>
@@ -41,27 +46,29 @@
             <!-- Mobile Menu -->
             <nav class="mobile-menu" id="mobileMenu">
                 <ul>
-                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="home.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
                     <li class="dropdown">
                         <a href="project.html">Our Projects </a>
                     </li>
-                    <li><a href="contact.html">Contact</a></li>
                     <li><a href="our-services.html">Our Services</a></li>
                     <li><a href="career.html">Career</a></li>
                     <li><a href="channel-partner.html">Channel Partner</a></li>
                     <li><a href="nri-corner.html">NRI Corner</a></li>
-                </ul>
+                    <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="menu-contact"><a href="tel:+918007449944" class="main-btn blue-btn">Call us</a><a href="https://wa.me/918007449944" target="_blank" rel="noopener" class="main-btn ghost-btn">WhatsApp</a></div>
             </nav>
-    </header>
+    </nav>
+  </header>
 
     <!-- STICKY NAVBAR (shows on scroll) -->
     <header class="sticky-navbar">
-        <nav style="height: 65px;">
+        <nav>
             <div class="navbar">
-                <a href="home.html"><img src="image/Final Logo AKRUTI.svg" style="width: 200px;" alt=""></a>
+                <a href="home.html"><img src="assets/images/brand/akruti-logo.svg" width="200" height="81" alt="Akruti Developer home"></a>
                 <!-- Hamburger Icon -->
-                <div class="menu-toggle" id="menuTogglesticky" aria-label="open menu">
+                <div class="menu-toggle" id="menuTogglesticky" role="button" tabindex="0" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenusticky">
                     <span style="background: black;"></span>
                     <span style="background: #0071bb;"></span>
                     <span style="background: black;"></span>
@@ -71,99 +78,25 @@
             <!-- Mobile Menu -->
             <nav class="mobile-menu" id="mobileMenusticky">
                 <ul>
-                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="home.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
                     <li class="dropdown">
                         <a href="project.html">Our Projects </a>
                     </li>
-                    <li><a href="contact.html">Contact</a></li>
                     <li><a href="our-services.html">Our Services</a></li>
                     <li><a href="career.html">Career</a></li>
                     <li><a href="channel-partner.html">Channel Partner</a></li>
                     <li><a href="nri-corner.html">NRI Corner</a></li>
-                </ul>
+                    <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="menu-contact"><a href="tel:+918007449944" class="main-btn blue-btn">Call us</a><a href="https://wa.me/918007449944" target="_blank" rel="noopener" class="main-btn ghost-btn">WhatsApp</a></div>
             </nav>
 
-    </header>
+    </nav>
+  </header>
 
 
 
-    <style>
-        .public {
-            width: 100%;
-            margin-top: 100px;
-            padding: 60px 0;
-            /* background: url('contact-temp-bg.jpeg') center/cover no-repeat; */
-            background: white;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            color: #fff;
-            position: relative;
-        }
-
-        .heading {
-            width: 50%;
-        }
-
-        .heading h2 {
-            color: black;
-            font-size: 35px;
-            font-weight: bold;
-            margin-bottom: 10px;
-
-
-        }
-
-        .heading p {
-            color: black;
-            font-size: 15px;
-            text-align: justify;
-
-        }
-
-        .heading .underline {
-            width: 180px;
-            height: 2.8px;
-            background: #0071bb;
-
-            border-radius: 10px;
-            margin: auto;
-            margin-bottom: 30px;
-
-        }
-
-        /* ===== PUBLIC SECTION FADE FROM TOP ===== */
-
-        /* Initial hidden state */
-        .public .heading h2,
-        .public .heading .underline,
-        .public .heading p {
-            opacity: 0;
-            transform: translateY(-60px);
-            transition: all 0.8s ease;
-        }
-
-        /* When section becomes visible */
-        .public.show .heading h2 {
-            opacity: 1;
-            transform: translateY(0);
-            transition-delay: 0.6s;
-        }
-
-        .public.show .heading .underline {
-            opacity: 1;
-            transform: translateY(0);
-            transition-delay: 0.7s;
-        }
-
-        .public.show .heading p {
-            opacity: 1;
-            transform: translateY(0);
-            transition-delay: 0.9s;
-        }
-    </style>
 
     <!-- Animation -->
     <script>
@@ -198,9 +131,8 @@
 
     <section class="public">
         <div class="heading">
-            <h2> <strong> Public Advisory</strong></h2>
-            <div class="underline"></div>
-            <p>It has come to our attention that certain individuals are falsely claiming association with Akruti ,
+            <h1 class="section-heading heading-center legal-title">Public Advisory</h1>
+            <p>It has come to our attention that certain individuals are falsely claiming association with Akruti,
                 using counterfeit identification and unauthorised materials bearing our name and logo.
 
             </p>
@@ -236,96 +168,83 @@
     <!--footer-->
     <!-- ======= Footer Section ======= -->
     <footer class="footer">
-
-
-
-        <div class="footer-content">
-            <!-- Logo -->
-            <div class="footer-logo">
-                <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo" />
-            </div>
-
-
-
-            <!-- Footer Columns -->
-            <div class="footer-columns">
-                <div class="footer-map-container">
-                    <img src="image/World_map_(blue_dots).svg" alt="World Map" class="footer-map" />
-                </div>
-                <!-- Social Links -->
-                <div class="footer-col">
-                    <h3>Follow Us</h3>
-                    <div class="social-icons">
-                        <a
-                            href="https://www.google.com/search?q=akruti+developer&sca_esv=8589ff96c128bd89&sxsrf=AE3TifMQm4MMKCf6JSjWer340YbYAeOKhQ%3A1764587489988&ei=4XctafONPICC4-EPucqxiQY&ved=0ahUKEwizgpDUoJyRAxUAwTgGHTllLGEQ4dUDCBE&uact=5&oq=akruti+developer&gs_lp=Egxnd3Mtd2l6LXNlcnAiEGFrcnV0aSBkZXZlbG9wZXIyChAjGIAEGCcYigUyBBAjGCcyBRAAGIAEMgoQABiABBgUGIcCMgUQABiABDIFEAAYgAQyBxAAGIAEGAoyCxAuGIAEGMcBGK8BMgYQABgWGB4yBhAAGBYYHkjfClDABVjABXABeAGQAQCYAZIBoAGSAaoBAzAuMbgBA8gBAPgBAZgCAqACngHCAgcQIxiwAxgnwgIKEAAYsAMY1gQYR8ICExAuGIAEGLADGEMYxwEYigUYrwGYAwCIBgGQBgqSBwMxLjGgB5QLsgcDMC4xuAeXAcIHAzItMsgHCg&sclient=gws-wiz-serp"><img
-                                src="image/google-svgrepo-com.svg" alt="Facebook" /></a>
-                        <a href="https://www.linkedin.com/company/akrutideveloper/"><img
-                                src="image/linkedin-rounded-svgrepo-com.svg" alt="LinkedIn" /></a>
-                        <a href="https://www.instagram.com/akrutideveloper?igsh=MXBmY3djbDQ1dm0yOA%3D%3D&utm_source=qr"><img
-                                src="image/instagram-167-svgrepo-com.svg" alt="Instagram" /></a>
-                    </div>
-                </div>
-
-                <!-- Address -->
-                <div class="footer-col">
-                    <h3>Find Us</h3>
-                    <p>403, Level 4, Stellar Enclave,<br>
-                        Aundh, Pune, Maharashtra, India.<br>
-                        Pincode: 411007</p>
-                    <p> Email: contactakrutii@gmail.com <br>
-                         Phone: +91 8007-44-9944</p>
-                </div>
-
-                <!-- Quick Links -->
-                <div class="footer-col">
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="home.html">› Home</a></li>
-                        <li><a href="about.html">› About Us</a></li>
-                        <li><a href="contact.html">› Contact Us</a></li>
-                        <li><a href="career.html">› Career</a></li>
-                        <li><a href="channel-partner.html">› Channel Partner</a></li>
-                        <li><a href="nri-corner.html">› NRI Corner</a></li>
-                        <li><a href="our-services.html">› Our Services</a></li>
-                        <li><a href="project.html">› Completed Projects</a></li>
-                        <li><a href="public-advisory.html">› Public Advisory</a></li>
-                        <li><a href="terms.html">› Terms & conditions</a></li>
-                    </ul>
-                </div>
-
-                <!-- Our Project -->
-                <div class="footer-col">
-                    <h3>Our Projects</h3>
-                    <ul>
-                        <li><a href="antaaya.html">Antaaya</a></li>
-                        <li><a href="abt.html">ABT | Pune</a></li>
-                        <li><a href="antaaya-villas.html">Antaaya Villas</a></li>
-                    </ul>
-                </div>
-            </div>
+    <div class="footer-top">
+      <a href="home.html" class="footer-logo"><img loading="lazy" decoding="async" src="assets/images/brand/akruti-logo-white.svg" alt="Akruti Developer home" width="180" height="40"></a>
+      <div class="footer-follow">
+        <p class="follow-text">Follow us</p>
+        <div class="social-icons">
+          <a href="https://maps.google.com/?cid=11387475351192830141" target="_blank" rel="noopener" aria-label="Akruti Developer on Google Maps"><img loading="lazy" decoding="async" src="assets/images/icons/google.svg" alt="" width="20" height="20"></a>
+          <a href="https://www.linkedin.com/company/akrutideveloper/" target="_blank" rel="noopener" aria-label="Akruti Developer on LinkedIn"><img loading="lazy" decoding="async" src="assets/images/icons/linkedin.svg" alt="" width="20" height="20"></a>
+          <a href="https://www.instagram.com/akrutideveloper/" target="_blank" rel="noopener" aria-label="Akruti Developer on Instagram"><img loading="lazy" decoding="async" src="assets/images/icons/instagram.svg" alt="" width="20" height="20"></a>
         </div>
+      </div>
+    </div>
 
-        <!-- Footer Bottom -->
-        <div class="footer-bottom">
-            <p>Copyright ©2026 | All Rights Reserved | Akruti Developer | <a href="#" id="privacyPolicyLink">Privacy
-                    Policy</a></p>
-        </div>
+    <div class="footer-columns">
+      <div class="footer-map-container" aria-hidden="true"><img loading="lazy" decoding="async" src="assets/images/common/world-map-dots.png" alt="" width="760" height="475"></div>
 
-        <!-- Floating Buttons -->
-        <div class="floating-buttons">
-            <a href="tel:+91 8007-44-9944" class="float-btn call">
-                <img src="image/phone-call-svgrepo-com (1).svg" alt="Call" />
-            </a>
-            <a href="https://wa.me/918007449944" target="_blank" class="float-btn whatsapp">
-                <img src="image/whatsapp-svgrepo-com.svg" alt="WhatsApp" />
-            </a>
-        </div>
-        </div>
-    </footer>
+      <div class="footer-col">
+        <h2 class="footer-title">Find Us</h2>
+        <address class="footer-address">403, Level 4, Stellar Enclave,<br>Aundh, Pune, Maharashtra 411007, India</address>
+        <ul class="footer-contact">
+          <li><span>Email</span><a href="mailto:contactakrutii@gmail.com">contactakrutii@gmail.com</a></li>
+          <li><span>Phone</span><a href="tel:+918007449944">+91 8007-44-9944</a></li>
+        </ul>
+      </div>
+
+      <nav class="footer-col quick-links" aria-label="Quick links">
+        <h2 class="footer-title">Quick Links</h2>
+        <ul class="footer-links two-col">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="our-services.html">Our Services</a></li>
+          <li><a href="redevelopment.html">Redevelopment</a></li>
+          <li><a href="nri-corner.html">NRI Corner</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="channel-partner.html">Channel Partner</a></li>
+          <li><a href="public-advisory.html">Public Advisory</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Our projects">
+        <h2 class="footer-title">Our Projects</h2>
+        <ul class="footer-links">
+          <li><a href="antaaya.html">Antaaya</a></li>
+          <li><a href="abt.html">ABT, Pune</a></li>
+          <li><a href="antaaya-villas.html">Antaaya Villas</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-text">© 2026 Akruti Developer. All rights reserved.</p>
+      <p class="footer-text"><a href="privacy-policy.html" id="privacyPolicyLink">Privacy Policy</a><span aria-hidden="true">·</span><a href="terms.html">Terms &amp; Conditions</a></p>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <div class="floating-buttons" id="floatingButtons">
+    <div class="float-menu" id="floatMenu" hidden>
+      <a class="float-btn whatsapp" href="https://wa.me/918007449944" target="_blank" rel="noopener">
+        <span class="float-icon wa-icon"><img src="assets/images/icons/whatsapp.svg" alt="" width="20" height="20"></span>
+        <span>WhatsApp us</span>
+      </a>
+      <a class="float-btn" href="tel:+918007449944">
+        <span class="float-icon"><img src="assets/images/icons/phone.svg" alt="" width="20" height="20"></span>
+        <span>Call +91 8007-44-9944</span>
+      </a>
+    </div>
+    <button class="float-toggle" type="button" aria-expanded="false" aria-controls="floatMenu" aria-label="Contact options">
+      <svg class="open-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Zm-3 11H7v-2h10v2Zm0-4H7V7h10v2Z"/></svg>
+      <svg class="close-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M18.3 5.71 12 12l6.3 6.29-1.41 1.42L10.59 13.4 4.29 19.7 2.88 18.3 9.17 12 2.88 5.71 4.29 4.29l6.3 6.3 6.29-6.3z"/></svg>
+    </button>
+  </div>
 
 
 
-    <script src="script.js"></script>
+    <script src="assets/js/script.js?v=20261105e"></script>
 </body>
 
 </html>

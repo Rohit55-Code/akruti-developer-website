@@ -1,0 +1,252 @@
+/* Career page */
+
+.page-header {
+  background: url('../../images/backgrounds/career-bg.jpg') center/cover no-repeat;
+}
+
+@keyframes bgFadeDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes headingSlideDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+  
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* ------- HEADING -------- */
+
+.heading {
+  transition: all 0.8s ease;
+}
+
+.heading:where(:not(.career-section > .heading, .public > .heading)) {
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 0;
+  padding-left: 0;
+
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+/* When visible */
+
+.heading h2 {
+
+  opacity: 0;
+  transform: translateY(16px);
+  transition: all 0.8s ease 0.3s;
+}
+
+.heading p {
+  color: black;
+
+  opacity: 0;
+  transform: translateY(16px);
+  transition: all 0.8s ease 0.6s;
+}
+
+/* When parent is visible */
+.heading.show p {
+  opacity: 1;
+  transform: translateY(0);
+}
+.heading.show h2 {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ------- JOB TABLE -------- */
+
+/* Section visible */
+.job-table.section-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.job-table thead.heading-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== TABLE ROWS INITIAL ===== */
+
+.job-table tbody tr.row-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* -------- CONTACT AREA -------- */
+
+/* Match desktop underline-only inputs (override global rules) */
+.contact-area input:not(.form-input, [type="checkbox"]) {
+  border: none !important;
+  border-bottom: 1px solid #ccc !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.contact-area .underline {
+  width: 150px;
+  height: 3px;
+  background: #0071bb;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+/* Tablet + small laptop responsive (1024px) */
+
+.form-box {
+  transition: all 0.8s ease;
+}
+
+.info-box {
+  transition: all 0.8s ease;
+}
+
+/* ACTIVE STATES */
+.form-box.show-left {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.info-box.show-right {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.form-box h3,
+.info-box h3 {
+
+  opacity: 0;
+  transform: translateY(-25px);
+  transition: all 0.6s ease;
+}
+
+.form-box h3.heading-show,
+.info-box h3.heading-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+input:where(:not(.filter-wrapper *, .form-input, [type="checkbox"])) {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #c9c9c9;
+  border-radius: 5px;
+}
+
+.underline {
+  width: 180px;
+  height: 2.8px;
+  background: #0071bb;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+  
+
+/* ------- OPEN POSITIONS (list from the HR panel, filled by assets/js/career.js) -------- */
+
+.job-list [hidden] {
+  display: none !important;
+}
+
+/* loading placeholders, replaced as soon as the list arrives */
+.job-card.job-skeleton {
+  pointer-events: none;
+}
+
+.job-skeleton .sk {
+  display: block;
+  height: 14px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #edf0f3 25%, #f7f9fb 50%, #edf0f3 75%);
+  background-size: 200% 100%;
+  animation: jobShimmer 1.3s linear infinite;
+}
+
+.job-skeleton .sk-title {
+  width: 55%;
+  height: 18px;
+}
+
+.job-skeleton .sk-meta {
+  width: 40%;
+}
+
+.job-skeleton .sk-btn {
+  width: 130px;
+  height: 44px;
+  margin-top: auto;
+  border-radius: 8px;
+}
+
+@media (min-width: 1024px) {
+  .job-skeleton .sk-title {
+    width: 60%;
+  }
+
+  .job-skeleton .sk-meta {
+    width: 55%;
+  }
+
+  .job-skeleton .sk-btn {
+    justify-self: end;
+    margin: 0;
+  }
+}
+
+@keyframes jobShimmer {
+  from {
+    background-position: 200% 0;
+  }
+
+  to {
+    background-position: -200% 0;
+  }
+}
+
+/* no openings / list could not load */
+.job-empty {
+  margin: 0;
+  padding: 24px 28px;
+  background: #f4f6f8;
+  border-radius: 12px;
+  line-height: 1.6;
+  color: #222;
+}
+
+/* "Apply Now": the chosen position glows softly when the form is reached */
+.form-group.is-picked {
+  border-radius: 8px;
+  animation: positionPicked 1.8s ease-out;
+}
+
+@keyframes positionPicked {
+  0%,
+  35% {
+    background-color: rgba(0, 113, 187, .08);
+    box-shadow: 0 0 0 10px rgba(0, 113, 187, .08);
+  }
+
+  100% {
+    background-color: rgba(0, 113, 187, 0);
+    box-shadow: 0 0 0 10px rgba(0, 113, 187, 0);
+  }
+}

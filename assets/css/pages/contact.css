@@ -1,0 +1,73 @@
+/* Contact page */
+
+.page-header {
+  background: url('../../images/backgrounds/contact-bg.jpeg') center/cover no-repeat;
+}
+
+@keyframes bgFadeDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes headingSlideDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+  
+
+.popup {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #0071bb;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  z-index: 999999;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.4s ease;
+}
+
+.popup.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hidden {
+  display: none;
+}
+
+.project-logo:where(:not(.about-aklogo .project-logo, .cinema-glass *, .project-card *)) {
+  object-fit: contain !important;
+}
+
+.project-logo:where(:not(.add-logo img, .cinema-glass *, .project-card *)) {
+  padding: 0 !important;
+}
+        
+
+.info-right .map-container {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.info-right .map-container iframe {
+  min-height: 350px;
+  border-radius: 10px;
+  border: 0;
+}
+
+/* Laptop */
+
+/* Tablet */
+
+/* Mobile */
+  

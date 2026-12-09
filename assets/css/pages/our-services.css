@@ -1,0 +1,220 @@
+/* Our Services page */
+
+.page-header {
+    background: url('../../images/backgrounds/our-services-bg.jpeg') center/cover no-repeat;
+}
+
+
+@keyframes bgFadeDown {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes headingSlideDown {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+    
+
+
+/* Underline Animation */
+
+@keyframes servicesfadeTop {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Initial Hidden State ===== */
+
+/* Default directions */
+
+/* ===== Visible State ===== */
+
+/* Stagger: right content slightly delayed */
+    
+
+/* Section Title */
+.value-services-page {
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #ffffff;
+
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* Visible state */
+.value-services-page.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.value-services-page h2 {
+
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.value-services-page .underline {
+    width: 130px;
+    height: 3px;
+    background: #1a8cd8;
+    margin: 0 auto 50px;
+    border-radius: 5px;
+    margin-bottom: 230px;
+
+    opacity: 0;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+/* ===== Visible State ===== */
+.value-services-page.show h2 {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.value-services-page.show .underline {
+    opacity: 1;
+    transform: scaleX(1);
+    transition-delay: 0.3s;
+    /* underline after heading */
+}
+
+
+/* NEW Section Layout */
+.vas-container {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Row Style */
+.vas-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.vas-row.reverse {
+    flex-direction: row-reverse;
+}
+
+/* Image Styling */
+.vas-img img {
+    height: 350px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+
+}
+@media (max-width: 1023.98px) {
+.vas-img img {
+    width: 500px;
+
+}
+}
+
+/* Text Styling */
+.vas-text {
+    text-align: left;
+}
+@media (max-width: 1023.98px) {
+.vas-text {
+    max-width: 550px;
+}
+}
+
+.vas-text h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.vas-text p {
+    color: #000000;
+    margin-bottom: 25px;
+}
+
+/* ===== Initial Hidden State ===== */
+
+.vas-row .vas-logo {
+    opacity: 0;
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.vas-row .vas-img,
+.vas-row .vas-text {
+    opacity: 0;
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Default directions */
+.vas-row .vas-logo {
+    transform: translateY(16px);
+}
+.vas-row .vas-img {
+    transform: translateY(16px);
+}
+
+.vas-row .vas-text {
+    transform: translateY(16px);
+}
+
+/* Reverse row directions */
+.vas-row.reverse .vas-logo {
+    transform: translateY(16px);
+}
+.vas-row.reverse .vas-img {
+    transform: translateY(16px);
+}
+
+.vas-row.reverse .vas-text {
+    transform: translateY(16px);
+}
+
+/* ===== Visible State ===== */
+
+.vas-row.show .vas-img,
+.vas-row.show .vas-logo {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.vas-row.show .vas-text {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.3s;
+    /* text appears after image */
+}
+
+
+/* Animations */
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes zoomFade {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+    
